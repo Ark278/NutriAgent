@@ -160,7 +160,7 @@ To rebuild `foods.csv`: `python scripts/build_food_db.py INDB.xlsx index.csv Foo
 
 ### Testing meal analysis
 
-- `python -m unittest discover tests` runs without IBM credentials. It checks the data (impossible values, frying-oil rows, raw staples), that everyday foods find the right entry, portion weights, odd Granite answers, and the meals in `tests/golden_meals.json` against realistic calorie ranges.
+- `python -m unittest discover tests` runs without IBM credentials. It checks the data (impossible values, frying-oil rows, raw staples), that everyday foods find the right entry, portion weights, odd Granite answers, the meals in `tests/golden_meals.json` against realistic calorie ranges, and that pages still reach Flask the way Vercel routes them.
 - `python scripts/eval_meals.py` sends the same meals to the real Granite model and reports which land outside their range. `python scripts/eval_meals.py "2 roti and dal"` shows the breakdown for any meal. Add a meal to `golden_meals.json` whenever you find a wrong result.
 
 ---
@@ -183,6 +183,10 @@ To rebuild `foods.csv`: `python scripts/build_food_db.py INDB.xlsx index.csv Foo
 ---
 
 ## 🚢 Deployment
+
+### Vercel (current)
+
+Vercel's Flask preset finds the app in `api/app.py` and sends every request to it, so the repo needs no `vercel.json`. Don't add a catch-all rewrite such as `"/(.*)" → "api/app"`: since July 2026 Vercel passes a rewrite's destination to Flask as the page path, so every page returns Flask's "Not Found". `tests/test_routes.py` checks this.
 
 ### Option 1: Gunicorn (Production)
 
