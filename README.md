@@ -68,6 +68,7 @@ IBM_API_KEY=your_actual_api_key
 IBM_PROJECT_ID=your_actual_project_id
 IBM_URL=https://au-syd.ml.cloud.ibm.com
 MODEL_ID=ibm/granite-3-3-8b-instruct
+USDA_API_KEY=your_usda_fdc_key        # free: https://fdc.nal.usda.gov/api-key-signup
 FLASK_SECRET_KEY=your-random-secret-key
 ```
 
@@ -132,6 +133,28 @@ nutrition-agent/
 
 ---
 
+## 🍛 How meal analysis works
+
+`/api/analyze-meal` does not let the LLM guess the numbers:
+
+1. Granite splits the meal into foods, portions and grams, plus other names each food is listed under.
+2. Each food is looked up in `api/data/foods.csv` (Indian data, values per 100 g) with spelling-tolerant search, then in USDA FoodData Central when there's no close local match.
+3. Granite picks the matching entry from those candidates, or "none".
+4. Python scales each match by its grams and adds up the totals. Foods with no match fall back to an AI estimate and are marked `"source": "AI estimate"`.
+5. Granite writes a one-line comment on the totals.
+
+The response keeps `calories`, `protein`, `carbs`, `fat`, `fiber`, `analysis` and `meal`, and adds `items`, a per-food breakdown with its source.
+
+Data sources:
+- **INDB**: [Indian Nutrient Databank](https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-) (2024), about 1,000 cooked Indian dishes with serving sizes.
+- **IFCT 2017**: Indian Food Composition Tables (NIN), 528 raw foods, via the [`@ifct2017/compositions`](https://www.npmjs.com/package/@ifct2017/compositions) package.
+- **USDA**: [FoodData Central API](https://fdc.nal.usda.gov/api-guide) (Foundation and SR Legacy foods), queried live.
+
+To rebuild `foods.csv` from fresh copies of the Indian datasets: `python scripts/build_food_db.py INDB.xlsx index.csv`.
+Tests: `python -m unittest discover tests`.
+
+---
+
 ## 🌐 API Endpoints
 
 | Method | Endpoint | Description |
@@ -139,7 +162,7 @@ nutrition-agent/
 | `POST` | `/api/chat` | Send chat message to Granite |
 | `POST` | `/api/bmi` | Calculate BMI, BMR, TDEE, macros |
 | `POST` | `/api/meal-plan` | Generate AI meal plan |
-| `POST` | `/api/analyze-meal` | Analyze meal nutrition |
+| `POST` | `/api/analyze-meal` | Analyze meal nutrition from food databases (see below) |
 | `POST` | `/api/family-plan` | Generate family nutrition plan |
 | `GET`  | `/api/nutrition-tip` | Get daily nutrition tip |
 | `POST` | `/api/tracker/log` | Log a meal |

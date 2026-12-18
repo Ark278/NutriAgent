@@ -60,6 +60,7 @@ END OF AGENT_INSTRUCTIONS
 """
 
 import os
+import sys
 import json
 import re
 from datetime import datetime, date
@@ -74,6 +75,8 @@ from ibm_watsonx_ai.metanames import GenTextParamsMetaNames as GenParams
 load_dotenv()
 
 base_dir = os.path.abspath(os.path.dirname(__file__))
+sys.path.insert(0, base_dir)  # so food_lookup imports both locally and on Vercel
+import food_lookup  # noqa: E402
 template_dir = os.path.join(base_dir, 'templates')
 
 app = Flask(__name__, template_folder=template_dir)
@@ -85,6 +88,8 @@ IBM_API_KEY    = os.getenv("IBM_API_KEY")
 IBM_PROJECT_ID = os.getenv("IBM_PROJECT_ID")
 IBM_URL        = os.getenv("IBM_URL", "https://us-south.ml.cloud.ibm.com")
 MODEL_ID       = os.getenv("MODEL_ID", "ibm/granite-3-3-8b-instruct")
+# USDA FoodData Central key (free: https://fdc.nal.usda.gov/api-key-signup). DEMO_KEY is heavily rate limited.
+USDA_API_KEY   = os.getenv("USDA_API_KEY", "DEMO_KEY")
 
 def get_watsonx_client():
     """Initialize and return IBM Watsonx.ai client."""
@@ -113,14 +118,14 @@ def get_model():
     )
 
 def get_json_model():
-    """Model optimized for structured JSON output."""
+    """Model optimized for structured JSON output (used by meal analysis)."""
     params = {
-        GenParams.MAX_NEW_TOKENS: 300,
-        GenParams.MIN_NEW_TOKENS: 20,
+        GenParams.MAX_NEW_TOKENS: 700,
+        GenParams.MIN_NEW_TOKENS: 5,
         GenParams.TEMPERATURE: 0,
         GenParams.TOP_P: 1,
         GenParams.TOP_K: 1,
-        GenParams.REPETITION_PENALTY: 1.2,
+        GenParams.REPETITION_PENALTY: 1.0,  # JSON lists repeat their keys
     }
 
     return ModelInference(
@@ -373,102 +378,24 @@ End with a brief nutrition tip."""
 
 @app.route("/api/analyze-meal", methods=["POST"])
 def analyze_meal():
-    """Analyze a meal description and return structured nutrition JSON."""
-    data = request.get_json()
-    meal_description = data.get("meal", "").strip()
+    """Analyze a meal: the LLM splits it into foods, nutrients come from INDB / IFCT / USDA data."""
+    data = request.get_json(silent=True) or {}
+    meal_description = str(data.get("meal", "")).strip()
 
     if not meal_description:
         return jsonify({"error": "No meal provided"}), 400
 
-    prompt = f"""
-You are a JSON API.
+    model = get_json_model()
 
-Your ONLY purpose is to return ONE valid JSON object.
-
-Rules:
-- Return exactly ONE JSON object.
-- Stop immediately after the closing }}.
-- Never repeat the JSON.
-- Never explain.
-- Never output markdown.
-- Never output ```json.
-- Never output text before the JSON.
-- Never output text after the JSON.
-
-Meal:
-
-{meal_description}
-
-Assume one standard serving.
-
-Return ONLY this JSON object (fill in the numeric values and analysis):
-
-{{
-    "calories": 0,
-    "protein": 0,
-    "carbs": 0,
-    "fat": 0,
-    "fiber": 0,
-    "analysis": "One short sentence describing the nutritional quality."
-}}
-"""
+    def generate(prompt):
+        return model.generate_text(prompt=prompt).strip()
 
     try:
-        print("=" * 80)
-        print("MODEL:", MODEL_ID)
-        print("=" * 80)
-
-        print("=" * 80)
-        print("PROMPT:")
-        print(prompt)
-        print("=" * 80)
-        model = get_json_model()
-        response = model.generate_text(prompt=prompt).strip()
-
-        # Remove markdown fences if the model adds them
-        if response.startswith("```"):
-            response = (
-                response.replace("```json", "")
-                        .replace("```", "")
-                        .strip()
-            )
-        print("=" * 80)
-        print(response)
-        print("=" * 80)
-
-        decoder = json.JSONDecoder()
-
-        start = response.find("{")
-
-        if start == -1:
-            raise ValueError("No JSON object found")
-
-        nutrition, _ = decoder.raw_decode(response[start:])
-
-        # Always set meal from the original input so special characters in the
-        # description never corrupt the JSON the model returns.
-        nutrition["meal"] = meal_description
-
-        # Sanity check: calories should roughly match macros
-        estimated = (
-            nutrition["protein"] * 4 +
-            nutrition["carbs"] * 4 +
-            nutrition["fat"] * 9
-        )
-
-        if abs(estimated - nutrition["calories"]) > 100:
-            nutrition["calories"] = estimated
-
-        return jsonify(nutrition)
-
-    except json.JSONDecodeError as e:
-        return jsonify({
-            "error": str(e),
-            "raw": response
-        }), 500
-
+        return jsonify(food_lookup.analyze(meal_description, generate, USDA_API_KEY))
     except Exception as e:
+        print(f"Meal analysis failed: {e}")
         return jsonify({"error": str(e)}), 500
+
 
 @app.route("/api/family-plan", methods=["POST"])
 def family_plan():
