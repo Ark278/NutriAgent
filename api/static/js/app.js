@@ -454,6 +454,15 @@ function openAnalyzeAndLog() {
   modal.show();
 }
 
+// Analysis sentence plus where each number came from (INDB / IFCT / USDA / AI estimate).
+function mealResultText(data) {
+  const lines = (data.items || []).map(i =>
+    `• ${i.food}, ${i.grams} g → ${i.match} [${i.source}]: ${Math.round(i.calories)} kcal, ` +
+    `P ${i.protein} g, C ${i.carbs} g, F ${i.fat} g` + (i.note ? ` (${i.note})` : ""));
+  return [data.analysis, `Total: ${data.calories} kcal, P ${data.protein} g, C ${data.carbs} g, F ${data.fat} g, fiber ${data.fiber} g`,
+          ...lines].filter(Boolean).join("\n");
+}
+
 async function aiAnalyzeForLog() {
   const input = document.getElementById("aiAnalyzeInput").value.trim();
   if (!input) { showToast("Please describe a meal", "danger"); return; }
@@ -470,38 +479,16 @@ async function aiAnalyzeForLog() {
       body: JSON.stringify({ meal: input }),
     });
     const data = await res.json();
-    if (data.analysis) {
-      resultEl.textContent = data.analysis;
-      resultEl.classList.remove("d-none");
+    if (data.error) { showToast(data.error, "danger"); return; }
 
-      // Broader regex patterns — handle varied Llama/Granite output formats
-      // e.g. "Total Calories: 450", "~500 kcal", "Calories: approximately 380"
-      if (data.error) {
-          showToast(data.error, "danger");
-          return;
-      }
-
-      resultEl.textContent = data.analysis;
-      resultEl.classList.remove("d-none");
-
-      document.getElementById("ai-meal-name").value =
-          data.meal;
-
-      document.getElementById("ai-calories").value =
-          data.calories;
-
-      document.getElementById("ai-protein").value =
-          data.protein;
-
-      document.getElementById("ai-carbs").value =
-          data.carbs;
-
-      document.getElementById("ai-fat").value =
-          data.fat;
-
-      logForm.classList.remove("d-none");
-      logForm.classList.remove("d-none");
-    }
+    resultEl.textContent = mealResultText(data);
+    resultEl.classList.remove("d-none");
+    document.getElementById("ai-meal-name").value = data.meal;
+    document.getElementById("ai-calories").value  = data.calories;
+    document.getElementById("ai-protein").value   = data.protein;
+    document.getElementById("ai-carbs").value     = data.carbs;
+    document.getElementById("ai-fat").value       = data.fat;
+    logForm.classList.remove("d-none");
   } catch { showToast("Analysis failed", "danger"); }
   finally { toggleBtn("aiAnalyzeBtn", false); }
 }
@@ -637,7 +624,7 @@ async function analyzeMeal() {
       body: JSON.stringify({ meal: input }),
     });
     const data = await res.json();
-    resultEl.textContent = data.analysis || data.error;
+    resultEl.textContent = data.error || mealResultText(data);
     resultEl.classList.remove("d-none");
   } catch { resultEl.textContent = "Analysis failed. Check your connection."; resultEl.classList.remove("d-none"); }
   finally { toggleBtn("analyzeBtn", false); }
