@@ -136,21 +136,32 @@ nutrition-agent/
 
 `/api/analyze-meal` does not let the LLM guess the numbers:
 
-1. Granite splits the meal into foods, portions and grams, plus other names each food is listed under.
+1. Granite splits the meal into foods, amounts, other names each food goes by, and a rough calorie guess.
 2. Each food is looked up in `api/data/foods.csv` (Indian and USDA data, values per 100 g) with spelling-tolerant search. Everything is bundled, so there are no API keys or network calls besides Granite.
-3. Granite picks the matching entry from those candidates, or "none".
-4. Python scales each match by its grams and adds up the totals. Foods with no match fall back to an AI estimate and are marked `"source": "AI estimate"`.
-5. Granite writes a one-line comment on the totals.
+3. Granite picks the matching entry from those candidates, or "none". If its answer can't be read, a near-exact name match is used.
+4. Python works out the grams (household measures, or the dish's own INDB serving weight for "3 roti" or "1 plate"), scales the entry and adds up the totals.
+5. A match that is more than 4x off Granite's rough calorie guess is treated as the wrong food. Foods with no usable match get an AI estimate, marked `"source": "AI estimate"` with a `note` saying why.
+6. Granite writes a one-line comment on the totals.
 
-The response keeps `calories`, `protein`, `carbs`, `fat`, `fiber`, `analysis` and `meal`, and adds `items`, a per-food breakdown with its source.
+The response keeps `calories`, `protein`, `carbs`, `fat`, `fiber`, `analysis` and `meal`, and adds `items`: per food, the grams, the matched entry, its `source`, and `how` it was chosen (`database`, `search` or `estimate`). Granite's raw answers are printed to the server log (Vercel logs) with an `[analyze-meal]` prefix.
 
 Data sources:
 - **INDB**: [Indian Nutrient Databank](https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-) (2024), about 1,000 cooked Indian dishes with serving sizes.
 - **IFCT 2017**: Indian Food Composition Tables (NIN), 528 raw foods, via the [`@ifct2017/compositions`](https://www.npmjs.com/package/@ifct2017/compositions) package.
-- **USDA**: [FoodData Central](https://fdc.nal.usda.gov/download-datasets) Foundation Foods and SR Legacy CSV downloads (public domain), about 8,000 generic foods.
+- **USDA**: [FoodData Central](https://fdc.nal.usda.gov/download-datasets) SR Legacy CSV download (public domain), about 7,500 generic foods. The build also accepts the Foundation Foods zip.
 
-To rebuild `foods.csv` from fresh downloads: `python scripts/build_food_db.py INDB.xlsx index.csv FoodData_Central_foundation_food_csv_*.zip FoodData_Central_sr_legacy_food_csv_*.zip`.
-Tests: `python -m unittest discover tests`.
+`scripts/build_food_db.py` cleans the data while building it and prints what it dropped:
+- INDB deep-fried dishes that count all the frying oil (poori at 738 kcal/100 g with 78 g fat; real poori is about 300) and INDB rows whose calories don't match their own macros.
+- Dry, uncooked grains and pulses (raw dal is about 330 kcal/100 g, cooked dal 60 to 120) and unprepared packet mixes.
+- IFCT oils and ghee list 0 kcal; their calories are recomputed from fat.
+- `EXTRA_ALIASES` adds everyday names the tables don't use (dal tadka, chole, chai, curd, phulka...).
+
+To rebuild `foods.csv`: `python scripts/build_food_db.py INDB.xlsx index.csv FoodData_Central_sr_legacy_food_csv_*.zip`.
+
+### Testing meal analysis
+
+- `python -m unittest discover tests` runs without IBM credentials. It checks the data (impossible values, frying-oil rows, raw staples), that everyday foods find the right entry, portion weights, odd Granite answers, and the meals in `tests/golden_meals.json` against realistic calorie ranges.
+- `python scripts/eval_meals.py` sends the same meals to the real Granite model and reports which land outside their range. `python scripts/eval_meals.py "2 roti and dal"` shows the breakdown for any meal. Add a meal to `golden_meals.json` whenever you find a wrong result.
 
 ---
 

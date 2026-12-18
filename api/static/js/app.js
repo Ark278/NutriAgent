@@ -458,7 +458,7 @@ function openAnalyzeAndLog() {
 function mealResultText(data) {
   const lines = (data.items || []).map(i =>
     `• ${i.food}, ${i.grams} g → ${i.match} [${i.source}]: ${Math.round(i.calories)} kcal, ` +
-    `P ${i.protein} g, C ${i.carbs} g, F ${i.fat} g`);
+    `P ${i.protein} g, C ${i.carbs} g, F ${i.fat} g` + (i.note ? ` (${i.note})` : ""));
   return [data.analysis, `Total: ${data.calories} kcal, P ${data.protein} g, C ${data.carbs} g, F ${data.fat} g, fiber ${data.fiber} g`,
           ...lines].filter(Boolean).join("\n");
 }

@@ -1,6 +1,6 @@
 source,code,name,aliases,kcal,protein,carbs,fat,fiber,serving_unit,serving_g
-INDB,ASC001,Hot tea (Garam Chai),Garam Chai,16.14,0.39,2.58,0.53,0.0,tea cup,211
-INDB,ASC002,Instant coffee,,23.16,0.64,3.65,0.75,0.0,tea cup,450
+INDB,ASC001,Hot tea (Garam Chai),Garam Chai; chai; tea; masala chai; milk tea; tea with milk; adrak chai; cutting chai,16.14,0.39,2.58,0.53,0.0,tea cup,211
+INDB,ASC002,Instant coffee,coffee; milk coffee; coffee with milk; filter coffee,23.16,0.64,3.65,0.75,0.0,tea cup,450
 INDB,ASC003,Espreso coffee,,51.54,1.75,6.62,2.14,0.0,tea cup,159
 INDB,ASC004,Iced tea,,10.34,0.03,2.7,0.01,0.0,tall glass,320
 INDB,ASC005,Raw mango drink (Aam panna),Aam panna,35.92,0.16,9.05,0.03,0.61,tall glass,268
@@ -19,7 +19,7 @@ INDB,ASC018,Pineapple milkshake (Ananas milkshake),Ananas milkshake,55.72,1.66,7
 INDB,ASC019,Orange milkshake (Narangi milkshake),Narangi milkshake,57.42,1.86,7.11,2.52,0.0,tall glass,319
 INDB,ASC020,Egg nog,,97.14,4.78,8.15,5.11,0.02,tall glass,304
 INDB,ASC021,Sweet Lassi (Meethi lassi),Meethi lassi,35.66,1.29,6.51,0.68,0.0,tall glass,442
-INDB,ASC022,Lassi (salted),salted,18.84,1.35,1.86,0.72,0.02,tall glass,423
+INDB,ASC022,Lassi (salted),salted; chaas; chhaas; chhachh; masala chaas; buttermilk,18.84,1.35,1.86,0.72,0.02,tall glass,423
 INDB,ASC023,Cheese and chilli sandwich,,218.11,6.8,27.4,9.78,2.08,triangle,56
 INDB,ASC024,Egg sandwich (Ande ka sandwich),Ande ka sandwich,285.96,8.69,29.16,15.8,1.88,triangle,51
 INDB,ASC025,Cucumber sandwich (Kheere ka sandwich),Kheere ka sandwich,188.6,4.8,25.77,8.0,2.45,triangle,61
@@ -43,7 +43,6 @@ INDB,ASC042,Paneer pea sandwich (toasted) (Paneer matar ka sandwich),toasted; Pa
 INDB,ASC043,Chicken sandwich (toasted),toasted,167.37,12.08,18.82,5.32,1.64,toasted triangle,86
 INDB,ASC044,Pea keema sandwich (toasted) (Matar aur keema ka sandwich),toasted; Matar aur keema ka sandwich,171.78,11.06,20.26,5.61,2.45,toasted triangle,85
 INDB,ASC045,Classic club sandwich,,200.83,6.74,18.49,11.56,1.62,triangle,224
-INDB,ASC046,Sesame toast,,495.19,1.9,11.15,49.38,1.32,toasted triangle,62
 INDB,ASC047,Cracked wheat porridge (Meetha daliya),Meetha daliya,81.57,2.64,8.87,4.08,0.62,bowl,403
 INDB,ASC048,Semolina porridge (Suji/Rava daliya),Suji/Rava daliya,100.89,3.75,12.39,4.08,0.7,bowl,278
 INDB,ASC050,Oatmeal Porridge,,72.85,2.6,8.77,3.22,0.39,bowl,398
@@ -55,9 +54,8 @@ INDB,ASC055,Puffed wheat (Murmure/Moori),Murmure/Moori,113.32,3.62,15.67,4.04,0.
 INDB,ASC056,Boiled egg (Ubla anda),Ubla anda,45.35,4.43,0.12,3.04,0.11,egg,151
 INDB,ASC057,Fried Egg,,223.67,11.59,0.31,19.62,0.29,egg,58
 INDB,ASC058,Poached egg,,123.87,11.98,0.37,8.19,0.3,egg,56
-INDB,ASC059,Scrambled egg (Ande ki bhurji),Ande ki bhurji,155.97,10.29,1.35,12.21,0.24,egg,70
+INDB,ASC059,Scrambled egg (Ande ki bhurji),Ande ki bhurji; egg bhurji; anda bhurji; scrambled eggs,155.97,10.29,1.35,12.21,0.24,egg,70
 INDB,ASC060,Baked egg,,218.85,11.88,15.42,12.65,1.03,egg,101
-INDB,ASC061,Plain omelette/omlet,,272.41,9.66,0.64,25.74,0.12,omelette,143
 INDB,ASC062,Stuffed egg omelette/omlet,,203.51,8.6,2.3,17.77,0.75,omelette,262
 INDB,ASC063,Pancake,,203.36,5.68,20.49,10.82,0.65,pancake,42
 INDB,ASC064,Keema pancake,,176.27,9.01,9.56,11.25,0.84,pancake,110
@@ -67,26 +65,11 @@ INDB,ASC067,Khoa and coconut pancake,,271.98,6.98,27.32,15.29,1.65,pancake,71
 INDB,ASC068,Brown stock,,21.32,1.95,0.25,1.38,0.09,cup,486
 INDB,ASC069,Vegetable stock,,17.6,0.3,0.96,1.38,0.38,cup,415
 INDB,ASC070,Chicken stock,,29.88,3.69,0.37,1.51,0.1,cup,376
-INDB,ASC079,Clear tomato soup (Tamatar ka soup),Tamatar ka soup,80.07,4.79,3.45,12.22,1.96,soup bowl,398
-INDB,ASC080,Lentil soup,,31.17,9.65,3.94,11.68,2.57,soup bowl,389
-INDB,ASC081,Chicken consomme (Clear chicken soup),Clear chicken soup,47.94,11.47,1.19,12.02,1.57,soup bowl,226
-INDB,ASC082,Cream of tomato soup,,97.81,4.61,3.93,13.12,1.38,soup bowl,462
-INDB,ASC083,Cream of green peas soup,,127.84,7.13,6.75,14.78,2.95,soup bowl,409
-INDB,ASC084,Cream of spinach soup,,100.54,5.21,3.45,13.31,1.74,soup bowl,463
-INDB,ASC085,Cream of mixed vegetable soup,,59.65,6.84,4.93,9.05,2.14,soup bowl,362
-INDB,ASC086,Cream of mushroom soup,,117.28,6.64,3.74,15.5,1.34,soup bowl,375
-INDB,ASC087,Chicken sweet corn soup,,28.32,14.48,1.63,12.59,0.47,soup bowl,242
-INDB,ASC088,Minestrone soup,,42.66,9.3,3.71,11.09,1.92,soup bowl,230
-INDB,ASC089,Egg drop soup,,26.64,12.93,1.1,13.52,0.81,soup bowl,318
-INDB,ASC090,Chinese cabbage and meat ball soup,,484.31,5.21,1.43,56.57,0.57,soup bowl,465
-INDB,ASC091,French onion soup,,55.61,11.41,4.28,14.39,1.01,soup bowl,352
 INDB,ASC092,Hot and sour soup,,31.51,3.12,1.78,1.31,0.6,soup bowl,393
-INDB,ASC093,Talaumein soup,,35.63,10.12,4.17,12.78,1.94,soup bowl,369
 INDB,ASC094,Cold cucumber soup (Thanda kheere ka soup),Thanda kheere ka soup,48.03,2.99,4.58,1.99,0.88,soup bowl,188
-INDB,ASC095,Cold summer garden soup,,49.19,8.57,2.65,14.08,1.86,soup bowl,307
-INDB,ASC096,Chapati/Roti,,202.31,5.88,35.65,3.56,6.31,chapati,36
-INDB,ASC097,Plain parantha/paratha,,298.3,5.06,30.69,16.86,5.43,parantha,56
-INDB,ASC098,Potato parantha/paratha (Aloo ka parantha/paratha),Aloo ka parantha/paratha,205.04,3.7,23.92,10.22,4.18,parantha,93
+INDB,ASC096,Chapati/Roti,roti; chapati; chapathi; phulka; fulka; wheat roti; tawa roti,202.31,5.88,35.65,3.56,6.31,chapati,36
+INDB,ASC097,Plain parantha/paratha,paratha; parantha; plain paratha,298.3,5.06,30.69,16.86,5.43,parantha,56
+INDB,ASC098,Potato parantha/paratha (Aloo ka parantha/paratha),Aloo ka parantha/paratha; aloo paratha; aloo parantha; potato paratha,205.04,3.7,23.92,10.22,4.18,parantha,93
 INDB,ASC099,Radish parantha/paratha (Mooli ka parantha/paratha),Mooli ka parantha/paratha,183.52,3.3,20.54,9.53,4.32,parantha,100
 INDB,ASC100,Cauliflower parantha/paratha (Phoolgobhi ka parantha/paratha),Phoolgobhi ka parantha/paratha,178.07,3.73,18.84,9.47,4.68,parantha,102
 INDB,ASC101,Dal parantha/paratha,,268.24,6.78,30.03,13.05,6.46,parantha,77
@@ -95,18 +78,12 @@ INDB,ASC103,Pea parantha/paratha (Matar ka parantha/paratha),Matar ka parantha/p
 INDB,ASC104,Keema parantha/paratha,,238.09,9.41,18.36,13.91,3.44,parantha,100
 INDB,ASC105,Paneer parantha/paratha,,262.97,7.98,24.33,14.62,4.0,parantha,85
 INDB,ASC106,Besan and spinach parantha/paratha (Besan aur palak ka parantha/paratha),Besan aur palak ka parantha/paratha,216.49,5.54,21.39,12.09,4.39,parantha,82
-INDB,ASC107,Poori,,737.63,1.35,8.22,77.61,1.46,poori,125
-INDB,ASC108,Spinach poori (Palak poori),Palak poori,684.25,1.42,7.76,71.86,1.55,poori,135
-INDB,ASC109,Methi poori,,710.02,1.45,7.98,74.6,1.61,poori,130
-INDB,ASC110,Dal stuffed poori,,785.16,2.08,10.14,81.69,1.96,poori,119
-INDB,ASC111,Potato stuffed poori (Aloo ki poori),Aloo ki poori,776.74,1.52,9.4,81.35,1.64,poori,119
 INDB,ASC112,Tandoori parantha/paratha,,295.37,5.08,30.74,16.51,5.44,parantha,56
-INDB,ASC113,Boiled rice (Uble chawal),Uble chawal,117.19,2.6,25.72,0.18,1.25,plate,300
+INDB,ASC113,Boiled rice (Uble chawal),Uble chawal; rice; white rice; plain rice; steamed rice; cooked rice; chawal; bhaat,117.19,2.6,25.72,0.18,1.25,plate,300
 INDB,ASC114,Plain pulao,,140.21,2.34,21.82,4.62,1.69,plate,308
 INDB,ASC115,Mixed vegetable pulao,,113.05,2.72,17.49,3.33,2.67,plate,438
 INDB,ASC116,Mushroom pulao,,124.29,2.52,19.02,4.03,1.88,plate,358
 INDB,ASC117,Sprouted moong pulao,,112.97,2.19,17.49,3.61,1.78,plate,408
-INDB,ASC118,Paneer pulao,,581.91,1.98,8.76,59.81,0.62,plate,838
 INDB,ASC119,Peanut pulao,,193.28,5.32,21.18,9.51,2.9,plate,358
 INDB,ASC120,Navratan pulao,,261.71,6.2,36.98,9.45,3.82,plate,183
 INDB,ASC121,Green chickpeas pulao (Choliya pulao/Hare chane ka pulao),Choliya pulao/Hare chane ka pulao,173.43,4.88,27.57,4.82,3.15,plate,358
@@ -122,36 +99,32 @@ INDB,ASC133,Macroni cheese pie,,170.63,5.85,21.1,7.48,0.4,casserole dish,240
 INDB,ASC134,Vegetable chowmein,,129.71,3.07,15.44,6.36,1.86,plate,300
 INDB,ASC135,Chicken chowmein,,151.33,6.33,13.3,8.23,1.64,plate,344
 INDB,ASC136,Cheese noodle ring,,133.67,6.22,13.96,6.12,1.27,plate,397
-INDB,ASC137,Spaghetti and cheese balls in tomato sauce,,508.32,2.41,7.82,52.08,0.59,plate,966
 INDB,ASC138,Penne platter,,177.4,5.04,20.87,8.71,1.09,plate,261
 INDB,ASC139,Pasta hot pot,,125.17,5.84,11.6,6.47,0.8,plate,831
 INDB,ASC140,Chicken lasagne,,187.49,10.45,13.9,10.36,0.11,plate,514
 INDB,ASC141,Fettuccine with spinach sauce,,129.21,3.1,12.19,7.83,0.77,plate,355
 INDB,ASC142,Naan,,286.45,8.05,51.75,4.99,1.91,naan,53
-INDB,ASC143,Bhatura,,793.2,1.63,10.73,82.56,0.38,bhatura,146
 INDB,ASC144,Idli,,137.54,4.64,28.18,0.33,2.31,idli,25
 INDB,ASC146,Masala dosa,,164.58,3.29,19.57,7.84,2.52,dosa,210
 INDB,ASC147,Semolina dosa (Suji/Rava dosa),Suji/Rava dosa,227.05,7.3,32.84,7.12,4.04,dosa,73
-INDB,ASC148,Onion tomato uttapam,,462.02,1.91,11.32,45.3,1.26,uttapam,139
 INDB,ASC149,Paneer kaathi roll,,285.94,6.92,20.1,19.55,2.4,kaathi roll,148
 INDB,ASC150,Makki ki roti,,263.97,3.49,24.19,16.85,5.19,roti,85
 INDB,ASC151,Washed moong dal (Dhuli moong ki dal),Dhuli moong ki dal,50.0,2.68,5.91,1.68,1.17,bowl,277
 INDB,ASC152,Washed urad dal (Dhuli urad ki dal),Dhuli urad ki dal,61.32,2.51,5.84,2.98,1.53,bowl,296
 INDB,ASC153,Split bengal gram with bottle gourd (Channa dal with ghiya/lauki),Channa dal with ghiya/lauki,73.25,2.79,7.1,3.6,2.72,bowl,279
 INDB,ASC154,Dry washed urad,,124.71,6.85,15.66,3.5,4.06,bowl,143
-INDB,ASC155,Mixed dal,,61.93,2.51,5.79,3.1,1.62,bowl,298
+INDB,ASC155,Mixed dal,dal; daal; dal tadka; dal tarka; dal fry; yellow dal; toor dal; tur dal; arhar dal; tuvar dal; plain dal; lentil curry,61.93,2.51,5.79,3.1,1.62,bowl,298
 INDB,ASC156,Whole moong (Moong ki dal),Moong ki dal,53.7,2.25,5.22,2.56,2.02,bowl,342
 INDB,ASC157,Whole masoor (Masoor ki dal),Masoor ki dal,54.05,2.28,5.37,2.52,1.98,bowl,342
 INDB,ASC158,Whole moth (Moth ki dal),Moth ki dal,55.0,2.01,5.74,2.62,1.85,bowl,342
 INDB,ASC159,Whole urad (Urad ki dal),Urad ki dal,53.8,2.21,5.05,2.62,2.32,bowl,339
 INDB,ASC160,Moti mahal dal (Urad rajmah mix dal),Urad rajmah mix dal,103.13,3.93,8.74,5.66,3.38,bowl,287
 INDB,ASC161,Black channa curry/Bengal gram curry (Kale chane ki curry),Kale chane ki curry,140.68,5.67,14.11,6.61,7.99,bowl,120
-INDB,ASC162,Chickpeas curry (Safed channa curry),Safed channa curry,163.43,6.1,19.98,6.84,4.73,bowl,120
+INDB,ASC162,Chickpeas curry (Safed channa curry),Safed channa curry; chole; chhole; chana masala; chole masala; chickpea curry; kabuli chana,163.43,6.1,19.98,6.84,4.73,bowl,120
 INDB,ASC163,Lobia curry,,148.99,6.06,17.88,5.62,4.57,bowl,120
 INDB,ASC164,Soyabean curry,,163.28,10.43,6.76,10.19,7.34,bowl,120
-INDB,ASC165,Kidney bean curry (Rajmah curry),Rajmah curry,143.73,5.95,16.38,5.77,5.83,bowl,120
+INDB,ASC165,Kidney bean curry (Rajmah curry),Rajmah curry; rajma; rajma masala; rajma curry,143.73,5.95,16.38,5.77,5.83,bowl,120
 INDB,ASC167,Sambar,,96.92,3.35,10.57,4.38,3.52,bowl,257
-INDB,ASC168,Besan kadhi with pakodies,,403.35,1.64,3.56,42.59,0.81,bowl,587
 INDB,ASC169,Khatta channa,,202.57,6.3,21.14,10.56,5.26,bowl,157
 INDB,ASC170,Sprouted moong dal chat,,32.47,1.35,6.01,0.32,1.35,plate,257
 INDB,ASC171,Potato cauliflower (Aloo gobhi),Aloo gobhi,106.18,1.9,5.99,8.13,3.02,bowl,176
@@ -179,34 +152,19 @@ INDB,ASC194,Pea vadi curry,,101.95,4.64,8.9,5.08,4.28,bowl,287
 INDB,ASC195,Paneer curry,,176.52,7.8,8.4,12.38,1.4,bowl,202
 INDB,ASC196,Lotus stem curry (Kamal kakdi curry),Kamal kakdi curry,110.34,1.53,9.24,7.25,3.14,bowl,202
 INDB,ASC197,Gravy for kofta,,125.59,1.75,6.31,10.35,1.96,bowl,139
-INDB,ASC198,Pea kofta curry (Matar kofta curry),Matar kofta curry,595.66,2.01,4.17,63.39,1.7,bowl,780
-INDB,ASC199,Spinach kofta curry (Palak kofta curry),Palak kofta curry,571.78,1.09,3.56,61.49,0.92,bowl,806
-INDB,ASC200,Paneer kofta curry,,670.91,2.39,3.27,72.06,0.4,bowl,701
-INDB,ASC201,Lotus stem kofta curry (Kamal kakdi kofta curry),Kamal kakdi kofta curry,633.56,0.96,5.01,67.76,1.01,bowl,731
-INDB,ASC202,Raw banana kofta curry (Kela kofta curry),Kela kofta curry,627.27,0.62,3.4,67.98,0.59,bowl,727
-INDB,ASC203,Cauliflower kofta curry (Phoolgobhi kofta curry),Phoolgobhi kofta curry,641.1,1.04,2.62,69.62,1.0,bowl,711
-INDB,ASC204,Cabbage kofta curry (Pattagobhi kofta curry),Pattagobhi kofta curry,639.81,0.98,2.87,69.4,0.9,bowl,713
-INDB,ASC205,Ghiya/Lauki Kofta Curry,,638.71,0.89,2.71,69.4,0.83,bowl,713
-INDB,ASC206,Spinach paneer kofta curry (Palak paneer kofta curry),Palak paneer kofta curry,606.03,1.43,2.94,65.41,0.75,bowl,763
-INDB,ASC207,Vegetarian egg kofta curry,,627.41,1.33,4.26,67.24,0.64,bowl,741
 INDB,ASC208,Baked vegetables,,88.99,3.67,8.44,4.44,2.34,bowl,302
 INDB,ASC209,Cauliflower musallam (Phoolgobhi musallam),Phoolgobhi musallam,58.83,1.89,4.48,3.55,3.06,bowl,216
 INDB,ASC210,Baked vegetables with spinach,,77.79,3.22,6.93,4.03,2.33,bowl,424
 INDB,ASC211,Baked potato with skin,,135.77,3.43,11.11,8.5,1.2,bowl,78
 INDB,ASC212,Shepherd's pie (vegetarian),vegetarian,135.63,5.04,12.03,7.3,2.23,bowl,271
 INDB,ASC213,Baked brinjal in tomato sauce,,38.63,1.58,4.13,1.62,2.34,bowl,431
-INDB,ASC214,Dum aloo,,682.33,0.7,3.33,74.01,0.68,bowl,671
 INDB,ASC215,Spinach paneer (Palak paneer),Palak paneer,77.68,4.03,4.43,4.76,1.91,bowl,296
-INDB,ASC216,Methi chaman,,475.62,1.54,2.78,50.91,0.53,bowl,1001
 INDB,ASC217,Sarson ka saag,,87.84,3.0,5.33,5.86,3.69,bowl,141
-INDB,ASC218,Jackfruit sabzi (Kathal ki sabzi),Kathal ki sabzi,625.4,0.69,3.4,67.6,1.02,bowl,361
 INDB,ASC219,Avial,,124.56,2.46,8.47,8.94,5.44,bowl,335
 INDB,ASC220,Al yakhani,,147.54,2.86,4.65,13.14,1.27,bowl,232
 INDB,ASC221,Shahi paneer,,156.5,5.06,6.64,12.34,1.4,bowl,259
-INDB,ASC222,Paneer in butter sauce,,145.61,6.99,9.7,8.81,1.5,bowl,157
+INDB,ASC222,Paneer in butter sauce,paneer butter masala; paneer makhani; butter paneer,145.61,6.99,9.7,8.81,1.5,bowl,157
 INDB,ASC223,Methi malai paneer,,194.98,7.34,8.15,14.76,1.47,bowl,193
-INDB,ASC224,Chilli paneer,,777.51,2.1,3.31,84.01,0.5,bowl,297
-INDB,ASC225,Paneer makhana korma,,775.82,3.24,4.63,82.76,0.21,bowl,607
 INDB,ASC226,Kadhai Paneer,,107.99,4.33,7.34,6.81,2.07,bowl,318
 INDB,ASC227,Roghan josh,,139.59,9.56,4.93,9.02,2.08,bowl,236
 INDB,ASC228,Spinach mutton (Palak mutton),Palak mutton,80.32,5.74,3.45,4.71,2.23,bowl,486
@@ -216,20 +174,13 @@ INDB,ASC231,Kashmiri mutton koftas (Gushtaba),Gushtaba,97.42,6.33,3.04,6.77,0.62
 INDB,ASC232,Mutton yakhni,,104.13,8.27,0.84,7.7,0.67,bowl,232
 INDB,ASC233,Chicken yakhni,,99.0,10.66,0.78,6.1,0.62,bowl,252
 INDB,ASC234,Mutton do piaza,,183.3,9.39,4.14,14.41,1.93,bowl,329
-INDB,ASC236,Mutton chops,,663.64,4.03,1.48,71.31,0.17,chop,350
-INDB,ASC237,Shammi kebab,,685.69,4.52,3.54,72.61,1.05,kabab,171
-INDB,ASC238,Scotch egg,,676.89,4.05,1.91,72.62,0.36,piece,342
 INDB,ASC239,Shepherd's pie (with minced meat),with minced meat,142.78,7.45,8.06,8.88,1.05,dish,188
 INDB,ASC240,Chicken curry,,129.22,11.79,3.38,7.57,1.41,bowl,248
 INDB,ASC241,Tandoori chicken,,145.2,16.26,2.34,7.93,0.5,chicken,1441
 INDB,ASC242,Butter chicken,,137.0,10.92,3.74,8.7,1.32,large piece,275
-INDB,ASC243,Chicken kebab,,729.41,3.71,1.11,78.89,0.21,kabab,124
 INDB,ASC244,Chilli chicken,,198.83,9.57,2.86,16.56,0.99,bowl,387
 INDB,ASC245,Fried chicken with tomato sauce (Fried chicken tamatar ki chutney kay saath),Fried chicken tamatar ki chutney kay saath,125.03,11.48,2.51,7.61,1.13,piece,124
 INDB,ASC246,Fish curry (Machli curry),Machli curry,111.13,8.76,3.77,6.69,1.89,bowl,254
-INDB,ASC247,Fried fish (Indian style) (Tali hui machli),Indian style; Tali hui machli,658.54,4.35,5.4,68.88,0.61,piece,354
-INDB,ASC248,Fried fish and Chips (English Style) (Tali hui machli aur chips),English Style; Tali hui machli aur chips,651.75,3.36,2.77,69.69,0.29,fillet,698
-INDB,ASC249,Tomato fish,,489.79,2.39,3.18,51.91,0.72,bowl,968
 INDB,ASC250,Baked fish with cheese sauce,,113.96,8.64,4.06,7.02,0.08,bowl,354
 INDB,ASC251,Fish tikka,,117.33,16.0,3.91,4.15,1.18,piece,35
 INDB,ASC252,Tandoori fish,,95.98,11.19,2.37,4.64,0.58,piece,234
@@ -254,10 +205,7 @@ INDB,ASC273,Cucumber raita (Kheere ka raita),Kheere ka raita,59.13,4.04,6.35,2.0
 INDB,ASC274,Carrot and spinach raita (Gajar aur palak ka raita),Gajar aur palak ka raita,56.83,4.0,5.83,1.99,1.39,bowl,178
 INDB,ASC275,Mint raita (Pudinay ka raita),Pudinay ka raita,77.59,5.64,7.65,2.96,0.34,bowl,105
 INDB,ASC276,Potato raita (Aloo ka raita),Aloo ka raita,75.38,4.22,10.24,2.04,0.75,bowl,158
-INDB,ASC277,Boondi raita,,687.72,2.19,3.96,73.83,0.46,bowl,329
 INDB,ASC278,Sweet raita (Meetha raita),Meetha raita,99.24,3.24,17.93,1.78,1.02,bowl,192
-INDB,ASC279,Dahi vadas/Dahi bhalla,,667.73,2.96,5.49,70.4,0.97,vada,172
-INDB,ASC280,Gunjia,,667.34,2.98,5.68,70.28,1.13,gunjia,175
 INDB,ASC281,Saunth/Sonth chutney with tamarind/imli,,141.53,1.01,33.55,0.15,0.93,teaspoon,18
 INDB,ASC282,Rice kheer (Chawal ki kheer),Chawal ki kheer,75.03,2.3,10.05,2.97,0.17,bowl,401
 INDB,ASC283,Makhana kheer,,107.85,3.31,12.88,5.0,0.11,bowl,278
@@ -321,41 +269,11 @@ INDB,ASC343,Gram flour ladoo (Besan ladoo),Besan ladoo,476.91,8.93,62.61,22.76,4
 INDB,ASC344,Sesame ladoo (Til ke ladoo),Til ke ladoo,396.96,10.7,43.5,19.64,7.72,ladoo,28
 INDB,ASC345,Chenna murki,,252.69,10.46,36.01,8.2,0.0,bowl,90
 INDB,ASC346,Milk cake,,127.41,3.01,9.13,8.93,0.06,slice,287
-INDB,ASC347,Ghujia/Lavang latika,,768.98,1.86,13.0,78.93,0.52,gunjia,106
 INDB,ASC348,Gulab Jamun with khoya,,586.06,2.03,26.09,53.23,0.07,gulab jamun,157
-INDB,ASC349,Mal pua,,566.68,1.71,17.56,54.64,0.62,malqura,150
 INDB,ASC350,Shahi tukre,,189.81,2.76,41.46,2.54,0.51,tukra,102
-INDB,ASC351,Potato pakora/pakoda (Aloo pakoda),Aloo pakoda,677.19,1.9,6.04,71.84,1.03,plate,674
-INDB,ASC352,Onion pakora/pakoda (Pyaaz ke pakode),Pyaaz ke pakode,674.61,1.9,5.41,71.84,1.11,plate,675
-INDB,ASC353,Cauliflower pakora/pakoda (Phoolgobhi ke pakode),Phoolgobhi ke pakode,671.63,1.98,4.52,71.86,1.26,plate,675
-INDB,ASC354,Mixed vegetable pakora/pakoda,,673.81,1.94,5.12,71.86,1.13,plate,675
-INDB,ASC355,Spinach pakora/pakoda (Palak pakoda),Palak pakoda,712.62,1.96,4.68,76.38,1.02,plate,635
-INDB,ASC356,Methi pakora/pakoda (Methi ke pakode),Methi ke pakode,713.25,2.06,4.68,76.39,1.18,plate,634
-INDB,ASC357,Egg pakora/pakoda (Ande ke pakode),Ande ke pakode,710.51,2.83,4.48,75.86,0.86,plate,645
-INDB,ASC358,Bread pakora/pakoda,,710.99,2.57,8.87,74.2,1.11,plate,654
-INDB,ASC359,Paneer pakora/pakoda,,718.12,3.27,5.52,76.05,0.89,plate,647
-INDB,ASC360,Potato bonda (Aloo bonda),Aloo bonda,632.84,1.09,4.53,67.8,0.83,bonda,179
-INDB,ASC361,Potato samosa (Aloo ka samosa),Aloo ka samosa,577.39,1.71,9.21,59.19,1.19,samosa,141
-INDB,ASC362,Minced meat samosa (Keema ka samosa),Keema ka samosa,620.99,4.43,6.14,64.26,0.39,samosa,135
-INDB,ASC363,Paneer and pea samosa (Paneer matar ka samosa),Paneer matar ka samosa,623.81,4.02,8.55,63.65,1.02,samosa,135
-INDB,ASC364,Mathri,,805.12,1.75,12.32,83.1,0.6,kachori,87
-INDB,ASC365,Khasta kachori,,712.73,2.51,12.81,72.27,0.97,kachori,101
-INDB,ASC366,Vegetable cutlet,,665.45,1.25,4.68,71.33,0.93,cutlet,338
-INDB,ASC367,Flattened rice cutlet (Chirwa cutlet/Chivda cutlet/Poha cutlet),Chirwa cutlet/Chivda cutlet/Poha cutlet,701.71,1.76,7.39,73.89,0.86,cutlet,331
-INDB,ASC368,Peanut cutlet (Mungfali ke cutlet),Mungfali ke cutlet,698.77,2.63,5.68,74.0,1.21,cutlet,339
-INDB,ASC369,Fish cutlet (Machli ka cutlet),Machli ka cutlet,654.64,2.77,3.13,70.11,0.54,cutlet,349
-INDB,ASC370,Paneer potato cutlet (Paneer aloo cutlet),Paneer aloo cutlet,672.94,2.47,5.23,71.4,0.41,cutlet,343
-INDB,ASC371,Spinach chickpeas cutlet (Palak channa dal cutlet),Palak channa dal cutlet,688.03,1.44,4.93,73.6,0.93,cutlet,328
-INDB,ASC372,Cheese toast,,785.37,1.98,5.49,84.11,0.31,toast,145
-INDB,ASC375,Vegetable burger,,519.93,3.26,13.69,50.63,1.7,burger,515
 INDB,ASC376,Cheese pizza,,249.5,5.79,30.62,12.43,1.95,piece,131
-INDB,ASC377,Vegetable seekh kebab,,690.73,1.57,5.32,73.72,0.59,kabab,165
-INDB,ASC378,Masala vada,,826.02,1.69,4.06,89.15,1.07,vada,270
-INDB,ASC379,Peanut sago vada (Sabudana mungfali vada),Sabudana mungfali vada,749.89,1.01,7.14,79.82,0.62,vada,306
-INDB,ASC380,Vegeterian scotch egg,,681.67,2.16,4.64,72.77,0.58,piece,334
 INDB,ASC381,Paneer shaslik/tikka,,93.85,5.11,7.98,4.49,1.23,plate,439
 INDB,ASC382,Peanut brittle (Moongfali ki chikki),Moongfali ki chikki,320.46,6.94,47.46,11.13,2.63,piece,25
-INDB,ASC383,Spring roll,,623.87,1.81,8.56,64.63,0.67,spring roll,94
 INDB,ASC384,Dry mango chutney (Sookhe aam ki chutney),Sookhe aam ki chutney,298.13,2.43,69.17,0.7,3.74,tablespoon,28
 INDB,ASC385,Peanut chutney (Mungfali ki chutney),Mungfali ki chutney,258.37,11.8,9.87,19.06,5.73,tablespoon,21
 INDB,ASC386,Coconut chutney (Nariyal ki chutney),Nariyal ki chutney,265.92,3.59,8.29,25.0,6.73,tablespoon,25
@@ -373,7 +291,6 @@ INDB,ASC404,Lemon meringue pie,,224.43,3.88,35.11,8.16,0.44,slice,157
 INDB,ASC405,Chocolate meringue pie,,214.76,4.98,28.8,9.17,0.37,slice,184
 INDB,ASC407,Cream puffs,,221.33,4.7,16.0,15.48,0.38,puff,72
 INDB,ASC408,Chocolate eclairs,,239.42,4.24,26.22,13.5,0.33,éclair,169
-INDB,ASC409,Cheese balls,,681.28,2.21,4.81,72.57,0.18,piece,59
 INDB,ASC411,Minced meat patties,,265.72,6.88,15.25,19.57,0.77,patty,130
 INDB,ASC412,Cheese patties,,324.01,7.38,22.23,22.67,1.24,patty,104
 INDB,ASC413,Hot cheese souffle,,177.1,9.18,5.41,13.23,0.12,bowl,297
@@ -413,15 +330,8 @@ INDB,ASC452,Short bread cookies,,443.09,6.03,64.82,17.98,1.57,biscuit,18
 INDB,ASC453,Coffee biscuit,,416.57,6.9,46.55,23.0,1.59,biscuit,17
 INDB,ASC454,Melting moments,,437.91,5.71,55.84,21.78,1.88,biscuit,17
 INDB,ASC455,Ginger biscuit (Adarak ke biscuit),Adarak ke biscuit,417.91,5.98,58.44,18.31,1.49,biscuit,13
-INDB,ASC456,Soyabean muthias,,839.33,2.46,3.7,90.45,1.47,muthia,134
-INDB,ASC457,Soyabean tikki,,698.17,3.53,4.39,74.02,2.2,tikki,166
-INDB,ASC458,Soyabean namak paras,,838.46,2.65,4.65,89.83,1.41,plate,274
 INDB,ASC459,Peanut burfi (Moongfali ki burfi),Moongfali ki burfi,550.99,9.31,48.14,36.84,4.09,burfi,21
-INDB,ASC460,Spinach peanut namak paras (Palak moongfali namak paras),Palak moongfali namak paras,740.16,1.65,6.62,78.51,0.81,plate,316
-INDB,ASC461,Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela),Besan suji chilla/cheela,758.89,2.08,7.63,80.04,1.39,cheela,150
-INDB,ASC462,Rice moong dal cheela (Chawal aur moong dal ka cheela),Chawal aur moong dal ka cheela,798.26,2.74,11.13,82.44,1.18,cheela,146
 INDB,ASC463,Split bengal gram sweet rice (Channa dal sweet rice),Channa dal sweet rice,190.21,4.15,41.07,0.64,2.23,plate,220
-INDB,ASC464,Sweet poori (Meethi poori),Meethi poori,782.75,2.12,14.26,79.63,1.54,poori,153
 INDB,ASC465,Wheat flour and moong dal burfi (Atta aur moong dal ki burfi),Atta aur moong dal ki burfi,441.08,9.84,60.0,18.41,6.02,piece,26
 INDB,ASC466,Spinach burfi (Palak burfi),Palak burfi,121.17,2.71,12.76,6.81,1.17,piece,87
 INDB,ASC467,Sweet split chickpea roti (Sweet channa dal roti/Puranpoli),Sweet channa dal roti/Puranpoli,366.59,9.51,62.66,7.93,8.16,roti,53
@@ -430,7 +340,6 @@ INDB,ASC469,Sprouted moong poha,,192.6,5.59,26.6,6.89,3.13,plate,191
 INDB,ASC470,Pearl millet ladoo (Bajra ladoo),Bajra ladoo,319.66,9.61,50.98,8.06,6.0,ladoo,47
 INDB,ASC471,Paushtik ladoo,,485.87,7.65,60.34,24.98,4.57,ladoo,35
 INDB,ASC472,Paushtik roti,,149.26,7.17,26.59,1.51,5.74,roti,43
-INDB,ASC473,Semolina carrot vada (Suji gajar vada),Suji gajar vada,699.53,1.56,6.52,74.07,1.07,vada,163
 INDB,ASC474,Dhokla,,216.49,13.45,30.68,5.28,4.95,piece,40
 INDB,BFP007,Kashmiri tea (Kehwa),Kehwa,24.9,0.17,5.23,0.51,0.16,tea cup,257
 INDB,BFP008,Steeped hot coffee,,15.91,0.39,3.01,0.33,0.0,tea cup,202
@@ -463,33 +372,15 @@ INDB,BFP058,Spanish omelette/omlet,,157.45,8.25,5.1,11.44,2.54,egg,152
 INDB,BFP059,Mixed stock,,25.19,2.06,0.33,1.71,0.15,cup,910
 INDB,BFP060,Meat stock,,24.48,2.1,0.0,1.78,0.0,cup,870
 INDB,BFP062,White stock,,6.99,0.07,0.4,0.56,0.17,cup,765
-INDB,BFP065,Meat consomme (with mutton),with mutton,29.76,14.86,0.51,13.68,0.71,bowl,620
-INDB,BFP066,Consomme au julienne,,27.76,12.49,1.49,10.66,1.38,bowl,770
-INDB,BFP067,Consomme au vermicelli,,29.94,15.23,1.3,12.98,0.81,bowl,627
-INDB,BFP072,Green pea soup (Matar ka soup),Matar ka soup,39.81,11.06,3.63,12.9,2.49,bowl,556
-INDB,BFP073,Spinach soup (Palak ka soup),Palak ka soup,32.59,10.54,3.03,14.26,1.98,bowl,503
-INDB,BFP074,Mixed vegetable soup,,35.71,8.22,2.95,11.66,1.64,bowl,441
-INDB,BFP075,Cheese soup,,41.13,12.39,1.87,17.07,1.8,bowl,445
-INDB,BFP076,Mulligatawny soup,,54.42,11.26,8.24,13.28,2.6,bowl,349
-INDB,BFP079,Cream of carrot soup,,59.77,8.27,5.69,12.35,1.98,bowl,466
-INDB,BFP080,Cream of broccoli soup,,56.14,8.97,3.72,12.75,1.89,bowl,461
-INDB,BFP082,Cream of potato soup,,60.2,8.1,6.14,12.05,1.51,bowl,476
-INDB,BFP087,Almond soup (Badam ka soup),Badam ka soup,78.65,10.13,3.68,13.8,0.91,bowl,477
 INDB,BFP088,Cold cucumber cream soup,,11.88,0.34,1.76,0.34,0.73,bowl,383
 INDB,BFP089,Cold tomato soup,,16.9,0.11,0.59,1.56,0.16,bowl,275
 INDB,BFP090,Chicken stew,,127.55,7.19,4.44,8.91,1.82,bowl,297
 INDB,BFP091,Veg paneer stew,,145.55,6.98,10.22,8.41,3.08,bowl,237
 INDB,BFP108,Onion-green chilli parantha/paratha (Pyaaz aur hari mirch ka parantha/paratha),Pyaaz aur hari mirch ka parantha/paratha,191.27,4.37,26.37,7.27,5.16,parantha,76
 INDB,BFP110,Methi parantha/paratha,,148.36,4.27,22.19,4.34,5.09,parantha,91
-INDB,BFP114,Bathua poori,,598.79,2.35,13.85,59.14,1.87,poori,91
-INDB,BFP115,Gram flour poori (Besan poori),Besan poori,697.66,2.59,10.93,71.51,1.94,poori,75
-INDB,BFP116,Beetroot poori (Chukandar ki poori),Chukandar ki poori,527.66,1.91,12.29,52.18,1.4,poori,103
-INDB,BFP117,Peas poori (Matar ki poori),Matar ki poori,592.83,3.04,14.92,57.69,2.25,poori,84
-INDB,BFP118,Peas kachori (Matar kachori),Matar kachori,584.68,3.21,13.25,57.51,2.03,kachori,108
 INDB,BFP122,Pizza,,146.77,6.85,9.94,8.72,1.71,slice,297
 INDB,BFP124,Bacon and mushroom pancake,,157.67,6.82,8.47,10.6,1.59,pancake,122
 INDB,BFP125,Cheese and tomato pancake,,147.39,5.15,10.66,9.28,1.06,pancake,110
-INDB,BFP127,Minced meat pancake (with chicken),with chicken,116.04,12.01,8.18,10.48,0.7,pancake,134
 INDB,BFP132,Eggplant/Brinjal rice (Vangi bhat),Vangi bhat,184.8,5.28,31.74,3.67,4.44,plate,291
 INDB,BFP133,Kashmiri 'tahar',,98.21,1.95,19.11,1.37,0.98,plate,326
 INDB,BFP134,Cumin pulao (Jeera/Zeera pulao),Jeera/Zeera pulao,135.24,2.47,23.61,3.2,1.4,plate,271
@@ -499,7 +390,7 @@ INDB,BFP138,Black channa pulao/ Bengal gram pulao (Kale chane ka pulao),Kale cha
 INDB,BFP141,Mutton pulao,,130.77,6.52,11.26,10.78,1.65,plate,663
 INDB,BFP142,Chicken pulao,,108.24,6.07,11.17,8.48,1.64,plate,668
 INDB,BFP143,Mexican rice,,120.57,4.62,14.21,4.88,1.64,plate,518
-INDB,BFP144,Plain khitchdi (Plain khichri/khichdi),Plain khichri/khichdi,57.03,1.72,10.04,1.01,0.85,small bowl,574
+INDB,BFP144,Plain khitchdi (Plain khichri/khichdi),Plain khichri/khichdi; khichdi; khichri; khichadi; dal khichdi; moong dal khichdi,57.03,1.72,10.04,1.01,0.85,small bowl,574
 INDB,BFP147,Instant idli (with semolina),with semolina,247.29,9.16,43.4,3.61,7.13,idli,35
 INDB,BFP148,Plain dosa,,380.91,10.34,64.08,8.43,5.23,dosa,36
 INDB,BFP150,Masala dosa mixed vegetable fillings,,144.53,4.84,23.02,3.26,4.31,dosa,277
@@ -507,7 +398,6 @@ INDB,BFP151,Masala dosa paneer fillings,,243.12,10.31,29.76,8.84,3.11,dosa,197
 INDB,BFP152,Uttapam,,255.95,6.18,36.28,9.03,4.4,uttapam,68
 INDB,BFP153,Appam,,267.7,3.12,13.28,22.63,6.19,appam,153
 INDB,BFP154,Beans and macaroni,,136.08,4.58,14.24,7.01,2.05,plate,254
-INDB,BFP155,Spaghetti bolognese,,97.43,9.35,10.04,9.51,1.08,shallow dish,374
 INDB,BFP157,Meat and macaroni casserole,,161.55,9.15,16.12,10.17,1.19,small casserole dish,400
 INDB,BFP158,Spaghetti with meat balls and tomato sauce,,158.13,5.61,10.46,10.64,1.11,shallow dish,556
 INDB,BFP159,Spaghetti with paneer balls and tomato sauce,,158.54,3.95,12.72,10.44,1.25,shallow dish,496
@@ -526,41 +416,31 @@ INDB,BFP185,Kabuli channa curry,,68.57,2.92,7.63,3.06,1.12,bowl,356
 INDB,BFP187,Besan gatte curry,,189.38,7.75,16.26,10.72,3.25,bowl,256
 INDB,BFP190,Dry masala chops,,135.07,9.08,3.3,9.54,0.86,chops,148
 INDB,BFP194,Mutton korma,,115.64,7.09,2.53,8.54,0.78,bowl,366
-INDB,BFP196,Shahi keema kofta curry,,418.13,4.14,1.73,43.83,0.91,bowl,617
 INDB,BFP197,Minced meat ball curry,,109.79,6.82,2.86,7.85,1.49,bowl,373
 INDB,BFP198,Boti kebab,,132.86,9.22,3.06,9.27,0.76,kebab,55
 INDB,BFP199,Mutton seekh kebab,,133.94,11.25,3.11,8.43,1.88,kebab,45
-INDB,BFP201,Indian lamb and egg curry (Nargisi kofta),Nargisi kofta,335.75,3.84,2.07,34.7,0.6,kofta,391
-INDB,BFP203,Soya chunks sweet and sour (Nutrinugget sweet and sour),Nutrinugget sweet and sour,500.94,2.85,3.27,55.99,0.86,bowl,462
 INDB,BFP204,Soya chunks korma (Nutrinugget korma),Nutrinugget korma,131.43,3.86,7.67,9.5,2.57,bowl,249
 INDB,BFP205,Mushroom matar,,70.77,2.79,5.33,4.11,3.13,bowl,263
 INDB,BFP206,Soya chunks and peas (Nutrinugget matar),Nutrinugget matar,82.62,3.03,5.82,5.11,2.86,bowl,223
-INDB,BFP207,Vegetable yakhni,,406.06,1.18,1.94,43.8,0.61,bowl,574
 INDB,BFP208,Spinach mushroom (Palak mushroom),Palak mushroom,47.63,1.94,2.95,2.96,2.27,bowl,295
-INDB,BFP210,Vegetarian nargisi kofta curry,,332.15,2.29,6.58,32.94,0.86,kofta,399
 INDB,BFP212,Roast chicken,,199.9,20.49,0.1,13.06,0.03,joint,133
 INDB,BFP214,Shahi chicken masala,,163.7,9.82,4.07,12.02,0.96,bowl,349
 INDB,BFP216,Tomato chicken,,111.68,10.57,2.13,6.71,1.42,bowl,176
 INDB,BFP217,Creamy chicken,,152.87,13.52,3.13,9.57,0.69,bowl,217
 INDB,BFP218,Broccoli chicken ala king,,119.56,7.97,5.34,7.57,1.92,bowl,236
 INDB,BFP220,Ginger chicken,,129.17,8.24,5.6,8.24,1.21,bowl,384
-INDB,BFP221,Chicken sweet and sour,,445.09,6.92,2.67,47.59,0.58,bowl,562
 INDB,BFP222,Chicken korma,,147.96,9.83,5.43,9.67,1.82,bowl,347
 INDB,BFP223,Bengal fish curry (Bengali machli curry),Bengali machli curry,109.43,7.26,4.42,7.03,1.93,bowl,310
-INDB,BFP226,Fish finger,,542.9,5.66,4.47,55.82,0.34,fillet,444
 INDB,BFP229,Fish in coconut milk (Nariyal ke doodh ke saath machli),Nariyal ke doodh ke saath machli,86.21,8.66,2.73,4.43,1.52,dish,326
 INDB,BFP230,Prawn curry (with coconut) (Jhinga curry),with coconut; Jhinga curry,109.55,8.54,3.1,6.93,1.56,bowl,286
 INDB,BFP231,Baked stuffed fish,,121.96,16.14,2.12,5.43,0.38,fish,608
 INDB,BFP232,Fish pie,,120.9,9.25,7.74,5.77,0.76,pie,306
 INDB,BFP233,Crispy baked fish,,138.4,10.95,9.59,6.41,1.21,casserole dish,283
 INDB,BFP234,Fish souffle,,139.71,10.51,5.14,8.55,0.19,dish,295
-INDB,BFP239,Potato curry (Aloo ki sabzi),Aloo ki sabzi,89.56,1.52,10.42,4.47,2.42,bowl,202
+INDB,BFP239,Potato curry (Aloo ki sabzi),Aloo ki sabzi; aloo sabzi; aloo sabji; aloo curry; potato sabzi,89.56,1.52,10.42,4.47,2.42,bowl,202
 INDB,BFP240,Egg curry (Anda curry),Anda curry,117.52,5.38,4.03,8.81,2.09,bowl,152
 INDB,BFP241,Vegetable curry with coconut,,83.07,2.77,7.19,4.66,3.35,bowl,372
 INDB,BFP242,Curd with potatoes (Dahi aloo),Dahi aloo,59.9,1.56,7.15,2.72,1.19,bowl,379
-INDB,BFP246,Potato kofta curry (Aloo kofta curry),Aloo kofta curry,455.4,0.56,2.78,49.08,0.56,bowl,1020
-INDB,BFP249,Yam kofta curry (Zimikand/Suran kofta curry),Zimikand/Suran kofta curry,322.88,0.71,3.75,33.84,1.04,bowl,750
-INDB,BFP250,Jackfruit kofta curry (Kathal ka kofta curry),Kathal ka kofta curry,321.08,0.8,3.17,33.83,0.96,bowl,750
 INDB,BFP257,Spinach and potato (Palak aloo),Palak aloo,57.17,1.63,5.91,2.82,2.04,bowl,335
 INDB,BFP258,Mooli bhujia,,91.2,1.69,4.74,7.25,2.36,bowl,198
 INDB,BFP259,Bathua bhujia,,90.9,2.26,3.63,7.29,3.8,bowl,198
@@ -570,11 +450,8 @@ INDB,BFP263,Dry arbi (Sookhi arbi),Sookhi arbi,134.95,2.12,11.11,8.97,2.47,bowl,
 INDB,BFP264,Masala arbi,,185.38,3.01,16.16,11.9,3.1,bowl,116
 INDB,BFP266,Peas brinjal bhartha (Matar baingan bhartha),Matar baingan bhartha,84.55,2.05,5.02,6.05,3.63,small bowl,262
 INDB,BFP269,Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji),Bhindi sabzi/sabji/subji,110.81,1.83,4.5,9.27,3.57,bowl,166
-INDB,BFP270,Crispy okra/Crispy lady's fingers (Karare bhindi),Karare bhindi,657.76,1.91,4.35,70.4,1.75,small bowl,343
 INDB,BFP272,Beans foogath,,105.06,2.03,3.26,9.22,4.15,small bowl,181
 INDB,BFP273,Stuffed bittergourd (wet) (Bharwa karele),wet; Bharwa karele,162.36,1.36,4.68,15.24,2.86,bowl,156
-INDB,BFP274,Jackfruit/Kathal (dry),dry,488.97,0.93,4.56,51.78,1.33,bowl,483
-INDB,BFP275,Yam fried (Zimikand/Suran fried),Zimikand/Suran fried,491.76,0.79,5.47,51.79,1.44,bowl,483
 INDB,BFP276,"Cauliflower, pea and potato bhujia (Phoolgobhi, matar aur aloo bhujia)","Phoolgobhi, matar aur aloo bhujia",95.67,2.75,8.23,5.54,3.26,bowl,191
 INDB,BFP277,Vegetable jalfrezi,,68.48,1.4,5.43,4.38,2.97,bowl,101
 INDB,BFP278,Vegetables stir fry,,30.78,1.04,3.19,1.47,1.37,small bowl,389
@@ -587,7 +464,6 @@ INDB,BFP287,Roast potatoes,,87.32,1.53,14.52,2.35,1.71,potato,77
 INDB,BFP288,Stuffed baked potatoes,,100.2,3.82,11.03,4.39,1.31,potato,104
 INDB,BFP289,Potato nests,,111.62,5.71,11.05,4.77,2.49,nest,191
 INDB,BFP290,Parsley potato,,119.51,1.49,13.81,6.28,1.59,bowl,108
-INDB,BFP291,Creamed spinach and mushroom,,419.62,2.28,3.17,44.14,1.02,bowl,595
 INDB,BFP292,Fricassee of Mushroom,,106.66,3.65,8.13,6.63,1.23,dish,281
 INDB,BFP293,Cauliflower au gratin,,145.9,4.45,9.13,10.2,1.44,bowl,336
 INDB,BFP294,Vegetable and cheese pie,,126.88,4.03,8.76,8.28,1.91,dish,485
@@ -662,18 +538,6 @@ INDB,BFP406,Wheat and gram flour ladoo (Atta besan ladoo),Atta besan ladoo,501.7
 INDB,BFP407,Semolina ladoo with nuts (Suji/Rava ladoo with nuts),Suji/Rava ladoo with nuts,441.84,5.44,48.02,25.45,4.27,piece,31
 INDB,BFP412,Sesame chickpeas brittle (Til aur channe ki chikki),Til aur channe ki chikki,282.74,8.5,50.49,4.66,5.54,piece,35
 INDB,BFP413,Murmura chikki,,253.82,2.12,59.59,0.32,0.37,piece,26
-INDB,BFP415,Masala onion pakora/pakoda (Pyaaz ke pakode),Pyaaz ke pakode,551.64,2.05,6.48,57.61,1.44,pakora,71
-INDB,BFP416,Masala green chilli pakora/pakoda (Hari mirch kay pakode),Hari mirch kay pakode,668.76,2.22,5.55,71.01,1.34,pakora,69
-INDB,BFP420,Chicken pakora/pakoda,,590.09,6.03,4.55,60.98,0.96,pakora,69
-INDB,BFP421,Fish pakora/pakoda,,577.03,5.97,4.55,59.52,0.96,pakora,69
-INDB,BFP424,Paneer cutlet,,672.2,4.59,7.62,69.38,0.39,cutlet,181
-INDB,BFP425,Sago cutlet/vadas (Sabudana cutlet/vadas),Sabudana cutlet/vadas,558.76,0.56,11.23,56.97,0.54,cutlet,211
-INDB,BFP427,Poshtik cutlet,,496.45,2.0,7.39,50.94,1.35,cutlet,241
-INDB,BFP428,Egg cutlet (Anda cutlet),Anda cutlet,575.02,2.45,5.77,60.25,0.58,cutlet,203
-INDB,BFP430,Minced meat cutlet,,531.86,5.1,5.61,54.47,0.4,cutlet,233
-INDB,BFP431,Vegetable samosa,,443.11,2.21,13.22,42.22,1.52,samosa,101
-INDB,BFP436,Plain urad dal vada (Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada),Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada,745.5,4.39,9.7,76.32,2.27,vada,79
-INDB,BFP437,Masala urad dal vada,,703.78,4.32,9.93,71.62,2.71,vada,86
 INDB,BFP439,Khaman (dhokla),dhokla,54.73,1.92,5.36,2.8,1.49,dhokla,119
 INDB,BFP440,Instant dhokla,,207.11,7.66,24.11,9.37,3.57,dhokla,42
 INDB,BFP442,Tomato ginger chutney (Tamatar adarak ki chutney),Tamatar adarak ki chutney,44.66,1.05,9.11,0.32,2.14,tablespoon,16
@@ -742,7 +606,6 @@ INDB,BFP532,Orange chiffon pie,,207.57,3.89,23.14,11.16,0.7,pie,698
 INDB,BFP534,Cream buns,,215.74,4.45,14.16,15.81,0.31,bun,83
 INDB,BFP535,Savoury puffs,,190.79,9.51,10.8,15.24,0.33,puff,138
 INDB,BFP536,Choux swans,,216.34,4.35,14.92,15.6,0.35,swan,171
-INDB,BFP539,Potato aigrettes,,530.03,2.35,8.01,54.24,0.45,aigrette,41
 INDB,BFP541,Cream horns,,408.23,3.42,23.12,33.55,0.6,horn,115
 INDB,BFP542,Savoury cheese horns,,295.15,5.66,21.38,20.71,0.73,horn,74
 INDB,BFP544,Paneer patties,,338.58,7.6,22.79,23.96,1.18,patty,101
@@ -763,9 +626,7 @@ INDB,BFP559,Maize porridge,,89.57,2.14,15.64,1.89,1.68,,170
 INDB,BFP560,Spinach peanut burfi (Palak aur mungfali ki burfi),Palak aur mungfali ki burfi,105.37,3.36,13.59,4.39,2.07,,240
 INDB,BFP561,Split bengal gram burfi/fudge (Channa dal burfi),Channa dal burfi,287.36,4.65,54.63,7.09,2.06,piece,61
 INDB,BFP563,Chickpea flour cookies (Sweet besan rounds/cookies),Sweet besan rounds/cookies,207.01,4.29,39.64,3.42,2.56,piece,25
-INDB,BFP564,Pearl millet mathri (Bajra mathri),Bajra mathri,785.08,1.82,7.42,83.12,1.36,piece,150
 INDB,BFP565,Sesame biscuit (Til ke biscuit),Til ke biscuit,424.03,8.27,53.65,19.34,6.83,biscuit,15
-INDB,BFP566,Fermented bengal gram vada (Khameerikrit/Ufna hua channa dal ka vada),Khameerikrit/Ufna hua channa dal ka vada,657.57,4.05,8.68,67.19,2.65,vada,90
 INDB,BFP568,Poshtik namak paras,,613.39,6.49,19.52,56.58,4.55,piece,13
 INDB,BFP569,Soya chikki,,423.7,7.18,62.89,15.51,3.55,piece,75
 INDB,BFP570,Besan bathua chilla/cheela,,373.82,11.48,40.65,18.57,7.79,cheela,30
@@ -778,7 +639,6 @@ INDB,BFP577,Namkeen daliya,,295.11,8.29,49.32,7.99,8.57,plate,117
 INDB,BFP578,Sprouts upma,,316.25,9.5,44.96,10.44,7.16,plate,95
 INDB,BFP579,Semolina idli (Suji/Rava idli),Suji/Rava idli,206.39,9.34,33.67,3.47,5.85,idli,30
 INDB,BFP580,Poshtik chilla/cheela,,159.53,4.85,27.47,3.04,4.91,cheela,72
-INDB,BFP604,Stuffed bittergourd (dry) (Bharwa karela),dry; Bharwa karela,217.65,1.29,2.49,22.38,3.0,bowl,106
 INDB,BFP605,Cauliflower potato canjee,,16.79,0.57,2.63,0.39,0.69,glass,212
 INDB,BFP606,Creamed spinach,,96.91,5.18,4.44,6.39,1.33,small bowl,386
 INDB,BFP607,Mango milkshake with ice cream (Aam milkshake ice cream ke saath),Aam milkshake ice cream ke saath,68.35,1.93,9.18,2.8,0.23,tall glass,340
@@ -844,7 +704,6 @@ INDB,OSR059,Coconut pickle (Nariyal ka aachar),Nariyal ka aachar,517.26,3.02,11.
 INDB,OSR060,Potato pickle (Aloo ka achaar),Aloo ka achaar,369.14,2.07,7.87,36.46,2.21,bowl,47
 INDB,OSR061,Mango murabba candy,,293.35,0.27,77.32,0.05,0.95,candy,76
 INDB,OSR062,Afghani chicken,,151.51,15.66,1.95,9.07,0.31,plate,190
-INDB,OSR063,Fish orly,,563.7,5.87,4.27,58.18,0.33,fillet,294
 INDB,OSR064,Hariyali Fish Tikka,,150.24,14.01,2.21,9.41,0.99,kebab,179
 INDB,OSR065,Chicken manchurian,,142.34,9.53,6.06,11.96,0.41,plate,445
 INDB,OSR066,Handi chicken,,166.02,12.32,1.49,12.46,0.67,plate,232
@@ -856,8 +715,6 @@ INDB,OSR071,Spinach mushroom scrambled egg (Palak mushroom bhurji),Palak mushroo
 INDB,OSR072,Corn omelette/omlet,,166.93,11.37,1.57,12.89,0.02,omelette,194
 INDB,OSR073,Cajun chicken,,184.94,12.69,1.94,13.99,0.89,chicken breast,167
 INDB,OSR074,Paaner do pyaza,,127.7,4.22,3.41,10.87,0.84,bowl,232
-INDB,OSR075,Cabbage manchurian (Pattagobhi manchurian),Pattagobhi manchurian,224.26,0.64,4.85,22.48,0.37,bowl,740
-INDB,OSR076,Gobi 65,,278.29,0.56,3.59,29.11,0.57,plate,858
 INDB,OSR077,Paneer lababdar,,105.48,3.98,3.37,8.46,1.16,bowl,382
 INDB,OSR078,Roasted cauliflower steak,,78.68,2.05,2.02,6.7,3.53,cauliflower steak,107
 INDB,OSR079,Sauteed radishes with green beans,,94.32,2.41,6.04,6.61,3.52,plate,97
@@ -889,14 +746,10 @@ INDB,OSR106,Buckwheat pancake (Khura),Khura,263.3,2.91,27.28,16.43,0.56,pancake,
 INDB,OSR107,Quinoa khichdi/khichri,,64.01,3.18,8.83,1.59,2.58,bowl,318
 INDB,OSR108,Khakhra chaat,,358.66,4.52,16.64,30.65,3.04,plate,835
 INDB,OSR110,Banana appam,,469.81,1.17,20.06,42.53,0.67,appam,290
-INDB,OSR111,Veg manchurian,,585.64,0.89,6.82,61.65,1.16,plate,195
 INDB,OSR112,Pav bhaji,,96.53,2.66,11.99,4.32,1.98,,581
 INDB,OSR113,Rice murukku,,593.99,5.41,33.29,48.22,2.18,piece,31
-INDB,OSR114,Bhel puri,,509.89,3.52,16.47,47.91,2.24,plate,701
 INDB,OSR115,Semolina dhokla (Suji/Rava dhokla),Suji/Rava dhokla,194.91,5.44,30.86,5.2,5.12,plate,100
-INDB,OSR116,Spicy corn chaat,,479.8,4.61,11.45,46.55,2.17,plate,554
 INDB,OSR118,Jackfruit fritters (Ponsa mulik/Kathal ka pakora),Ponsa mulik/Kathal ka pakora,597.79,2.34,24.0,54.41,1.5,mulik/fritter,27
-INDB,OSR119,Banana chips (Kele ke chips),Kele ke chips,665.67,0.37,7.32,70.46,0.65,bowl,170
 INDB,OSR120,Wheat cake,,314.63,4.79,41.13,14.95,2.76,piece,67
 INDB,OSR121,Mango cheesecake,,152.46,2.39,20.06,7.3,1.14,slice,174
 INDB,OSR122,Carrot cake (Gajar ka cake),Gajar ka cake,255.59,5.6,35.98,10.27,2.93,slice,100
@@ -912,8 +765,6 @@ INDB,OSR131,Baked potato soup,,147.05,5.73,5.85,11.21,0.3,bowl,524
 INDB,OSR132,Pumpkin soup,,40.05,0.47,2.08,3.2,1.19,bowl,318
 INDB,OSR133,Sweet corn soup,,32.25,0.99,3.56,1.63,0.31,bowl,392
 INDB,OSR134,Paneer soup,,47.85,3.22,2.42,2.8,0.28,bowl,611
-INDB,OSR135,Curried Cauliflower soup,,37.32,6.72,3.12,9.77,2.34,cup,348
-INDB,OSR136,Millet soup,,55.99,11.26,8.22,12.57,2.82,bowl,232
 INDB,OSR137,Lemon coriander soup,,108.06,2.27,10.32,6.26,6.77,bowl,49
 INDB,OSR138,Garlic soup,,194.86,2.38,6.99,17.62,1.66,bowl,144
 INDB,OSR139,Dal makhani,,74.04,3.32,7.96,3.06,2.27,bowl,353
@@ -923,12 +774,9 @@ INDB,OSR143,Horsegram dal (Kulthi dal),Kulthi dal,55.65,2.91,8.21,1.13,1.52,bowl
 INDB,OSR144,Panchmel dal,,111.22,4.63,10.71,5.36,3.2,bowl,301
 INDB,OSR145,Dal dhokli,,68.74,2.96,8.55,2.47,1.86,bowl,337
 INDB,OSR146,Gujarati handvo,,207.09,8.24,31.86,4.8,4.95,cake,697
-INDB,OSR147,Sev (Omapodi/Karapusa),Omapodi/Karapusa,609.14,5.12,12.87,60.08,2.35,plate,137
-INDB,OSR148,Papdi,,708.96,1.83,12.89,72.11,0.56,plate,174
 INDB,OSR151,Jowar dosa,,294.35,8.5,40.53,10.28,5.56,dosa,33
 INDB,OSR152,Bread roll,,435.46,2.85,16.12,40.25,1.45,bread roll,121
 INDB,OSR153,Soya seekh kebab,,115.05,5.4,10.0,5.88,2.24,kabab,57
-INDB,OSR154,Classic seasoned black beans,,28.78,8.01,7.66,8.28,3.51,bowl,176
 INDB,OSR155,Maa chaane ki dal,,344.67,19.8,43.11,9.5,13.45,bowl,81
 INDB,OSR156,Garlic chickpea soup (Lahasun aur chane ka shoraba),Lahasun aur chane ka shoraba,89.53,4.45,13.92,2.01,2.84,soup bowl,318
 INDB,ASC071,White sauce (thin),thin,115.17,3.31,6.58,8.41,0.07,,
@@ -938,7 +786,6 @@ INDB,ASC074,Cheese sauce,,194.76,7.68,7.08,15.12,0.12,,
 INDB,ASC075,Egg sauce,,146.85,5.97,5.88,11.08,0.12,,
 INDB,ASC076,Mushroom sauce,,137.56,3.39,7.31,10.51,0.47,,
 INDB,ASC077,Mustard sauce,,158.58,3.98,8.29,12.17,0.13,,
-INDB,ASC078,Brown sauce,,109.18,11.92,5.38,23.67,1.69,,
 INDB,ASC130,Classic italian pasta,,42.12,0.57,4.4,2.45,1.36,,
 INDB,ASC131,Pasta spinach sauce,,85.46,1.76,1.76,7.9,0.86,,
 INDB,ASC132,Pasta cheese sauce,,149.26,4.33,9.0,10.84,0.14,,
@@ -999,9 +846,7 @@ INDB,BFP097,Bread sauce,,111.04,3.46,8.69,7.05,0.56,,
 INDB,BFP163,Green chilli sauce,,46.06,1.25,7.36,0.27,1.77,,
 INDB,BFP164,Home made plain noodles,,238.78,6.21,44.5,3.56,1.65,,
 INDB,BFP166,Dal moong,,43.69,2.2,4.92,1.62,1.08,,
-INDB,BFP167,Cumin seeds baghar (Jeera baghar/tadka),Jeera baghar/tadka,736.81,3.34,5.22,78.77,6.01,,
 INDB,BFP168,Onion tomato baghar (Pyaaz tamatar ka tadka),Pyaaz tamatar ka tadka,137.52,1.26,6.17,11.98,2.12,,
-INDB,BFP169,Mustard seeds baghar (Mustard seed tadka),Mustard seed tadka,552.59,4.73,10.45,54.3,9.74,,
 INDB,BFP360,Hot cherry sauce,,252.74,0.13,67.95,0.07,0.0,,
 INDB,BFP583,Apple jelly (Seb ki jelly),Seb ki jelly,152.13,0.1,39.37,0.21,0.86,,
 INDB,BFP585,Marmalade (Murabba),Murabba,143.76,0.23,37.64,0.04,0.43,,
@@ -1013,55 +858,9 @@ INDB,BFP599,Jhatpat achar with carrot (Jhatpat achaar gajar ke saath),Jhatpat ac
 INDB,BFP601,Tomato chutney (Tamatar ki chutney),Tamatar ki chutney,176.07,0.97,31.85,6.01,1.49,,
 INDB,BFP602,Tomato ketchup,,33.07,0.91,6.48,0.3,1.9,,
 INDB,OSR082,Bengal 5 Spice Blend (Panch Phoran),Panch Phoran,289.79,18.26,20.0,22.16,18.4,,
-IFCT,A001,"Amaranth seed, black",Moricha guti; H. Ramdana; Kan. Danthu beeja; Kash. Mawal; Mal. Cheera vithu; M. Chengkruk Maru; Mar. Cavali biya; O. Kosala sag manji Dhala; P. Chaulali beej; Tam. Keerai vidai; Tel. Thotakoora ginjalu.,356.1,14.59,59.98,5.74,7.02,,
-IFCT,A002,"Amaranth seed, pale brown",Moricha guti; G. Rajagaro; H. Ramdana; Kan. Danthu beeja; Kash. Mawal; Mal. Cheera vithu; M. Chengkruk Maru; Mar. Cavali biya; O. Kosala sag maji kale; P. Chaulali beej; Tam. Keerai vidai; Tel. Thotakoora ginjalu.,355.9,13.27,61.46,5.56,7.47,,
-IFCT,A003,Bajra,", Kash. Baajra; B. Bajra; E. Pearl millet; G. Bajri; H. Bajra; Kan. Sajje; Kh. Krai; Mal. Kambam; Mar. Bajra; N. Bajara; O. Bajra; P. Bajra; Tam. Kambu; Tel. Sajjalu; U. Bajra.",348.0,10.96,61.78,5.43,11.49,,
-IFCT,A004,Barley,Barli; B. Barley; G. Jav; H. Jau; Kan. Barley; Kash. Wushke; Kh. Krai; Mal. Barley; Mar. Sath; N. Jau; O. Jaba; P. Jao; S. Yava; Tam. Baarli Arisi; Tel. Barley; U. Jau.,315.7,10.94,61.29,1.3,15.64,,
-IFCT,A005,Jowar,Jowar; B. Jowar; E. Sorghum; G. Jowar; H. Jowar; Kan. Jolada; Kash. Pingu; Kh. Krai; Mal. irunku; Mar. Jondhahlaa; O. Janha; P. Javara; Tam. Cholam; Tel. Jonna; U. Jowar.,334.1,9.97,67.68,1.73,10.22,,
-IFCT,A006,"Maize, dry",Makoi; B. Bhutta; E. Corn; G. Makai; H. Makka; Kan. Mekke jola; Kash. Makai; Kh. Symbai riewhadem stem; Mal. Maize; M. Chujaak; Mar. Maka; N. Sukha makai; O. Maka; P. Chhali; S. Yaavanaala; Tam. Makka Cholam; Tel. Mokkajonna; U. makai.,334.1,8.8,64.77,3.77,12.24,,
 IFCT,A007,"Maize, tender, local",Makoi; B. Bhutta; E. Corn; G. Lili makai; H. Makka; Kan. Mekke jola; Kash. Makai; Kh. Riewhadem Stem; Mal. Maize; M. Chujaak; Mar. Maka; N. Makai; O. Maka; P. Chhali; Tam. Makka Cholam; Tel. Mokkajonna; U. Makai.,120.0,3.57,22.69,1.4,3.67,,
 IFCT,A008,"Maize, tender, sweet",Makoi; B. Bhutta; E. Corn; G. Lili makai; H. Makka; Kan. Mekke jola; Kash. Makai; Kh. Riewhadem lieh; Mal. Maize; M. Chujaak; Mar. Maka; N. Makai; O. Maka; P. Chhali; Tam. Makka Cholam; Tel. Mokkajonna; U. makai.,96.8,4.16,16.42,1.35,3.3,,
-IFCT,A009,Quinoa,,328.4,13.11,53.65,5.5,14.66,,
-IFCT,A010,Ragi,Ragi; B. Ragi; E. Finger millet; G. Bavato; H. Ragi; Kan. Bhakri; Kh. Ukrai; Mal. Panjapulle; Mar. Bhakri; N. Kodo; O. Mandia; P.  Mandal; S. Madhulika; Tam. Kelvaragu; Tel. Ragi; U. Mandwa.,320.7,7.16,66.82,1.92,11.18,,
-IFCT,A011,Rice flakes,"Chira, Chiura; B. Chide, Chira; E. Flattened rice, Beaten rice; G. Paunva; H. Poha; Kan. Avalakki; Kash. Chevri; Kh. Shira; Mal. Aval; M. Chengpaak; Mar. Pohe; O. Chudaa, Chuda; P. Chirwre; Tam. Aval; Tel. Atukulu, Attukulu.",353.7,7.44,76.75,1.14,3.46,,
 IFCT,A012,Rice puffed,Muri; B. Muri; G. Mamra; H. Muramure; Kan. Kalle Puri; Kash. Tomul; Kh. Muri; Mal. Pori; M. Kabok Mur; Mar. Chirmure; N. Murai; O. Mudhi; P. Phulian; Tam. Pori; Tel. Maramaralu; U. Murmure.,361.9,7.47,77.68,1.62,2.56,,
-IFCT,A013,"Rice, raw, brown",Matia rangar chaul; E. Whole grain rice; G. Kathai chokha; H. Chawal; P. Bhura choul; Kash. Tomul; Kh. Khaw saw; Mal. Kuthari; M. Cheng; Tam. Arisi; Tel. Dampudu biyyam.,353.7,9.16,74.8,1.24,4.43,,
-IFCT,A014,"Rice, parboiled, milled",Ukhua chaul; B. Siddha chowl; E. Converted rice; G. Bafela Chokha; H. Usna chawal; Kan. Kusubalakki; Kash. Tomul; Kh. Khaw boil; Mal. Puzhungal ari; M. Cheng; Mar. Ukadla tandool; O. Usuna chaula; P. Biga hua chawal; Tam. Puzhungal arisi; Tel. Uppudu biyyam.,351.6,7.81,77.16,0.55,3.74,,
-IFCT,A015,"Rice, raw, milled",Milat khunda chaul; B. Chowl; G. Choka; H. Chawal; Kan. Akki; Kash. Tomul; Kh. Khaw boil; M. Cheng; Mar. Tondool; O. Chaula; P. Chaul; Tam. Arisi; Tel. Biyyam.,356.4,7.94,78.24,0.52,2.81,,
-IFCT,A016,Samai,Sama; E. Little millet; G. Kuri; H. Shavan; Kan. Sama; Kash. Ganuhaar; Mal. Chama; Mar. Sava; O. Suan; P. Swank; Tam. Samai; Tel. Sama.,346.3,10.13,65.55,3.89,7.72,,
-IFCT,A017,Varagu,Konidhan; B. Syama dhan; E. Kodo millet; G. Ral gana; Kan. Priyangu thene; Kash. Snol; Mal. Thina; Mar. Rala; P. Kangni; Tam. Thinai; Tel. Karralu.,331.7,8.92,66.19,2.55,6.39,,
-IFCT,A018,"Wheat flour, refined",Moida; B. Maida; G. Maido; H. Maida; Kan. Maida; Kash. Oat; Kh. Moida; Mal. Maida mavu; M. Moida; Mar. Maida; N. Maida; O. Maida; P. Maida; Tam. Maida mavu; Tel. Maida pindi; U. Maida.,351.8,10.36,74.27,0.76,2.76,,
-IFCT,A019,"Wheat flour, atta",Ata; G. Samagra gha; H. Atta; Kan. Sampurna godhi hittu; Kash. Oat unno lota ghaun no lot; Mal. Godhambu mavu; Mar. Kaneek; O. Gahama atta; P. Atta; Tam. Mulu Godumai maavu; Tel. Sampurna godhuma pindi.,320.3,10.57,64.17,1.53,11.36,,
-IFCT,A020,"Wheat, whole",Ghehu; B. Gom; G. Ghaun; H. Gehun; Kan. Godhi; Kash. Kinek; Kh. Ukew; Mal. Godhumbu; M. Ghehu; Mar. Gehu; N. Gau; O. Gahama; P. Kanaka; S. Godhum; Tam. Godumai; Tel. Godhumalu; U. Gehun.,321.9,10.59,64.72,1.47,11.23,,
-IFCT,A021,"Wheat, bulgur","Dalia; B. Dalia; E. Burghul, Groats, Durum Wheat, Pasta wheat, Macaroni wheat; G. Bulgur ghaum; H. Dalia; Kan. Bulgur godhi; Kash. Kinek; Kh. Kew; Mal. Godhambu Ravu; Mar. Bulgur gahu; N. Gau ko pitho; O. Dalia; P. Dalia; Tam. Godumai ravai; Tel. Bulgur; U. Dalia.",341.8,10.84,69.06,1.45,8.81,,
-IFCT,A022,"Wheat, semolina","Suji; B. Suji; E. Durum wheat, Pasta wheat, Macaroni wheat; G. Ghaum soji; H. Gehun suji; Kan. Godhi rave; Kash. Sooj; Kh. Suji; Mal. Uppumavu; M. Suji; Mar. Gahu rava; N. Suji; O. Suji; P. Suji; Tam. Godumai ravai; Tel. Godhuma rava.",333.7,11.38,68.43,0.74,9.72,,
-IFCT,A023,"Wheat, vermicelli",Sewai; B. Semai; E. Very thin pasta; G. Ghaun ni sev; H. Siwain; Kan. Shevige; Kash. Sewian; Kh. Sewai lieh; Mal. Semiya; Mar. Siwain; O. Simai; P. Sevian; Tam. Semiya; Tel. Semiya; U. Semiya.,332.7,9.7,70.39,0.45,9.28,,
-IFCT,A024,"Wheat, vermicelli, roasted",Gom sewai; B. Semai; E. Very thin pasta; G. Ghaun ni Shekeli sev; H. Siwain; Kan. Shevige; Kash. Sewian; Kh. Sewai saw; Mal. Semiya; Mar. Siwain; O. Simai; P. Bhooni sevian; Tam. Semiya; Tel. Semiya; U. Semiya.,340.1,10.37,71.42,0.49,9.55,,
-IFCT,B001,"Bengal gram, dal","Boot dail; B. Cholar dal; E. Split Bengal gram, Chickpea; G. Chana-ni-daad; H. Chan-ki-dal; Kan. Kadale bele; Kash. Chanu dal; Kh. Dai shana; Mal. Kadala parippu; M. Chana Tangkhai; Mar. Harabara dal; N. Chana ko Dal; O. Channa dali (Buta dali); P. Sholedi dal; Tam. Kadalaiparuppu; Tel. Sanaga papu; U. Chane ki dal.",329.1,21.55,46.72,5.31,15.15,,
-IFCT,B002,"Bengal gram, whole","Boot; B. Chola; E. Chickpea; G. Chana; H. Chana, Kala chana; Kan. Kadale; Kash. Chanu; Kh. Shana kulai; Mal. Kadala; Mar. Harbara; M. Chana Mapum; N. Kabuli Chana; O. Buta; P. Shole; S. Chanak; Tam. Kondaikadalai; Tel. Sanagalu; U. Chana.",287.0,18.77,39.56,5.11,25.22,,
-IFCT,B003,"Black gram, dal","Matir dail phola; B. Biulir dal; E. Urad bean, Mungo bean, Black matpe bean; G. Aadad ni daad; H. Urad dal; Kan. Uddhina bele; Kash. Kaha; Mal. Uzhunnu parippu; M. Sagol Hawai Tangkhai; Mar. Uddachi dal; N. Maas ko dal; O. Birri dali, Biri dali; P. Maa ki daal; S. Maassa; Tam. Ulutham paruppu; Tel. Minapa pappu; U. Mash ki dal.",324.1,23.06,51.0,1.69,11.93,,
-IFCT,B004,"Black gram, whole","Gota mati mah; B. Mashkolail; E. Urad bean, Mungo bean, Black matpe bean; G. Adad; H. Chhilke wali urad dal; Kan. Uddhina bele; Kash. Kaha; Kh. Dai iong; Mal. Uzhunu; M. Sagol Hawai; Mar. Uddachi dal; O. Birri, Biri; P. Sabut maa ki daal; Tam. Ulundhu; Tel. Minumulu Mapum",291.3,21.97,43.99,1.58,20.41,,
-IFCT,B005,"Cowpea, brown","Lesera mahor guti; B. Barbati; E. Black eyed peas, Lobia peas; G. Chorap; H. Lobia; Kan. Alasande; Kh. Rymbai; Mal. Vella payaru; M. Pong Hawai; Mar. Chavli; N. Bodi; O. Jhudunga; P. Lobia; S. Raajamaassa; Tam. Karamani; Tel. Bobbarlu; U. baunir.",320.3,20.36,54.62,1.15,11.54,,
-IFCT,B006,"Cowpea, white","Lesera mahor guti; B. Barbati; E. Black eyed peas, Lobia peas; G. Chorap; H. Lobia; Kan. Alasande; Kh. Rymbai lieh; Mal. Vella payaru; M. Pong Hawai; Mar. Chavli; N. Bodi; O. Jhudunga; P. Lobia; S. Raajamaassa; Tam. Karamani; Tel. Bobbarlu; U. Baunir.",320.3,21.25,53.77,1.14,11.7,,
-IFCT,B007,"Field bean, black","Urohi guti; B. Shim; E. Common bean, Fieldbean, Broad bean, String bean; G. Valpapdi; H. Sem; Kan. Avare; Kash. Moang; Kh. Symbai Ri iong; Mal. Avar; Mar. Papta; O. Baragudi; P. Sem dal; Tam. Mochai; Tel. Chikkudu ginjalu.",276.1,19.93,43.46,0.92,23.4,,
-IFCT,B008,"Field bean, brown","Urohi guti; B. Shim; E. Common bean, Fieldbean, Broad bean, String bean; G. Valpapdi; H. Sem; Kan. Avare; Kash. Moang; Kh. Symbai ri saw; Mal. Avar; Mar. Papta; O. Baragudi; Tam. Mochai; Tel. Chikkudu ginjalu.",283.0,19.9,45.24,0.98,22.4,,
-IFCT,B009,"Field bean, white","Urohi guti; B. Shim; E. Common bean, Fieldbean, Broad bean, String bean; G. Valpapdi; H. Sem; Kan. Avare; Kash. Moang; Kh. Symbai Ri lieh; Mal. Avar; Mar. Papta; O. Baragudi; Tam. Mochai; Tel. Chikkudu ginjalu.",280.4,19.84,44.53,0.94,22.99,,
-IFCT,B010,"Green gram, dal","Dhua mogu dail; B. Mung dal; E. Mung bean, Maash, Moong; G. Mug ni daad; H. Mug dal; Kan. Hesara bele; Kash. Muang dal; Kh. U dai stem; Mal. Cheru payar parippu; M. Mung Hawai; Mar. Mug dal; N. Moong ko khoste; O. Muga Dali; P. Mungi-di-dal; Tam. Payatham paruppu; Tel. Pesara pappu; U. Moong dal.",325.8,23.88,52.59,1.35,9.37,,
-IFCT,B011,"Green gram, whole","Gota mogu mah; B. Moog; E. Mung bean, Maash, Moong; G. Mug; H. Mung; Kan. Hesare kalu; Kash. Muang; Kh. U dai jyrngam; Mal. Cheru Pararu; M. Mung Hawai; Mar. Mun; N. Moong; O. Muga; P. Sabut moong dal; S. Mudra; Tam. Pasipayir; Tel. Pesalu; U. Moong.",293.7,22.53,46.13,1.14,17.04,,
-IFCT,B012,"Horse gram, whole","Kulotto- kalai; E. Kulthi bean, Hurali, Madras gram; G. Kuleeth; H. Kulthi; Kan. Hurule; Kash. Kurath; Mal. Muthira; Mar. Kuleeth; N. Bakulla; O. Kolatha; S. Kulattha; Tam. Kollu; Tel. Ulavalu; U. Kulthi.",329.6,21.73,57.24,0.62,7.88,,
-IFCT,B013,Lentil dal,Masur dail; B. Mosur dal; G. Masoor ni daad; H. Masoor dal; Kan. Laki Bele; Kash. Masoor; Kh. U dai saw; Mal. Vattu parippu; M. Hawai Masuri; Mar. lank dal; O. Masura dali; P. Dhooli masari dal; S. Triputta; Tam. Khesari paruppu; Tel. Lanka pappu.,322.4,24.35,52.53,0.75,10.43,,
-IFCT,B014,"Lentil whole, brown",Gota masur mah; B. Mosur; G. Masoor (Kathai); H. Masur dal; Kan. Masur bele; Kash. Masoor; Mal. Masur parippu; M. Hawai Masuri; Mar. Masur dal; N. Musuroo; O. Masura; P. Saboot masari dal; S. Masura; Tam. Mysore paruppu; Tel. Misur pappu; U. Masur dal.,299.0,22.49,48.47,0.64,16.82,,
-IFCT,B015,"Lentil whole, yellowish",Masur dal; Tel. Misur pappu; Tam. Mysore paruppu; Kan. Masur bele; Mal. Masur parippu; Mar. Masur dal; O. Masura; B. Mosur; G. Masoor rakhoda; P. Saboot masari dal; U. Masur dal; A. Mosur (Dail); Kash. Masoor; S. Masura Musuroo; M. Hawai Masuri; Kh. U dai saw.,297.8,22.87,47.91,0.61,16.66,,
-IFCT,B016,Moth bean,"Mat bean, Turkish gram, Dew bean; H. Motha; Tam. Narippayir; Kan. Matki Kal; Mar. Matki; B. Kheri; G. Math; P. Bhiopnitam; P. Moth dal; Kh. Rymbai.",308.6,19.75,52.09,1.76,15.12,,
-IFCT,B017,"Peas, dry","Gota motor; B. Matar; G. Sukha vatana; H. Sukhi Matar; Kan. Batani; Kash. Kaza; Kh. Shana mator; Mal. Pattani; Tam. Pattani; O. Matara; P. Sukhe hare matar dal; Kan., Tel. Batani; Kash. Kara; M. Hawai mangal.",303.3,20.43,48.93,1.89,17.01,,
-IFCT,B018,"Rajmah, black","Rajmah; B. Barbati beej; E. Rajma, Razma; G. Phansi (Kadi); H. Rajmah; Kan. Thugare bele; Kash. Razma; Kh. Rajma heh; Mal. Rajmah; M. Rajmah; Mar. Shravangheveda; N. Rajma; P. Kale rajmah; S. Makussttaka; Tam. Karamani Payir; Tel. Barigalu; U. Rajma.",298.0,19.01,49.59,1.62,17.74,,
-IFCT,B019,"Rajmah, brown","Rajmah; B. Barbati beej; E. Rajma, Razma; G. Phansi (Gulabi); H. Rajmah; Kan. Thugare bele; Kash. Razma; Kh. Rajma lieh; Mal. Rajmah; M. Rajmah; Mar. Shravangheveda; N. Rajma; P. Bhoore rajmah; S. Makussttaka; Tam. Karamani Payir; Tel. Barigalu; U. Rajma.",297.6,19.5,48.83,1.68,16.95,,
-IFCT,B020,"Rajmah, red","Rajmah; B. Barbati beej; E. Rajma, Razma; G. Phansi (lal); H. Rajmah; Kan. Thugare bele; Kash. Razma; Kh. Rajma rit; Mal. Rajmah; M. Rajmah; Mar. Shravangheveda; N. Rajma; P. Lal rajmah; S. Makussttaka; Tam. Karamani Payir; Tel. Barigalu; U. Rajma.",299.2,19.91,48.61,1.77,16.57,,
-IFCT,B021,"Red gram, dal","Rohor dail; B., Kash., H. Arhar dal; E. Pigeon pea; G. Tuver ni daad; Kan. Thugare bele; Kash. Masur; Kh. Dai shana; Mal. Tuvaru parippu; M. Mairongbi; Mar. Turdal; N. Rahar ko dal; O. Harada dal; P. Arhar dal; S. Aaddhakii; Tel. Kandi pappu; Tam. Tuvaramparuppu; U. Tuvar ki dal.",330.8,21.7,55.23,1.56,9.06,,
-IFCT,B022,"Red gram, whole",Gota rohor; E. Pigeon pea; G. Tuver; H. Arhar sabud; Kash. Masur; Kh. Rymbai ja; Mal. Tuvaru parippu; M. Mairongbi; Mar. Turdal; O. Harada; P. Arhar sabut dal; Tam. Tuvarai; Tel. Kandulu; U. Tuvar.,273.9,20.47,42.48,1.38,22.84,,
-IFCT,B023,Ricebean,Galmoong; E. Ricebean; H. Meth; Kh. Rymbai ja; Mal. Kattuzhunnu; M. Chakwai; N. Shiltong.,302.3,19.97,51.26,0.74,13.37,,
-IFCT,B024,"Soya bean, brown",Soya bean; B. Garikalai; E. Soybean; G. Soya bean; H. Bhatmas; Kan. Soya bean; Kash. Muth; Kh. Toh rymbai; Mal. Soya bean; M. Nunghawai; Mar. Soya bean; N. Bhatmas; O. Soya bean; P. Soya bean dal; Tam. Soya bean; Tel. Soya bean; U. Soya.,381.5,35.58,12.79,19.82,21.55,,
-IFCT,B025,"Soya bean, white",Soya bean; B. Garikalai; E. Soybean; G. Soya bean; H. Bhatmas; Kan. Soya bean; Kash. Muth; Kh. Toh rymbai; Mal. Soya bean; M. Nunghawai; Mar. Soya bean; N. Bhatmas; O. Soya bean; P. Soya bean dal; Tel. Soya bean; Tam. Soya bean; U. Soya.,377.4,37.8,10.16,19.42,22.63,,
 IFCT,C001,Agathi leaves,"Bok phular paat; B. Bak ful shak; E. August tree leaves, Humming bird tree leaves, spinach; G. Agathio; H. Agasthi; Kan. Agase soppu; Mal. Agathi cheera; M. Chu chu Rangmei; Mar. Agasthi ka sag; O. Agasti; Tam. Agathi keerai; Tel. Avise akulu.",70.5,8.01,5.21,1.35,8.6,,
 IFCT,C002,"Amaranth leaves, green",Moricha sak; B. Notya Shaakh; G. Taldalja ni bhaaji; H. Chaulai; Kan. Danthu; Kash. Mawal; Mal. Cheera; M. Chengkruk; Mar. Math; N. Latte to saag; O. Neutia sag; P. Chaulai sag; S. Maarissa; Tam. Thandu keerai; Tel. Thotakoora; U. Cholai.,30.6,3.29,2.28,0.65,4.41,,
 IFCT,C003,"Amaranth leaves, red mix",Moricha; B. Lal Shaakh; G. Lal tandaljo; H. Chaulai; Kan. Danthu; Kash. Mawal; Mal. Cheera; M. Chengkruk; Mar. Math; N. Latte to saag; O. Neutia sag; P. Lal chaulai sag; S. Maarissa; Tel. Thotakoora; Tam. Thandu keerai; U. Cholai.,33.5,3.93,2.37,0.63,4.91,,
@@ -1324,7 +1123,7 @@ IFCT,J004,"Oyster mushroom, dried",Banger chata; G. Biladino top; Kan. Aanabay/A
 IFCT,K001,Toddy,"Tari; B. Tari; E. Palm wine; Kan. Henda; G. Tadi; H. Tarai; Kh. Kiad lieh; Mar., O. Tadi; P. Todhi; Mal., Tam., Tel. Kallu.",24.1,0.18,5.72,0.03,0.0,,
 IFCT,K002,Coconut Water,Dab narikolor pani; B. Daberjal; G. Nariyad nu pani; H. Nariyal ka pani; Kan. Thenga neeru; Kash. Narji pooen; Kh. Um snepkor; Mal. Thenga vellam; M. Yubi Mahi; Mar. Naral pani; O. Paida pani; P. Gola da pani; Tam. Ilaneer; Tel. Kobbari neeru.,15.3,0.26,3.16,0.16,0.0,,
 IFCT,L001,"Milk, whole, Buffalo",Mohor gakhir; B. Dudha (Mosher); G. Bhes nu dhudh; H. Bhains ka dhood; Kan. Uemma halu; Kash. Doodh; Kh. Dud muid; Mal. Kerbau paal; M. Eroi Sanghom; Mar. Doodh (Maish); O. Mainsi dudha; P. Maz da doodh; Tam. Erumaipal; Tel. Gedha/Barre palu.,107.3,3.68,8.39,6.58,0.0,,
-IFCT,L002,"Milk, whole, Cow",Garoor gakhir; B. Doodh (garu); G. Gai nu dhudh; H. Gai ka doodh; Kan. Hasuvina halu; Kash. Doodh; Kh. Dud masi; M. San Sanghom; Mar. Doodh (gay); O. Gai dudha; P. Gaan da doodh; S. Gow kshiram; Tam. Pasumpaal; Tel. Aavu paalu.,72.9,3.26,4.94,4.48,0.0,,
+IFCT,L002,"Milk, whole, Cow",Garoor gakhir; B. Doodh (garu); G. Gai nu dhudh; H. Gai ka doodh; Kan. Hasuvina halu; Kash. Doodh; Kh. Dud masi; M. San Sanghom; Mar. Doodh (gay); O. Gai dudha; P. Gaan da doodh; S. Gow kshiram; Tam. Pasumpaal; Tel. Aavu paalu.; milk; cow milk; whole milk; doodh,72.9,3.26,4.94,4.48,0.0,,
 IFCT,L003,Paneer,Paneer; B. Chena; E. Cottage Cheese; G. Paneer; H. Chhena; Kan. Tali; Kash. Chaman; Kh. Paneer; Mal. Palkatti; M. Channa; O. Chhena; P. Paneer; Tam. Paladai; Tel. Paalavirugudu.,257.9,18.86,12.41,14.78,0.0,,
 IFCT,L004,Khoa,"Khoa; B., H., Kan., Mal., P., Tel. Khoa; G. Mavo; Kash. Khoya; Kh. Malai khowa; O. Khua; P. Khoya; Tam. Thirattupal.",316.0,16.34,16.53,20.62,0.0,,
 IFCT,M001,"Egg, poultry, whole, raw",,134.8,13.28,0.0,9.15,0.0,,
@@ -1342,7 +1141,7 @@ IFCT,M012,"Egg, duck, whole, raw",,181.6,14.6,0.0,13.83,0.0,,
 IFCT,M013,"Egg, duck, whole, omlet",,192.2,15.1,0.0,14.8,0.0,,
 IFCT,M014,"Egg, quial, whole, raw",,151.8,12.39,0.0,11.46,0.0,,
 IFCT,M015,"Egg, quial, whole, boiled",,154.6,13.03,0.0,11.5,0.0,,
-IFCT,N001,"Chicken, poultry, leg, skinless",,383.6,19.44,0.0,12.64,0.0,,
+IFCT,N001,"Chicken, poultry, leg, skinless",,191.5,19.44,0.0,12.64,0.0,,
 IFCT,N002,"Chicken, poultry, thigh, skinless",,199.8,18.18,0.0,14.23,0.0,,
 IFCT,N003,"Chicken, poultry, breast, skinless",,168.3,21.81,0.0,9.0,0.0,,
 IFCT,N004,"Chicken, poultry, wing, skinless",,192.9,17.42,0.0,13.81,0.0,,
@@ -1541,20 +1340,20 @@ IFCT,S007,Crab,Small shore crab; [Place of collection: Kolkata],78.2,13.23,0.0,0
 IFCT,S008,"Prawns, big","Giant freshwater prawn, Giant river prawn; Common. Palaemonid freshwater prawn, Shrimp; [Place of collection: Bengaluru]",90.8,19.24,0.0,0.52,0.0,,
 IFCT,S009,"Prawns, small",Shrimp; [Place of collection: Mumbai],71.0,13.07,0.0,0.78,0.0,,
 IFCT,S010,Tiger prawns,Shrimp; [Place of collection: Kolkata],67.9,14.24,0.0,0.66,0.0,,
-IFCT,T001,Coconut oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T002,Corn oil,,0.0,0.0,0.0,100.01,0.0,,
-IFCT,T003,Cotton seed oil,,0.0,0.0,0.0,99.99,0.0,,
-IFCT,T004,Gingelly oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T005,Groundnut oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T006,Mustard oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T007,Palm oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T008,Rice bran oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T009,Safflower oil,,0.0,0.0,0.0,100.01,0.0,,
-IFCT,T010,Safflower oil (blended),,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T011,Soyabean oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T012,Sunflower oil,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T013,Ghee,,0.0,0.0,0.0,100.0,0.0,,
-IFCT,T014,Vanaspati,,0.0,0.0,0.0,100.0,0.0,,
+IFCT,T001,Coconut oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T002,Corn oil,,900.1,0.0,0.0,100.01,0.0,,
+IFCT,T003,Cotton seed oil,,899.9,0.0,0.0,99.99,0.0,,
+IFCT,T004,Gingelly oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T005,Groundnut oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T006,Mustard oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T007,Palm oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T008,Rice bran oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T009,Safflower oil,,900.1,0.0,0.0,100.01,0.0,,
+IFCT,T010,Safflower oil (blended),,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T011,Soyabean oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T012,Sunflower oil,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T013,Ghee,,900.0,0.0,0.0,100.0,0.0,,
+IFCT,T014,Vanaspati,,900.0,0.0,0.0,100.0,0.0,,
 USDA,167512,"Pillsbury Golden Layer Buttermilk Biscuits, Artificial Flavor, refrigerated dough",,307.0,5.88,41.18,13.24,1.2,,
 USDA,167513,"Pillsbury, Cinnamon Rolls with Icing, refrigerated dough",,330.0,4.34,53.42,11.27,1.4,,
 USDA,167514,"Kraft Foods, Shake N Bake Original Recipe, Coating for Pork, dry",,377.0,6.1,79.8,3.7,0.0,,
@@ -1647,7 +1446,6 @@ USDA,167600,"Udi's, Gluten Free, Whole Grain Dinner Rolls",,329.0,11.8,44.29,11.
 USDA,167601,"Van's, Gluten Free, Totally Original Pancakes",,215.0,3.31,40.32,4.55,1.5,,
 USDA,167602,"Seaweed, Canadian Cultivated EMI-TSUNOMATA, dry",,259.0,15.34,46.24,1.39,36.7,,
 USDA,167603,"Seaweed, Canadian Cultivated EMI-TSUNOMATA, rehydrated",,31.0,1.86,5.62,0.17,4.5,,
-USDA,167604,"Potatoes, hash brown, refrigerated, unprepared",,84.0,1.75,19.16,0.08,1.8,,
 USDA,167605,"Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil",,242.0,3.24,33.99,10.3,3.6,,
 USDA,167606,"Sweet Potatoes, french fried, frozen as packaged, salt added in processing",,182.0,2.16,35.58,8.92,5.7,,
 USDA,167607,"Moose, meat, raw (Alaska Native)",,103.0,22.3,0.0,1.5,0.0,,
@@ -1783,8 +1581,6 @@ USDA,167736,"Mayonnaise dressing, no cholesterol",,688.0,0.0,0.3,77.8,0.0,,
 USDA,167737,"Oil, corn, peanut, and olive",,884.0,0.0,0.0,100.0,0.0,,
 USDA,167738,"Pie fillings, blueberry, canned",,181.0,0.41,44.38,0.2,2.6,,
 USDA,167739,"Beverages, Cocktail mix, non-alcoholic, concentrated, frozen",,287.0,0.08,71.6,0.01,0.0,,
-USDA,167740,"Puddings, chocolate flavor, low calorie, regular, dry mix",,365.0,10.08,74.42,3.0,10.1,,
-USDA,167741,"Puddings, all flavors except chocolate, low calorie, regular, dry mix",,351.0,1.6,86.04,0.1,0.9,,
 USDA,167742,"Mollusks, scallop, (bay and sea), cooked, steamed",,111.0,20.54,5.41,0.84,0.0,,
 USDA,167743,"Syrup, Cane",,269.0,0.0,73.14,0.0,0.0,,
 USDA,167744,"Mollusks, snail, raw",,90.0,16.1,2.0,1.4,0.0,,
@@ -1912,7 +1708,6 @@ USDA,167865,"Pork, fresh, variety meats and by-products, spleen, raw",,100.0,17.
 USDA,167866,"Pork, fresh, variety meats and by-products, spleen, cooked, braised",,149.0,28.2,0.0,3.2,0.0,,
 USDA,167867,"Pork, fresh, variety meats and by-products, stomach, raw",,159.0,16.85,0.0,10.14,0.0,,
 USDA,167868,"Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, pan-fried",,222.0,26.38,0.0,12.14,0.0,,
-USDA,167869,"Canadian bacon, unprepared",,110.0,20.31,1.34,2.62,0.0,,
 USDA,167870,"Pork, cured, feet, pickled",,140.0,11.63,0.01,10.02,0.0,,
 USDA,167871,"Pork, cured, ham, boneless, extra lean (approximately 5% fat), roasted",,145.0,20.93,1.5,5.53,0.0,,
 USDA,167872,"Pork, cured, ham, boneless, regular (approximately 11% fat), roasted",,178.0,22.62,0.0,9.02,0.0,,
@@ -2058,8 +1853,6 @@ USDA,168011,"Van's, Gluten Free, Totally Original Waffles",,248.0,2.99,40.54,8.2
 USDA,168012,"Van's, The Perfect 10, Crispy Six Whole Grain + Four Seed Baked Crackers, Gluten Free",,471.0,7.63,67.57,18.93,0.0,,
 USDA,168013,"Bread, multi-grain (includes whole-grain)",,265.0,13.36,43.34,4.23,7.4,,
 USDA,168014,"Cookies, animal crackers (includes arrowroot, tea biscuits)",,446.0,6.9,74.1,13.8,1.1,,
-USDA,168015,"Sweet Potatoes, french fried, crosscut, frozen, unprepared",,209.0,1.7,25.52,11.1,3.4,,
-USDA,168016,"Sweet Potato puffs, frozen, unprepared",,161.0,1.36,30.72,3.58,1.9,,
 USDA,168017,"Mouse nuts, roots (Alaska Native)",,81.0,3.9,16.1,0.1,0.0,,
 USDA,168018,"Mouse nuts, seedlings (Alaska Native)",,104.0,7.3,16.3,1.1,0.0,,
 USDA,168019,Octopus (Alaska Native),,56.0,12.3,0.0,0.8,0.0,,
@@ -2186,10 +1979,8 @@ USDA,168139,"Popcorn, microwave, low fat and sodium",,429.0,12.6,73.39,9.5,14.2,
 USDA,168140,"Babyfood, fruit supreme dessert",,73.0,0.5,17.18,0.2,2.0,,
 USDA,168141,"Cheese, swiss, low fat",,179.0,28.4,3.4,5.1,0.0,,
 USDA,168142,"Sweeteners, tabletop, fructose, liquid",,279.0,0.0,76.1,0.0,0.1,,
-USDA,168143,"Puddings, chocolate flavor, low calorie, instant, dry mix",,356.0,5.3,78.2,2.4,6.1,,
 USDA,168144,"Babyfood, grape juice, no sugar, canned",,62.0,0.0,15.38,0.0,0.0,,
 USDA,168145,"Jellies, reduced sugar, home preserved",,179.0,0.3,46.1,0.03,0.8,,
-USDA,168146,"Puddings, all flavors except chocolate, low calorie, instant, dry mix",,350.0,0.81,84.66,0.9,0.8,,
 USDA,168147,Vital wheat gluten,,370.0,75.16,13.79,1.85,0.6,,
 USDA,168148,"Frog legs, raw",,73.0,16.4,0.0,0.3,0.0,,
 USDA,168149,"Fish, mackerel, salted",,305.0,18.5,0.0,25.1,0.0,,
@@ -2203,15 +1994,12 @@ USDA,168156,"Lime juice, raw",,25.0,0.42,8.42,0.07,0.4,,
 USDA,168157,"Lime juice, canned or bottled, unsweetened",,21.0,0.25,6.69,0.23,0.4,,
 USDA,168158,"Blueberries, dried, sweetened",,317.0,2.5,80.0,2.5,7.5,,
 USDA,168159,"Prunes, canned, heavy syrup pack, solids and liquids",,105.0,0.87,27.8,0.2,3.8,,
-USDA,168160,"Prunes, dehydrated (low-moisture), uncooked",,339.0,3.7,89.07,0.73,0.0,,
 USDA,168161,"Prunes, dehydrated (low-moisture), stewed",,113.0,1.23,29.7,0.24,0.0,,
-USDA,168162,"Plums, dried (prunes), uncooked",,240.0,2.18,63.88,0.38,7.1,,
 USDA,168163,"Quinces, raw",,57.0,0.4,15.3,0.1,1.9,,
 USDA,168164,"Raisins, golden, seedless",,301.0,3.28,80.02,0.2,3.3,,
 USDA,168165,"Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",,299.0,3.3,79.32,0.25,4.5,,
 USDA,168166,"Raisins, seeded",,296.0,2.52,78.47,0.54,6.8,,
 USDA,168167,"Rambutan, canned, syrup pack",,82.0,0.65,20.87,0.21,0.9,,
-USDA,168168,"Rhubarb, frozen, uncooked",,21.0,0.55,5.1,0.11,1.8,,
 USDA,168169,"Rhubarb, frozen, cooked, with sugar",,116.0,0.39,31.2,0.05,2.0,,
 USDA,168170,"Roselle, raw",,49.0,0.96,11.31,0.64,0.0,,
 USDA,168171,"Rose-apples, raw",,25.0,0.6,5.7,0.3,0.0,,
@@ -2320,7 +2108,6 @@ USDA,168273,"Pork, fresh, variety meats and by-products, pancreas, raw",,199.0,1
 USDA,168274,"Pork, fresh, variety meats and by-products, pancreas, cooked, braised",,219.0,28.5,0.0,10.8,0.0,,
 USDA,168275,"Pork, fresh, variety meats and by-products, tongue, raw",,225.0,16.3,0.0,17.2,0.0,,
 USDA,168276,"Pork, fresh, variety meats and by-products, tongue, cooked, braised",,271.0,24.1,0.0,18.6,0.0,,
-USDA,168277,"Pork, cured, bacon, unprepared",,393.0,13.66,0.0,37.13,0.0,,
 USDA,168278,"Pork, cured, breakfast strips, raw or unheated",,388.0,11.74,0.7,37.16,0.0,,
 USDA,168279,"Pork, cured, ham, extra lean (approximately 4% fat), canned, unheated",,120.0,18.49,0.0,4.56,0.0,,
 USDA,168280,"Pork, cured, ham, extra lean (approximately 4% fat), canned, roasted",,136.0,21.16,0.52,4.88,0.0,,
@@ -2425,12 +2212,10 @@ USDA,168378,"Pork, fresh, loin, country-style ribs, separable lean only, bone-in
 USDA,168379,"Pork, fresh, loin, country-style ribs, separable lean only, boneless, cooked, roasted",,219.0,29.2,0.0,11.38,0.0,,
 USDA,168380,"Pork, fresh, blade, (chops), boneless, separable lean and fat, cooked, broiled",,202.0,24.73,0.83,11.13,0.0,,
 USDA,168381,"Pork, fresh, loin, blade (chops or roasts), boneless, separable lean and fat only, raw",,157.0,20.54,0.76,7.94,0.0,,
-USDA,168382,"Bacon, pre-sliced, reduced/low sodium, unprepared",,407.0,12.53,0.83,39.27,0.0,,
 USDA,168383,"Canadian bacon, cooked, pan-fried",,146.0,28.31,1.8,2.78,0.0,,
 USDA,168384,"Alfalfa seeds, sprouted, raw",,23.0,3.99,2.1,0.69,1.9,,
 USDA,168385,"Amaranth leaves, raw",,23.0,2.46,4.02,0.33,0.0,,
 USDA,168386,"Artichokes, (globe or french), cooked, boiled, drained, without salt",,53.0,2.89,11.95,0.34,5.7,,
-USDA,168387,"Artichokes, (globe or french), frozen, unprepared",,38.0,2.63,7.75,0.43,3.9,,
 USDA,168388,"Artichokes, (globe or french), frozen, cooked, boiled, drained, without salt",,45.0,3.11,9.18,0.5,4.6,,
 USDA,168389,"Asparagus, raw",,20.0,2.2,3.88,0.12,2.1,,
 USDA,168390,"Asparagus, cooked, boiled, drained",,22.0,2.4,4.11,0.22,2.0,,
@@ -2441,19 +2226,15 @@ USDA,168394,"Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without 
 USDA,168395,"Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, without salt",,33.0,4.83,4.72,0.58,0.0,,
 USDA,168396,"Lima beans, immature seeds, raw",,113.0,6.84,20.17,0.86,4.9,,
 USDA,168397,"Corn, sweet, yellow, canned, drained solids, rinsed with tap water",,64.0,2.18,13.02,1.43,1.7,,
-USDA,168398,"Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",,88.0,3.02,20.71,0.78,2.1,,
 USDA,168399,"Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt",,81.0,2.55,19.3,0.67,2.4,,
-USDA,168400,"Corn, sweet, yellow, frozen, kernels on cob, unprepared",,98.0,3.28,23.5,0.78,2.8,,
 USDA,168401,"Corn, sweet, yellow, frozen, kernels on cob, cooked, boiled, drained, without salt",,94.0,3.11,22.33,0.74,2.8,,
 USDA,168402,"Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, without salt",,97.0,3.17,20.32,0.38,5.0,,
-USDA,168403,"Cowpeas (blackeyes), immature seeds, frozen, unprepared",,139.0,8.98,25.13,0.7,5.0,,
 USDA,168404,"Cowpeas (blackeyes), immature seeds, frozen, cooked, boiled, drained, without salt",,132.0,8.49,23.76,0.66,6.4,,
 USDA,168405,"Cowpeas, young pods with seeds, raw",,44.0,3.3,9.5,0.3,3.3,,
 USDA,168406,"Cowpeas, leafy tips, cooked, boiled, drained, without salt",,22.0,4.67,2.8,0.1,0.0,,
 USDA,168407,"Cress, garden, raw",,32.0,2.6,5.5,0.7,1.1,,
 USDA,168408,"Cress, garden, cooked, boiled, drained, without salt",,23.0,1.9,3.8,0.6,0.7,,
 USDA,168409,"Cucumber, with peel, raw",,15.0,0.65,3.63,0.11,0.5,,
-USDA,168410,"Edamame, frozen, unprepared",,109.0,11.22,7.61,4.73,4.8,,
 USDA,168411,"Edamame, frozen, prepared",,121.0,11.91,8.91,5.2,5.2,,
 USDA,168412,"Endive, raw",,17.0,1.25,3.35,0.2,3.1,,
 USDA,168413,"Escarole, cooked, boiled, drained, no salt added",,15.0,1.15,3.07,0.18,2.8,,
@@ -2485,7 +2266,6 @@ USDA,168438,"Mustard spinach, (tendergreen), raw",,22.0,2.2,3.9,0.3,2.8,,
 USDA,168439,"Mustard spinach, (tendergreen), cooked, boiled, drained, without salt",,16.0,1.7,2.8,0.2,2.0,,
 USDA,168440,"New Zealand spinach, raw",,14.0,1.5,2.5,0.2,1.5,,
 USDA,168441,"New Zealand spinach, cooked, boiled, drained, without salt",,12.0,1.3,2.13,0.17,1.4,,
-USDA,168442,"Potatoes, french fried, all types, salt added in processing, frozen, unprepared",,147.0,2.24,24.81,4.66,1.9,,
 USDA,168443,"Potato wedges, frozen (Includes foods for USDA's Food Distribution Program)",,129.0,2.7,25.46,2.2,2.0,,
 USDA,168444,"Potatoes, french fried, steak fries, salt added in processing, frozen, as purchased",,130.0,2.19,23.51,3.39,1.9,,
 USDA,168445,"Potatoes, french fried, steak fries, salt added in processing, frozen, oven-heated",,148.0,2.57,26.98,3.76,2.6,,
@@ -2510,22 +2290,17 @@ USDA,168463,"Spinach, cooked, boiled, drained, without salt",,23.0,2.97,3.75,0.2
 USDA,168464,"Squash, summer, crookneck and straightneck, raw",,19.0,1.01,3.88,0.27,1.0,,
 USDA,168465,"Squash, summer, crookneck and straightneck, cooked, boiled, drained, without salt",,19.0,1.04,3.79,0.39,1.1,,
 USDA,168466,"Squash, summer, crookneck and straightneck, canned, drained, solid, without salt",,13.0,0.61,2.96,0.07,1.4,,
-USDA,168467,"Squash, summer, crookneck and straightneck, frozen, unprepared",,20.0,0.83,4.8,0.14,1.2,,
 USDA,168468,"Squash, summer, crookneck and straightneck, frozen, cooked, boiled, drained, without salt",,25.0,1.28,5.54,0.2,1.4,,
-USDA,168469,"Squash, summer, zucchini, includes skin, frozen, unprepared",,17.0,1.16,3.58,0.13,1.3,,
 USDA,168470,"Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, without salt",,17.0,1.15,3.56,0.13,1.3,,
 USDA,168471,"Squash, summer, zucchini, italian style, canned",,29.0,1.03,6.85,0.11,0.0,,
 USDA,168472,"Squash, winter, acorn, raw",,40.0,0.8,10.42,0.1,1.5,,
-USDA,168473,"Squash, winter, butternut, frozen, unprepared",,57.0,1.76,14.41,0.1,1.3,,
 USDA,168474,"Squash, winter, butternut, frozen, cooked, boiled, without salt",,39.0,1.23,10.05,0.07,0.0,,
 USDA,168475,"Squash, winter, hubbard, raw",,40.0,2.0,8.7,0.5,3.9,,
 USDA,168476,"Squash, winter, hubbard, baked, without salt",,50.0,2.48,10.81,0.62,4.9,,
 USDA,168477,"Succotash, (corn and limas), cooked, boiled, drained, without salt",,115.0,5.07,24.38,0.8,4.5,,
 USDA,168478,"Succotash, (corn and limas), canned, with cream style corn",,77.0,2.64,17.61,0.54,3.0,,
 USDA,168479,"Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids",,63.0,2.6,13.98,0.49,2.6,,
-USDA,168480,"Succotash, (corn and limas), frozen, unprepared",,93.0,4.31,19.94,0.89,4.0,,
 USDA,168481,"Succotash, (corn and limas), frozen, cooked, boiled, drained, without salt",,93.0,4.31,19.95,0.89,4.1,,
-USDA,168482,"Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",,86.0,1.57,20.12,0.05,3.0,,
 USDA,168483,"Sweet potato, cooked, baked in skin, flesh, without salt",,90.0,2.01,20.71,0.15,3.3,,
 USDA,168484,"Sweet potato, cooked, boiled, without skin",,76.0,1.37,17.72,0.14,2.5,,
 USDA,168485,"Sweet potato, canned, vacuum pack",,91.0,1.65,21.12,0.2,1.8,,
@@ -2587,10 +2362,8 @@ USDA,168540,"Corn, sweet, white, cooked, boiled, drained, with salt",,97.0,3.34,
 USDA,168541,"Corn, sweet, white, canned, whole kernel, regular pack, solids and liquids",,64.0,1.95,15.41,0.5,1.7,,
 USDA,168542,"Corn, sweet, white, canned, vacuum pack, regular pack",,79.0,2.41,19.44,0.5,2.0,,
 USDA,168543,"Corn, sweet, white, canned, vacuum pack, no salt added",,79.0,2.41,19.44,0.5,2.0,,
-USDA,168544,"Corn, sweet, white, frozen, kernels cut off cob, unprepared",,88.0,3.02,20.73,0.77,2.9,,
 USDA,168545,"Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, without salt",,80.0,2.75,19.56,0.43,2.4,,
 USDA,168546,"Peppers, sweet, red, canned, solids and liquids",,18.0,0.8,3.9,0.3,1.2,,
-USDA,168547,"Peppers, sweet, red, frozen, chopped, unprepared",,20.0,1.08,4.45,0.21,1.6,,
 USDA,168548,"Peppers, sweet, red, frozen, chopped, boiled, drained, without salt",,16.0,0.95,3.31,0.18,0.8,,
 USDA,168549,"Peppers, sweet, red, frozen, chopped, boiled, drained, with salt",,16.0,0.95,3.31,0.18,0.8,,
 USDA,168550,"Peppers, sweet, red, sauteed",,133.0,1.04,6.57,12.75,1.8,,
@@ -2627,7 +2400,6 @@ USDA,168580,"Mushrooms, oyster, raw",,33.0,3.31,6.09,0.41,2.3,,
 USDA,168581,"Fungi, Cloud ears, dried",,284.0,9.25,73.01,0.73,70.1,,
 USDA,168582,"Mushrooms, straw, canned, drained solids",,32.0,3.83,4.64,0.68,2.5,,
 USDA,168583,"Wasabi, root, raw",,109.0,4.8,23.54,0.63,7.8,,
-USDA,168584,"Fiddlehead ferns, frozen, unprepared",,34.0,4.31,5.74,0.35,0.0,,
 USDA,168585,"Nuts, coconut meat, dried (desiccated), creamed",,684.0,5.3,21.52,69.08,0.0,,
 USDA,168586,"Nuts, coconut meat, dried (desiccated), sweetened, shredded",,501.0,2.88,47.67,35.49,4.5,,
 USDA,168587,"Seeds, sisymbrium sp. seeds, whole, dried",,318.0,12.14,58.26,4.6,0.0,,
@@ -2815,19 +2587,14 @@ USDA,168768,"Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars",,502.0,4.91,6
 USDA,168769,"Candies, MARS SNACKFOOD US, TWIX Peanut Butter Cookie Bars",,547.0,9.18,54.14,32.67,3.1,,
 USDA,168770,"Candies, WHATCHAMACALLIT Candy Bar",,494.0,8.04,63.23,23.68,1.9,,
 USDA,168771,Chewing gum,,360.0,0.0,96.7,0.3,2.4,,
-USDA,168772,"Egg custards, dry mix",,410.0,6.9,82.8,6.4,0.0,,
 USDA,168773,"Egg custards, dry mix, prepared with whole milk",,122.0,3.99,17.6,4.0,0.0,,
 USDA,168774,"Cocoa, dry powder, unsweetened, HERSHEY'S European Style Cocoa",,410.0,20.0,60.0,10.0,20.0,,
-USDA,168775,"Gelatin desserts, dry mix",,381.0,7.8,90.5,0.0,0.0,,
 USDA,168776,"Candies, YORK BITES",,394.0,1.78,81.64,7.32,2.0,,
 USDA,168777,"Desserts, mousse, chocolate, prepared-from-recipe",,225.0,4.14,16.07,16.0,0.6,,
 USDA,168778,"Puddings, chocolate, ready-to-eat",,142.0,2.09,23.01,4.6,0.0,,
-USDA,168779,"Puddings, chocolate, dry mix, instant",,378.0,2.3,87.9,1.9,3.6,,
 USDA,168780,"Puddings, chocolate, dry mix, regular, prepared with 2% milk",,111.0,3.28,19.76,2.06,0.8,,
 USDA,168781,"Puddings, coconut cream, dry mix, instant, prepared with 2% milk",,107.0,2.9,19.2,2.3,0.1,,
 USDA,168782,"Puddings, rice, ready-to-eat",,108.0,3.23,18.39,2.15,0.3,,
-USDA,168783,"Puddings, rice, dry mix",,376.0,2.7,91.2,0.1,0.7,,
-USDA,168784,"Puddings, vanilla, dry mix, instant",,377.0,0.0,92.9,0.6,0.0,,
 USDA,168785,"Puddings, vanilla, dry mix, instant, prepared with whole milk",,114.0,2.7,19.7,2.9,0.0,,
 USDA,168786,"Puddings, lemon, dry mix, instant, prepared with 2% milk",,107.0,2.76,20.2,1.71,0.0,,
 USDA,168787,"Egg custards, dry mix, prepared with 2% milk",,112.0,4.13,17.61,2.83,0.0,,
@@ -2835,7 +2602,6 @@ USDA,168788,"Puddings, vanilla, dry mix, regular, prepared with 2% milk",,101.0,
 USDA,168789,"Rennin, chocolate, dry mix, prepared with 2% milk",,85.0,3.24,13.47,2.06,0.5,,
 USDA,168790,"Rennin, vanilla, dry mix, prepared with 2% milk",,77.0,3.06,12.34,1.77,0.0,,
 USDA,168791,"Candies, praline, prepared-from-recipe",,485.0,3.3,59.59,25.9,3.5,,
-USDA,168792,"Desserts, rennin, vanilla, dry mix",,383.0,0.0,99.0,0.0,0.0,,
 USDA,168793,"Rennin, vanilla, dry mix, prepared with whole milk",,89.0,3.03,12.21,3.07,0.0,,
 USDA,168794,"Desserts, rennin, tablets, unsweetened",,84.0,1.0,19.8,0.1,0.0,,
 USDA,168795,"Frostings, chocolate, creamy, ready-to-eat",,397.0,1.1,63.2,17.6,0.9,,
@@ -2845,8 +2611,6 @@ USDA,168798,"Puddings, tapioca, ready-to-eat, fat free",,94.0,1.44,21.31,0.35,0.
 USDA,168799,"Puddings, chocolate, ready-to-eat, fat free",,93.0,1.93,20.87,0.3,0.3,,
 USDA,168800,"Frostings, chocolate, creamy, dry mix, prepared with butter",,408.0,1.11,71.8,13.06,1.9,,
 USDA,168801,"Candies, HEATH BITES",,530.0,3.94,63.39,30.38,2.0,,
-USDA,168802,"Frostings, vanilla, creamy, dry mix",,410.0,0.3,93.8,4.9,0.1,,
-USDA,168803,"Frostings, white, fluffy, dry mix",,371.0,2.3,94.9,0.0,0.0,,
 USDA,168804,"Candies, MARS SNACKFOOD US, DOVE Milk Chocolate",,546.0,5.94,59.78,31.72,2.4,,
 USDA,168805,"Candies, MARS SNACKFOOD US, DOVE Dark Chocolate",,520.0,5.19,59.4,32.45,7.6,,
 USDA,168806,"Candies, MARS SNACKFOOD US, MILKY WAY Caramels, milk chocolate covered",,463.0,4.28,68.49,19.17,0.7,,
@@ -2864,17 +2628,13 @@ USDA,168817,"Candies, fudge, chocolate marshmallow, with nuts, prepared-by-recip
 USDA,168818,"Candies, MARS SNACKFOOD US, SNICKERS Almond bar",,472.0,5.4,64.67,22.4,2.6,,
 USDA,168819,"Marmalade, orange",,246.0,0.3,66.3,0.0,0.7,,
 USDA,168820,Molasses,,290.0,0.0,74.73,0.1,0.0,,
-USDA,168821,"Pectin, unsweetened, dry mix",,325.0,0.3,90.4,0.3,8.6,,
 USDA,168822,"Pie fillings, apple, canned",,100.0,0.1,26.1,0.1,1.0,,
 USDA,168823,"Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Tropical fruits",,409.0,0.41,82.76,8.31,0.0,,
 USDA,168824,"Pie fillings, canned, cherry",,115.0,0.37,28.0,0.07,0.6,,
 USDA,168825,"Puddings, banana, dry mix, regular, prepared with whole milk",,111.0,2.74,18.44,2.89,0.0,,
-USDA,168826,"Puddings, coconut cream, dry mix, instant",,415.0,0.9,83.5,10.0,4.0,,
 USDA,168827,"Puddings, coconut cream, dry mix, instant, prepared with whole milk",,117.0,2.9,19.1,3.5,0.1,,
-USDA,168828,"Puddings, coconut cream, dry mix, regular",,434.0,1.0,81.84,11.36,1.6,,
 USDA,168829,"Puddings, coconut cream, dry mix, regular, prepared with whole milk",,114.0,3.0,17.7,3.8,0.2,,
 USDA,168830,"Puddings, lemon, dry mix, instant, prepared with whole milk",,115.0,2.7,20.1,2.9,0.0,,
-USDA,168831,"Puddings, lemon, dry mix, regular",,363.0,0.1,91.8,0.5,0.1,,
 USDA,168832,"Pudding, lemon, dry mix, regular, prepared with sugar, egg yolk and water",,109.0,0.65,24.2,1.12,0.0,,
 USDA,168833,"Sugars, brown",,380.0,0.12,98.09,0.0,0.0,,
 USDA,168834,"Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",,153.0,1.4,34.56,0.97,0.0,,
@@ -2909,7 +2669,6 @@ USDA,168862,"Snacks, KELLOGG, KELLOGG'S, NUTRI-GRAIN Cereal Bars, fruit",,365.0,
 USDA,168863,"Snacks, tortilla chips, low fat, made with olestra, nacho cheese",,318.0,8.44,65.22,3.53,6.4,,
 USDA,168864,"Snacks, potato chips, made from dried potatoes, fat-free, made with olestra",,253.0,5.06,56.0,0.93,7.3,,
 USDA,168865,"Snacks, taro chips",,498.0,2.3,68.1,24.9,7.2,,
-USDA,168866,"Puddings, banana, dry mix, instant, with added oil",,386.0,0.0,89.0,4.4,0.0,,
 USDA,168867,"Cornmeal, degermed, enriched, yellow",,370.0,7.11,79.45,1.75,3.9,,
 USDA,168868,"Cornmeal, yellow, self-rising, bolted, plain, enriched",,334.0,8.28,70.28,3.4,6.7,,
 USDA,168869,"Cornmeal, yellow, self-rising, bolted, with wheat flour added, enriched",,348.0,8.41,73.43,2.85,6.3,,
@@ -2917,16 +2676,10 @@ USDA,168870,"Cornmeal, yellow, self-rising, degermed, enriched",,355.0,8.41,74.7
 USDA,168871,"Millet, cooked",,119.0,3.51,23.67,1.0,1.3,,
 USDA,168872,"Oat bran, raw",,246.0,17.3,66.22,7.03,15.4,,
 USDA,168873,"Oat bran, cooked",,40.0,3.21,11.44,0.86,2.6,,
-USDA,168874,"Quinoa, uncooked",,368.0,14.12,64.16,6.07,7.0,,
 USDA,168875,"Rice, brown, medium-grain, cooked (Includes foods for USDA's Food Distribution Program)",,112.0,2.32,23.51,0.83,1.8,,
-USDA,168876,"Rice, brown, parboiled, dry, UNCLE BEN'S",,370.0,7.6,78.68,2.75,3.5,,
-USDA,168877,"Rice, white, long-grain, regular, raw, enriched",,365.0,7.13,79.95,0.66,1.3,,
 USDA,168878,"Rice, white, long-grain, regular, enriched, cooked",,130.0,2.69,28.17,0.28,0.4,,
-USDA,168879,"Rice, white, medium-grain, raw, enriched",,360.0,6.61,79.34,0.58,1.4,,
 USDA,168880,"Rice, white, medium-grain, enriched, cooked",,130.0,2.38,28.59,0.21,0.3,,
-USDA,168881,"Rice, white, short-grain, enriched, uncooked",,358.0,6.5,79.15,0.52,2.8,,
 USDA,168882,"Rice, white, short-grain, enriched, cooked",,130.0,2.36,28.73,0.19,0.0,,
-USDA,168883,"Rice, white, glutinous, unenriched, uncooked",,370.0,6.81,81.68,0.55,2.8,,
 USDA,168884,Rye grain,,338.0,10.34,75.86,1.63,15.1,,
 USDA,168885,"Rye flour, dark",,325.0,15.91,68.63,2.22,23.8,,
 USDA,168886,"Rye flour, medium",,349.0,10.88,75.43,1.52,11.8,,
@@ -2942,23 +2695,17 @@ USDA,168895,"Wheat flour, white, all-purpose, self-rising, enriched",,354.0,9.89
 USDA,168896,"Wheat flour, white, bread, enriched",,361.0,11.98,72.53,1.66,2.4,,
 USDA,168897,"Wild rice, cooked",,101.0,3.99,21.34,0.34,1.8,,
 USDA,168898,"Rice flour, brown",,363.0,7.23,76.48,2.78,4.6,,
-USDA,168899,"Pasta, gluten-free, corn, dry",,357.0,7.46,79.26,2.08,11.0,,
 USDA,168900,"Pasta, gluten-free, corn, cooked",,126.0,2.63,27.91,0.73,4.8,,
 USDA,168901,"Pasta, homemade, made with egg, cooked",,130.0,5.28,23.54,1.74,0.0,,
 USDA,168902,"Pasta, homemade, made without egg, cooked",,124.0,4.37,25.12,0.98,0.0,,
-USDA,168903,"Macaroni, vegetable, enriched, dry",,367.0,13.14,74.88,1.04,4.3,,
 USDA,168904,"Macaroni, vegetable, enriched, cooked",,128.0,4.53,26.61,0.11,4.3,,
 USDA,168905,"Noodles, chinese, chow mein",,471.0,10.88,63.64,21.24,6.7,,
-USDA,168906,"Noodles, japanese, soba, dry",,336.0,14.38,74.62,0.71,0.0,,
 USDA,168907,"Noodles, japanese, soba, cooked",,99.0,5.06,21.44,0.1,0.0,,
-USDA,168908,"Noodles, japanese, somen, dry",,356.0,11.35,74.1,0.81,4.3,,
 USDA,168909,"Noodles, japanese, somen, cooked",,131.0,4.0,27.54,0.18,0.0,,
 USDA,168910,"Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",,149.0,5.99,30.07,1.71,3.9,,
-USDA,168911,"Spaghetti, spinach, dry",,372.0,13.35,74.81,1.57,10.6,,
 USDA,168912,"Spaghetti, spinach, cooked",,130.0,4.58,26.15,0.63,0.0,,
 USDA,168913,"Wheat flours, bread, unenriched",,361.0,11.98,72.53,1.66,2.4,,
 USDA,168914,"Rice noodles, cooked",,108.0,1.79,24.01,0.2,1.0,,
-USDA,168915,"Pasta, whole grain, 51% whole wheat, remaining unenriched semolina, dry",,362.0,13.51,73.1,2.68,10.1,,
 USDA,168916,"Pasta, whole grain, 51% whole wheat, remaining unenriched semolina, cooked",,159.0,5.82,31.51,1.5,4.6,,
 USDA,168917,"Quinoa, cooked",,120.0,4.4,21.3,1.92,2.8,,
 USDA,168918,"Teff, cooked",,101.0,3.87,19.86,0.65,2.8,,
@@ -2970,17 +2717,14 @@ USDA,168923,"Cornmeal, white, self-rising, bolted, plain, enriched",,334.0,8.28,
 USDA,168924,"Cornmeal, white, self-rising, bolted, with wheat flour added, enriched",,348.0,8.41,73.43,2.85,6.3,,
 USDA,168925,"Cornmeal, white, self-rising, degermed, enriched",,355.0,8.41,74.79,1.72,7.1,,
 USDA,168926,"Noodles, egg, unenriched, cooked, without added salt",,138.0,4.54,25.16,2.07,1.2,,
-USDA,168927,"Pasta, dry, unenriched",,371.0,13.04,74.67,1.51,3.2,,
 USDA,168928,"Pasta, cooked, unenriched, without added salt",,158.0,5.8,30.86,0.93,1.8,,
 USDA,168929,"Cornmeal, degermed, unenriched, yellow",,370.0,7.11,79.45,1.75,3.9,,
 USDA,168930,"Rice, white, medium-grain, cooked, unenriched",,130.0,2.38,28.59,0.21,0.0,,
-USDA,168931,"Rice, white, short-grain, raw, unenriched",,358.0,6.5,79.15,0.52,0.0,,
 USDA,168932,"Rice, white, short-grain, cooked, unenriched",,130.0,2.36,28.73,0.19,0.0,,
 USDA,168933,"Semolina, unenriched",,360.0,12.68,72.83,1.05,3.9,,
 USDA,168934,"Spaghetti, protein-fortified, cooked, enriched (n x 6.25)",,164.0,8.86,30.88,0.21,2.0,,
 USDA,168935,"Rice, white, long-grain, regular, cooked, unenriched, with salt",,130.0,2.69,28.17,0.28,0.4,,
 USDA,168936,"Wheat flour, white, all-purpose, enriched, unbleached",,364.0,10.33,76.31,0.98,2.7,,
-USDA,168937,"Spaghetti, protein-fortified, dry, enriched (n x 6.25)",,374.0,21.78,65.65,2.23,2.4,,
 USDA,168938,"Wheat flour, white (industrial), 10% protein, unbleached, enriched",,366.0,9.71,76.22,1.48,2.4,,
 USDA,168939,"Wheat flour, white (industrial), 11.5% protein, bleached, enriched",,363.0,11.5,73.81,1.45,2.4,,
 USDA,168940,"Wheat flour, white (industrial), 11.5% protein, bleached, unenriched",,363.0,11.5,73.81,1.45,2.4,,
@@ -2988,26 +2732,11 @@ USDA,168941,"Wheat flour, white (industrial), 11.5% protein, unbleached, enriche
 USDA,168942,"Wheat flour, white (industrial), 13% protein, bleached, enriched",,362.0,13.07,72.2,1.38,2.4,,
 USDA,168943,"Sorghum flour, whole-grain",,359.0,8.43,76.64,3.34,6.6,,
 USDA,168944,"Wheat flour, whole-grain, soft wheat",,332.0,9.61,74.48,1.95,13.1,,
-USDA,168945,"Potatoes, yellow fleshed, hash brown, shredded, salt added in processing, frozen, unprepared",,81.0,2.04,17.98,0.07,2.0,,
-USDA,168946,"Potatoes, french fried, wedge cut, frozen, unprepared",,162.0,2.56,22.22,7.47,2.4,,
-USDA,168947,"Potatoes, french fried, steak cut, salt not added in processing, frozen, unprepared",,134.0,2.4,24.31,3.42,2.4,,
-USDA,168948,"Potatoes, french fried, cross cut, frozen, unprepared",,187.0,2.7,22.95,10.0,2.3,,
-USDA,168949,"Rice and vermicelli mix, beef flavor, unprepared",,359.0,10.84,76.02,1.27,1.6,,
 USDA,168950,"Rice and vermicelli mix, beef flavor, prepared with 80% margarine",,129.0,2.82,22.03,3.2,0.6,,
-USDA,168951,"Rice and vermicelli mix, rice pilaf flavor, unprepared",,359.0,10.42,76.31,1.37,1.2,,
 USDA,168952,"Rice and vermicelli mix, rice pilaf flavor, prepared with 80% margarine",,148.0,2.94,25.67,3.7,0.6,,
-USDA,168953,"Pasta mix, classic cheeseburger macaroni, unprepared",,349.0,11.6,71.51,1.88,2.7,,
-USDA,168954,"Pasta mix, classic beef, unprepared",,354.0,12.32,72.2,1.78,2.0,,
-USDA,168955,"Pasta mix, Italian lasagna, unprepared",,356.0,10.9,73.77,1.97,2.8,,
-USDA,168956,"Yellow rice with seasoning, dry packet mix, unprepared",,343.0,7.02,74.68,1.75,1.8,,
-USDA,168957,"Pizza rolls, frozen, unprepared",,328.0,8.73,50.72,9.98,1.2,,
-USDA,168958,"Pasta mix, Italian four cheese lasagna, unprepared",,355.0,12.53,70.26,2.7,2.6,,
-USDA,168959,"Spanish rice mix, dry mix, unprepared",,363.0,10.62,76.45,1.62,3.1,,
-USDA,168960,"Lasagna, cheese, frozen, unprepared",,145.0,5.06,21.61,4.22,1.7,,
 USDA,168961,"Chicken, thighs, frozen, breaded, reheated",,334.0,18.66,14.23,22.45,0.1,,
 USDA,168962,"Turnover, meat- and cheese-filled, tomato-based sauce, reduced fat, frozen",,215.0,9.45,31.89,5.51,0.8,,
 USDA,168963,"Turnover, filled with egg, meat and cheese, frozen",,228.0,7.87,20.67,12.6,0.8,,
-USDA,168964,"Rice mix, white and wild, flavored, unprepared",,142.0,3.49,26.28,2.57,0.8,,
 USDA,168965,"Salisbury steak with gravy, frozen",,149.0,6.98,6.78,10.47,1.0,,
 USDA,168966,"Infant Formula, MEAD JOHNSON, ENFAMIL, Newborn, with ARA and DHA, powder",,516.0,10.7,57.6,27.0,0.0,,
 USDA,168967,"Infant Formula, MEAD JOHNSON, ENFAMIL, Premium LIPIL, Infant, powder",,510.0,10.8,57.0,27.0,0.0,,
@@ -3164,7 +2893,6 @@ USDA,169117,"Peach nectar, canned, with sucralose, without added ascorbic acid",
 USDA,169118,"Pears, raw",,57.0,0.36,15.23,0.14,3.1,,
 USDA,169119,"Pears, canned, water pack, solids and liquids",,29.0,0.19,7.81,0.03,1.6,,
 USDA,169120,"Pears, canned, extra heavy syrup pack, solids and liquids",,97.0,0.19,25.25,0.13,1.6,,
-USDA,169121,"Pears, dried, sulfured, uncooked",,262.0,1.87,69.7,0.63,7.5,,
 USDA,169122,"Pears, dried, sulfured, stewed, without added sugar",,127.0,0.91,33.81,0.31,6.4,,
 USDA,169123,"Pears, dried, sulfured, stewed, with added sugar",,140.0,0.86,37.14,0.29,5.8,,
 USDA,169124,"Pineapple, raw, all varieties",,50.0,0.54,13.12,0.12,1.4,,
@@ -3251,7 +2979,6 @@ USDA,169204,"Arrowhead, cooked, boiled, drained, without salt",,78.0,4.49,16.14,
 USDA,169205,"Artichokes, (globe or french), raw",,47.0,3.27,10.51,0.15,5.4,,
 USDA,169206,"Asparagus, canned, regular pack, solids and liquids",,15.0,1.8,2.48,0.18,1.0,,
 USDA,169207,"Asparagus, canned, drained solids",,19.0,2.14,2.46,0.65,1.6,,
-USDA,169208,"Asparagus, frozen, unprepared",,24.0,3.23,4.1,0.23,1.9,,
 USDA,169209,"Asparagus, frozen, cooked, boiled, drained, without salt",,18.0,2.95,1.92,0.42,1.6,,
 USDA,169210,"Bamboo shoots, raw",,27.0,2.6,5.2,0.3,2.2,,
 USDA,169211,"Bamboo shoots, cooked, boiled, drained, without salt",,12.0,1.53,1.92,0.22,1.0,,
@@ -3282,7 +3009,6 @@ USDA,169235,"Hyacinth-beans, immature seeds, cooked, boiled, drained, without sa
 USDA,169236,"Jerusalem-artichokes, raw",,73.0,2.0,17.44,0.01,1.6,,
 USDA,169237,"Jew's ear, (pepeao), raw",,25.0,0.48,6.75,0.04,0.0,,
 USDA,169238,"Kale, cooked, boiled, drained, without salt",,36.0,2.94,5.3,1.21,4.0,,
-USDA,169239,"Kale, frozen, unprepared",,28.0,2.66,4.88,0.46,2.0,,
 USDA,169240,"Kale, frozen, cooked, boiled, drained, without salt",,36.0,2.94,5.3,1.21,2.3,,
 USDA,169241,"Kanpyo, (dried gourd strips)",,258.0,8.58,65.03,0.56,9.8,,
 USDA,169242,"Mushrooms, shiitake, raw",,34.0,2.24,6.79,0.49,2.5,,
@@ -3301,16 +3027,13 @@ USDA,169254,"Mushrooms, canned, drained solids",,25.0,1.87,5.09,0.29,2.4,,
 USDA,169255,"Mushrooms, portabella, raw",,22.0,2.11,3.87,0.35,1.3,,
 USDA,169256,"Mustard greens, raw",,27.0,2.86,4.67,0.42,3.2,,
 USDA,169257,"Mustard greens, cooked, boiled, drained, without salt",,26.0,2.56,4.51,0.47,2.0,,
-USDA,169258,"Mustard greens, frozen, unprepared",,20.0,2.49,3.41,0.27,3.3,,
 USDA,169259,"Mustard greens, frozen, cooked, boiled, drained, without salt",,19.0,2.27,3.11,0.25,2.8,,
 USDA,169260,"Okra, raw",,33.0,1.93,7.45,0.19,3.2,,
 USDA,169261,"Okra, cooked, boiled, drained, without salt",,22.0,1.87,4.51,0.21,2.5,,
-USDA,169262,"Okra, frozen, unprepared",,30.0,1.69,6.63,0.25,2.2,,
 USDA,169263,"Okra, frozen, cooked, boiled, drained, without salt",,29.0,1.63,6.41,0.24,2.1,,
 USDA,169264,"Potatoes, french fried, all types, salt added in processing, frozen, home-prepared, oven heated",,158.0,2.75,25.55,5.48,2.0,,
 USDA,169265,"Potatoes, french fried, cottage-cut, salt not added in processing, frozen, as purchased",,153.0,2.42,23.98,5.78,3.0,,
 USDA,169266,"Potatoes, french fried, cottage-cut, salt not added in processing, frozen, oven-heated",,218.0,3.44,34.03,8.2,3.2,,
-USDA,169267,"Potatoes, frozen, french fried, par fried, extruded, unprepared",,260.0,2.83,30.15,14.95,2.9,,
 USDA,169268,"Potatoes, frozen, french fried, par fried, extruded, prepared, heated in oven, without salt",,333.0,3.55,39.68,18.71,3.2,,
 USDA,169269,"Potato salad, home-prepared",,143.0,2.68,11.17,8.2,1.3,,
 USDA,169270,"Pumpkin flowers, raw",,15.0,1.03,3.28,0.07,0.0,,
@@ -3330,7 +3053,6 @@ USDA,169283,"Soybeans, green, cooked, boiled, drained, without salt",,141.0,12.3
 USDA,169284,"Soybeans, mature seeds, sprouted, raw",,122.0,13.09,9.57,6.7,1.1,,
 USDA,169285,"Spinach, canned, regular pack, solids and liquids",,19.0,2.11,2.92,0.37,1.6,,
 USDA,169286,"Spinach, canned, regular pack, drained solids",,23.0,2.81,3.4,0.5,2.4,,
-USDA,169287,"Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)",,29.0,3.63,4.21,0.57,2.9,,
 USDA,169288,"Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt",,34.0,4.01,4.8,0.87,3.7,,
 USDA,169289,"Squash, summer, scallop, raw",,18.0,1.2,3.84,0.2,1.2,,
 USDA,169290,"Squash, summer, scallop, cooked, boiled, drained, without salt",,16.0,1.03,3.3,0.17,1.9,,
@@ -3349,7 +3071,6 @@ USDA,169302,"Water convolvulus, cooked, boiled, drained, without salt",,20.0,2.0
 USDA,169303,"Sweet potato leaves, raw",,42.0,2.49,8.82,0.51,5.3,,
 USDA,169304,"Sweet potato leaves, cooked, steamed, without salt",,35.0,2.18,7.38,0.34,1.9,,
 USDA,169305,"Sweet potato, canned, mashed",,101.0,1.98,23.19,0.2,1.7,,
-USDA,169306,"Sweet potato, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",,96.0,1.71,22.22,0.18,1.7,,
 USDA,169307,"Sweet potato, frozen, cooked, baked, without salt",,100.0,1.71,23.4,0.12,1.8,,
 USDA,169308,"Taro, raw",,112.0,1.5,26.46,0.2,4.1,,
 USDA,169309,"Taro shoots, cooked, without salt",,14.0,0.73,3.2,0.08,0.0,,
@@ -3367,7 +3088,6 @@ USDA,169320,"Beans, snap, yellow, raw",,31.0,1.82,7.13,0.12,3.4,,
 USDA,169321,"Beans, snap, green, cooked, boiled, drained, with salt",,35.0,1.89,7.88,0.28,3.2,,
 USDA,169322,"Beans, snap, yellow, cooked, boiled, drained, without salt",,35.0,1.89,7.88,0.28,3.3,,
 USDA,169323,"Beans, snap, yellow, cooked, boiled, drained, with salt",,35.0,1.89,7.88,0.28,3.3,,
-USDA,169324,"Beans, snap, yellow, frozen, all styles, unprepared",,33.0,1.8,7.58,0.21,2.8,,
 USDA,169325,"Beans, snap, green, frozen, cooked, boiled, drained, with salt",,28.0,1.49,6.45,0.17,3.0,,
 USDA,169326,"Beans, snap, yellow, frozen, cooked, boiled, drained, without salt",,28.0,1.49,6.45,0.17,3.0,,
 USDA,169327,"Beans, snap, yellow, frozen, cooked, boiled, drained, with salt",,28.0,1.49,6.45,0.17,3.0,,
@@ -3408,7 +3128,6 @@ USDA,169361,"Corn, sweet, white, canned, whole kernel, drained solids",,67.0,2.2
 USDA,169362,"Corn, sweet, white, canned, cream style, regular pack",,74.0,1.74,18.62,0.42,1.2,,
 USDA,169363,"Corn, sweet, white, canned, cream style, no salt added",,72.0,1.74,18.13,0.42,1.2,,
 USDA,169364,"Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, with salt",,80.0,2.75,19.56,0.43,2.4,,
-USDA,169365,"Corn, sweet, white, frozen, kernels on cob, unprepared",,98.0,3.28,23.5,0.78,2.8,,
 USDA,169366,"Corn, sweet, white, frozen, kernels on cob, cooked, boiled, drained, without salt",,94.0,3.11,22.33,0.74,2.1,,
 USDA,169367,"Corn, sweet, white, frozen, kernels on cob, cooked, boiled, drained, with salt",,94.0,3.11,22.33,0.74,2.8,,
 USDA,169368,"Sesbania flower, cooked, steamed, with salt",,21.0,1.14,5.1,0.05,0.0,,
@@ -3640,26 +3359,20 @@ USDA,169593,"Cocoa, dry powder, unsweetened",,228.0,19.6,57.9,13.7,37.0,,
 USDA,169594,"Cocoa, dry powder, unsweetened, processed with alkali",,220.0,18.1,58.3,13.1,29.8,,
 USDA,169595,"Desserts, egg custard, baked, prepared-from-recipe",,104.0,5.02,11.0,4.58,0.0,,
 USDA,169596,"Gelatin desserts, dry mix, prepared with water",,60.0,1.22,14.19,0.0,0.0,,
-USDA,169597,"Gelatin desserts, dry mix, reduced calorie, with aspartame",,198.0,15.67,80.21,0.0,0.1,,
 USDA,169598,"Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water",,20.0,0.83,4.22,0.0,0.0,,
 USDA,169599,"Gelatins, dry powder, unsweetened",,335.0,85.6,0.0,0.1,0.0,,
 USDA,169600,"Puddings, chocolate, dry mix, instant, prepared with whole milk",,111.0,3.1,18.8,3.1,1.0,,
 USDA,169601,"Desserts, apple crisp, prepared-from-recipe",,161.0,1.75,30.84,3.43,1.4,,
-USDA,169602,"Flan, caramel custard, dry mix",,348.0,0.0,91.6,0.0,0.0,,
-USDA,169603,"Puddings, chocolate, dry mix, regular",,362.0,2.6,89.3,2.1,4.5,,
 USDA,169604,"Puddings, chocolate, dry mix, regular, prepared with whole milk",,120.0,3.16,19.64,3.15,0.8,,
 USDA,169605,"Puddings, rice, dry mix, prepared with whole milk",,121.0,3.25,20.68,2.82,0.1,,
-USDA,169606,"Puddings, tapioca, dry mix",,369.0,0.1,94.3,0.1,0.2,,
 USDA,169607,"Puddings, tapioca, dry mix, prepared with whole milk",,115.0,2.84,19.43,2.89,0.0,,
 USDA,169608,"Puddings, vanilla, ready-to-eat",,130.0,1.45,22.6,3.78,0.0,,
-USDA,169609,"Puddings, vanilla, dry mix, regular",,379.0,0.3,93.5,0.4,0.6,,
 USDA,169610,"Puddings, vanilla, dry mix, regular, prepared with whole milk",,113.0,2.8,18.92,2.9,0.1,,
 USDA,169611,"Puddings, rice, dry mix, prepared with 2% milk",,111.0,3.29,20.81,1.63,0.1,,
 USDA,169612,"Puddings, tapioca, dry mix, prepared with 2% milk",,105.0,2.88,19.56,1.67,0.0,,
 USDA,169613,"Frozen novelties, ice type, fruit, no sugar added",,24.0,0.5,6.2,0.1,0.0,,
 USDA,169614,"Puddings, tapioca, ready-to-eat",,130.0,1.95,21.69,3.88,0.0,,
 USDA,169615,"Puddings, coconut cream, dry mix, regular, prepared with 2% milk",,104.0,3.1,17.8,2.5,0.2,,
-USDA,169616,"Desserts, rennin, chocolate, dry mix",,363.0,2.4,91.5,3.3,5.1,,
 USDA,169617,"Rennin, chocolate, dry mix, prepared with whole milk",,96.0,3.2,13.34,3.34,0.5,,
 USDA,169618,"Frostings, coconut-nut, ready-to-eat",,433.0,1.5,52.7,24.0,2.5,,
 USDA,169619,"Frostings, cream cheese-flavor, ready-to-eat",,415.0,0.1,67.32,17.3,0.0,,
@@ -3668,7 +3381,6 @@ USDA,169621,"Flan, caramel custard, dry mix, prepared with 2% milk",,103.0,2.99,
 USDA,169622,"Candies, HERSHEY'S MILK CHOCOLATE WITH ALMOND BITES",,568.0,9.76,51.72,35.73,3.6,,
 USDA,169623,"Candies, REESE'S BITES",,521.0,11.34,55.18,29.85,3.1,,
 USDA,169624,"Candies, REESE'S NUTRAGEOUS Candy Bar",,517.0,11.28,52.8,32.09,3.9,,
-USDA,169625,"Frostings, chocolate, creamy, dry mix",,389.0,1.3,92.0,5.2,2.4,,
 USDA,169626,"Frostings, white, fluffy, dry mix, prepared with water",,244.0,1.5,62.6,0.0,0.0,,
 USDA,169627,"Candies, HERSHEY'S, ALMOND JOY BITES",,563.0,5.58,57.54,34.5,4.3,,
 USDA,169628,"Candies, HERSHEY, REESESTICKS crispy wafers, peanut butter, milk chocolate",,521.0,9.53,55.38,31.34,3.3,,
@@ -3691,13 +3403,10 @@ USDA,169644,"Candies, MARS SNACKFOOD US, POP'ABLES MILKY WAY Brand Bite Size Can
 USDA,169645,"Candies, MARS SNACKFOOD US, POP'ABLES 3 MUSKETEERS Brand Bite Size Candies",,443.0,2.59,75.94,15.17,1.3,,
 USDA,169646,"Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Fruit and Creme",,408.0,0.41,82.43,8.36,0.0,,
 USDA,169647,"Candies, MARS SNACKFOOD US, STARBURST Sour Fruit Chews",,400.0,0.39,79.73,7.78,0.0,,
-USDA,169648,"Puddings, banana, dry mix, instant",,367.0,0.0,92.7,0.6,0.0,,
 USDA,169649,"Puddings, banana, dry mix, instant, prepared with whole milk",,115.0,2.62,19.76,2.8,0.0,,
-USDA,169650,"Puddings, banana, dry mix, regular",,366.0,0.0,93.0,0.4,0.3,,
 USDA,169651,"Candies, MARS SNACKFOOD US, COCOAVIA Chocolate Bar",,539.0,5.81,62.99,29.3,8.7,,
 USDA,169652,"Candies, MARS SNACKFOOD US, COCOAVIA Blueberry and Almond Chocolate Bar",,525.0,6.35,60.37,28.68,9.1,,
 USDA,169653,"Candies, MARS SNACKFOOD US, COCOAVIA Crispy Chocolate Bar",,517.0,8.21,62.06,26.23,7.8,,
-USDA,169654,"Puddings, lemon, dry mix, instant",,378.0,0.0,95.4,0.7,0.0,,
 USDA,169655,"Sugars, granulated",,387.0,0.0,99.98,0.0,0.0,,
 USDA,169656,"Sugars, powdered",,389.0,0.0,99.77,0.0,0.0,,
 USDA,169657,"Sweeteners, tabletop, aspartame, EQUAL, packets",,365.0,2.17,89.08,0.0,0.0,,
@@ -3734,25 +3443,16 @@ USDA,169687,"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",,417.0,3.4
 USDA,169688,"Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, Crunchy Almond/Brown Sugar",,390.0,8.0,78.0,7.4,6.2,,
 USDA,169689,"Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolate chip",,420.0,4.47,72.31,13.02,2.6,,
 USDA,169690,"Candies, semisweet chocolate, made with butter",,477.0,4.2,63.4,29.7,5.9,,
-USDA,169691,"Gelatin desserts, dry mix, with added ascorbic acid, sodium-citrate and salt",,381.0,7.8,90.5,0.0,0.0,,
-USDA,169692,"Gelatin desserts, dry mix, reduced calorie, with aspartame, added phosphorus, potassium, sodium, vitamin C",,345.0,55.3,33.3,0.0,0.0,,
-USDA,169693,"Gelatin desserts, dry mix, reduced calorie, with aspartame, no added sodium",,345.0,55.3,33.3,0.0,0.0,,
 USDA,169694,"Corn flour, masa, enriched, white",,363.0,8.46,76.59,3.69,6.4,,
 USDA,169695,"Corn flour, yellow, degermed, unenriched",,375.0,5.59,82.75,1.39,1.9,,
 USDA,169696,"Corn flour, masa, unenriched, white",,363.0,8.46,76.59,3.69,6.4,,
 USDA,169697,"Cornmeal, whole-grain, yellow",,362.0,8.12,76.89,3.59,7.3,,
 USDA,169698,Cornstarch,,381.0,0.26,91.27,0.05,0.9,,
-USDA,169699,"Couscous, dry",,376.0,12.76,77.43,0.64,5.0,,
 USDA,169700,"Couscous, cooked",,112.0,3.79,23.22,0.16,1.4,,
 USDA,169701,"Hominy, canned, white",,72.0,1.48,14.26,0.88,2.5,,
-USDA,169702,"Millet, raw",,378.0,11.02,72.85,4.22,8.5,,
-USDA,169703,"Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",,367.0,7.54,76.25,3.2,3.6,,
 USDA,169704,"Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",,123.0,2.74,25.58,0.97,1.6,,
 USDA,169705,Oats (Includes foods for USDA's Food Distribution Program),,389.0,16.89,66.27,6.9,10.6,,
-USDA,169706,"Rice, brown, medium-grain, raw (Includes foods for USDA's Food Distribution Program)",,362.0,7.5,76.17,2.68,3.4,,
-USDA,169707,"Rice, white, long-grain, parboiled, enriched, dry",,374.0,7.51,80.89,1.03,1.8,,
 USDA,169708,"Rice, white, long-grain, parboiled, enriched, cooked",,123.0,2.91,26.05,0.37,0.9,,
-USDA,169709,"Rice, white, long-grain, precooked or instant, enriched, dry",,380.0,7.82,82.32,0.94,1.9,,
 USDA,169710,"Rice, white, long-grain, precooked or instant, enriched, prepared",,124.0,2.18,26.76,0.5,0.6,,
 USDA,169711,"Rice, white, glutinous, unenriched, cooked",,97.0,2.02,21.09,0.19,1.0,,
 USDA,169712,"Rice, white, steamed, Chinese restaurant",,151.0,3.2,33.88,0.27,0.9,,
@@ -3760,7 +3460,6 @@ USDA,169713,"Rice bran, crude",,316.0,13.35,49.69,20.85,21.0,,
 USDA,169714,"Rice flour, white, unenriched",,366.0,5.95,80.13,1.42,2.4,,
 USDA,169715,"Semolina, enriched",,360.0,12.68,72.83,1.05,3.9,,
 USDA,169716,Sorghum grain,,329.0,10.62,72.09,3.46,6.7,,
-USDA,169717,"Tapioca, pearl, dry",,358.0,0.19,88.69,0.02,0.9,,
 USDA,169718,Triticale,,336.0,13.05,72.13,2.09,0.0,,
 USDA,169719,"Wheat, hard white",,342.0,11.31,75.9,1.71,12.2,,
 USDA,169720,"Wheat, soft white",,340.0,10.69,75.36,1.99,12.7,,
@@ -3769,28 +3468,19 @@ USDA,169722,"Wheat bran, crude",,216.0,15.55,64.51,4.25,42.8,,
 USDA,169723,"Wheat flour, white, cake, enriched",,362.0,8.2,78.03,0.86,1.7,,
 USDA,169724,"Wheat flour, white, tortilla mix, enriched",,405.0,9.66,67.14,10.63,0.0,,
 USDA,169725,"Wheat, sprouted",,198.0,7.49,42.53,1.27,1.1,,
-USDA,169726,"Wild rice, raw",,357.0,14.73,74.9,1.08,6.2,,
 USDA,169727,"Pasta, fresh-refrigerated, plain, as purchased",,288.0,11.31,54.73,2.3,0.0,,
 USDA,169728,"Pasta, fresh-refrigerated, plain, cooked",,131.0,5.15,24.93,1.05,0.0,,
 USDA,169729,"Pasta, fresh-refrigerated, spinach, as purchased",,289.0,11.26,55.72,2.1,0.0,,
 USDA,169730,"Pasta, fresh-refrigerated, spinach, cooked",,130.0,5.06,25.04,0.94,0.0,,
-USDA,169731,"Noodles, egg, dry, enriched",,384.0,14.16,71.27,4.44,3.3,,
 USDA,169732,"Noodles, egg, enriched, cooked",,138.0,4.54,25.16,2.07,1.2,,
-USDA,169733,"Noodles, egg, spinach, enriched, dry",,382.0,14.61,70.32,4.55,6.8,,
 USDA,169734,"Noodles, egg, spinach, enriched, cooked",,132.0,5.04,24.25,1.57,2.3,,
 USDA,169735,"Noodles, flat, crunchy, Chinese restaurant",,521.0,10.33,51.9,31.72,1.9,,
-USDA,169736,"Pasta, dry, enriched",,371.0,13.04,74.67,1.51,3.2,,
 USDA,169737,"Pasta, cooked, enriched, without added salt",,158.0,5.8,30.86,0.93,1.8,,
-USDA,169738,"Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)",,352.0,13.87,73.37,2.93,9.2,,
 USDA,169739,Barley flour or meal,,345.0,10.5,74.52,1.6,10.1,,
 USDA,169740,Barley malt flour,,361.0,10.28,78.3,1.84,7.1,,
 USDA,169741,"Oat flour, partially debranned",,404.0,14.66,65.7,9.12,6.5,,
-USDA,169742,"Rice noodles, dry",,364.0,5.95,80.18,0.56,1.6,,
-USDA,169743,"Wheat, KAMUT khorasan, uncooked",,337.0,14.54,70.58,2.13,11.1,,
 USDA,169744,"Wheat, KAMUT khorasan, cooked",,132.0,5.71,27.6,0.83,4.3,,
-USDA,169745,"Spelt, uncooked",,338.0,14.57,70.19,2.43,10.7,,
 USDA,169746,"Spelt, cooked",,127.0,5.5,26.44,0.85,3.9,,
-USDA,169747,"Teff, uncooked",,367.0,13.3,73.13,2.38,8.0,,
 USDA,169748,"Corn flour, whole-grain, white",,361.0,6.93,76.85,3.86,7.3,,
 USDA,169749,"Corn flour, yellow, masa, enriched",,363.0,8.46,76.59,3.69,6.4,,
 USDA,169750,"Cornmeal, whole-grain, white",,362.0,8.12,76.89,3.59,7.3,,
@@ -3798,36 +3488,21 @@ USDA,169751,"Pasta, cooked, enriched, with added salt",,157.0,5.8,30.59,0.93,1.8
 USDA,169752,"Hominy, canned, yellow",,72.0,1.48,14.26,0.88,2.5,,
 USDA,169753,"Rice, white, long-grain, regular, cooked, enriched, with salt",,130.0,2.69,28.17,0.28,0.4,,
 USDA,169754,"Wheat flour, white, all-purpose, enriched, calcium-fortified",,364.0,10.33,76.31,0.98,2.7,,
-USDA,169755,"Noodles, egg, dry, unenriched",,384.0,14.16,71.27,4.44,3.3,,
-USDA,169756,"Rice, white, long-grain, regular, raw, unenriched",,365.0,7.13,79.95,0.66,1.3,,
 USDA,169757,"Rice, white, long-grain, regular, unenriched, cooked without salt",,130.0,2.69,28.17,0.28,0.4,,
-USDA,169758,"Rice, white, long-grain, parboiled, unenriched, dry",,374.0,7.51,80.89,1.03,1.8,,
 USDA,169759,"Rice, white, long-grain, parboiled, unenriched, cooked",,123.0,2.91,26.05,0.37,0.9,,
-USDA,169760,"Rice, white, medium-grain, raw, unenriched",,360.0,6.61,79.34,0.58,0.0,,
 USDA,169761,"Wheat flour, white, all-purpose, unenriched",,364.0,10.33,76.31,0.98,2.7,,
 USDA,169762,"Noodles, egg, cooked, unenriched, with added salt",,138.0,4.54,25.16,2.07,1.2,,
-USDA,169763,"Potatoes, yellow fleshed, roasted, salt added in processing, frozen, unprepared",,119.0,1.99,23.44,1.85,2.6,,
-USDA,169764,"Potatoes, yellow fleshed, french fried, frozen, unprepared",,162.0,2.47,25.01,5.84,2.2,,
 USDA,169765,"Ginger root, pickled, canned, with artificial sweetener",,20.0,0.33,4.83,0.1,2.6,,
 USDA,169766,"Peppers, hot pickled, canned",,22.0,0.8,4.56,0.4,2.6,,
 USDA,169767,"Vegetable juice, BOLTHOUSE FARMS, DAILY GREENS",,31.0,0.49,8.13,0.04,1.9,,
 USDA,169768,"Potatoes, mashed, ready-to-eat",,106.0,1.97,13.29,5.01,1.9,,
-USDA,169769,"Macaroni and cheese, box mix with cheese sauce, unprepared",,334.0,12.73,46.66,10.67,1.8,,
 USDA,169770,"Macaroni and cheese, box mix with cheese sauce, prepared",,164.0,6.68,23.1,4.99,1.2,,
 USDA,169771,"Taquitos, frozen, chicken and cheese, oven-heated",,284.0,9.21,33.63,12.54,2.9,,
 USDA,169772,"Taquitos, frozen, beef and cheese, oven-heated",,287.0,9.4,33.46,12.79,2.8,,
-USDA,169773,"Potsticker or wonton, pork and vegetable, frozen, unprepared",,136.0,8.28,13.28,5.52,1.4,,
-USDA,169774,"Macaroni or noodles with cheese, made from reduced fat packaged mix, unprepared",,297.0,13.1,52.06,4.03,2.0,,
-USDA,169775,"Turnover, cheese-filled, tomato-based sauce, frozen, unprepared",,235.0,10.24,27.29,9.45,1.6,,
-USDA,169776,"Macaroni or noodles with cheese, microwaveable, unprepared",,388.0,11.48,70.75,6.56,1.6,,
 USDA,169777,"Spanish rice mix, dry mix, prepared (with canola/vegetable oil blend or diced tomatoes and margarine)",,125.0,3.27,22.74,2.38,1.5,,
-USDA,169778,"Rice mix, cheese flavor, dry mix, unprepared",,362.0,8.77,73.88,3.51,1.8,,
 USDA,169779,"Dumpling, potato- or cheese-filled, frozen",,195.0,5.26,29.64,6.14,0.9,,
 USDA,169780,"Turnover, chicken- or turkey-, and vegetable-filled, reduced fat, frozen",,168.0,7.87,21.74,5.51,3.1,,
 USDA,169781,"Sausage, egg and cheese breakfast biscuit",,324.0,9.54,21.57,22.13,2.0,,
-USDA,169782,"HUNGRY MAN, Salisbury Steak With Gravy, frozen, unprepared",,136.0,7.96,6.96,8.53,1.3,,
-USDA,169783,"BANQUET, Salisbury Steak With Gravy, family size, frozen, unprepared",,155.0,6.89,6.96,11.1,1.0,,
-USDA,169784,"JIMMY DEAN, Sausage, Egg, and Cheese Breakfast Biscuit, frozen, unprepared",,328.0,9.29,21.07,22.9,2.0,,
 USDA,169785,"Infant formula, GERBER, GOOD START, PROTECT PLUS, powder",,512.0,11.3,57.0,26.1,0.0,,
 USDA,169786,"Infant Formula, GERBER GOOD START 2, GENTLE PLUS, powder",,492.0,10.8,57.1,25.1,0.0,,
 USDA,169787,"Infant formula, GERBER, GOOD START 2, PROTECT PLUS, powder",,501.0,11.1,56.3,25.7,0.0,,
@@ -3975,9 +3650,7 @@ USDA,169928,"Peaches, yellow, raw",,39.0,0.91,9.54,0.25,1.5,,
 USDA,169929,"Peaches, canned, water pack, solids and liquids",,24.0,0.44,6.11,0.06,1.3,,
 USDA,169930,"Peaches, canned, juice pack, solids and liquids",,44.0,0.63,11.57,0.03,1.3,,
 USDA,169931,"Peaches, canned, extra light syrup, solids and liquids (Includes foods for USDA's Food Distribution Program)",,42.0,0.4,11.1,0.1,1.0,,
-USDA,169932,"Peaches, dehydrated (low-moisture), sulfured, uncooked",,325.0,4.89,83.18,1.03,0.0,,
 USDA,169933,"Peaches, dehydrated (low-moisture), sulfured, stewed",,133.0,2.01,34.14,0.42,0.0,,
-USDA,169934,"Peaches, dried, sulfured, uncooked",,239.0,3.61,61.33,0.76,8.2,,
 USDA,169935,"Peaches, dried, sulfured, stewed, without added sugar",,77.0,1.16,19.69,0.25,2.7,,
 USDA,169936,"Pears, canned, juice pack, solids and liquids",,50.0,0.34,12.94,0.07,1.6,,
 USDA,169937,"Pears, canned, extra light syrup pack, solids and liquids (Includes foods for USDA's Food Distribution Program)",,47.0,0.3,12.2,0.1,1.6,,
@@ -3996,26 +3669,19 @@ USDA,169949,"Plums, raw",,46.0,0.7,11.42,0.28,1.4,,
 USDA,169950,"Plums, canned, purple, water pack, solids and liquids",,41.0,0.39,11.03,0.01,0.9,,
 USDA,169951,"Plums, canned, purple, juice pack, solids and liquids",,58.0,0.51,15.15,0.02,0.9,,
 USDA,169952,"Plums, canned, purple, light syrup pack, solids and liquids",,63.0,0.37,16.28,0.1,0.9,,
-USDA,169953,"Lima beans, immature seeds, frozen, fordhook, unprepared",,106.0,6.4,19.83,0.35,5.5,,
 USDA,169954,"Lima beans, immature seeds, frozen, fordhook, cooked, boiled, drained, without salt",,103.0,6.07,19.32,0.34,5.3,,
-USDA,169955,"Lima beans, immature seeds, frozen, baby, unprepared",,132.0,7.59,25.14,0.44,6.0,,
 USDA,169956,"Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, without salt",,105.0,6.65,19.45,0.3,4.8,,
 USDA,169957,"Mung beans, mature seeds, sprouted, raw",,30.0,3.04,5.94,0.18,1.8,,
-USDA,169958,"Beans, pinto, immature seeds, frozen, unprepared",,170.0,9.8,32.5,0.5,5.7,,
 USDA,169959,"Beans, pinto, immature seeds, frozen, cooked, boiled, drained, without salt",,162.0,9.31,30.87,0.48,5.4,,
 USDA,169960,"Beans, shellie, canned, solids and liquids",,30.0,1.76,6.19,0.19,3.4,,
 USDA,169961,"Beans, snap, green, raw",,31.0,1.83,6.97,0.22,2.7,,
-USDA,169962,"Beans, snap, green, frozen, all styles, unprepared (Includes foods for USDA's Food Distribution Program)",,33.0,1.79,7.54,0.21,2.6,,
 USDA,169963,"Beans, snap, green, frozen, cooked, boiled, drained without salt",,28.0,1.49,6.45,0.17,3.0,,
 USDA,169964,"Beans, snap, green, frozen, all styles, microwaved",,33.0,1.98,6.98,0.41,3.4,,
 USDA,169965,"Beans, snap, green, microwaved",,33.0,2.31,6.41,0.5,3.4,,
 USDA,169966,"Beets, canned, drained solids",,31.0,0.91,7.21,0.14,1.8,,
 USDA,169967,"Broccoli, cooked, boiled, drained, without salt",,35.0,2.38,7.18,0.41,3.3,,
-USDA,169968,"Broccoli, frozen, chopped, unprepared",,26.0,2.81,4.78,0.29,3.0,,
 USDA,169969,"Broccoli, frozen, chopped, cooked, boiled, drained, without salt",,28.0,3.1,5.35,0.12,3.0,,
-USDA,169970,"Broccoli, frozen, spears, unprepared (Includes foods for USDA's Food Distribution Program)",,29.0,3.06,5.35,0.34,3.0,,
 USDA,169971,"Brussels sprouts, cooked, boiled, drained, without salt",,36.0,2.55,7.1,0.5,2.6,,
-USDA,169972,"Brussels sprouts, frozen, unprepared",,41.0,3.78,7.86,0.41,3.8,,
 USDA,169973,"Brussels sprouts, frozen, cooked, boiled, drained, without salt",,42.0,3.64,8.32,0.39,4.1,,
 USDA,169974,"Burdock root, raw",,72.0,1.53,17.34,0.15,3.3,,
 USDA,169975,"Cabbage, raw",,25.0,1.28,5.8,0.1,2.5,,
@@ -4026,7 +3692,6 @@ USDA,169979,"Cabbage, chinese (pe-tsai), raw",,16.0,1.2,3.23,0.2,1.2,,
 USDA,169980,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",,14.0,1.5,2.41,0.17,1.7,,
 USDA,169981,"Cardoon, raw",,17.0,0.7,4.07,0.1,1.6,,
 USDA,169982,"Cardoon, cooked, boiled, drained, without salt",,22.0,0.76,5.33,0.11,1.7,,
-USDA,169983,"Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",,36.0,0.78,7.9,0.46,3.3,,
 USDA,169984,"Carrots, frozen, cooked, boiled, drained, without salt",,37.0,0.58,7.73,0.68,3.3,,
 USDA,169985,"Cassava, raw",,160.0,1.36,38.06,0.28,1.8,,
 USDA,169986,"Cauliflower, raw",,25.0,1.92,4.97,0.28,2.0,,
@@ -4055,17 +3720,12 @@ USDA,170008,"Onions, sweet, raw",,32.0,0.8,7.55,0.08,0.9,,
 USDA,170009,"Parsnips, cooked, boiled, drained, without salt",,71.0,1.32,17.01,0.3,3.6,,
 USDA,170010,"Peas, edible-podded, raw",,42.0,2.8,7.55,0.2,2.6,,
 USDA,170011,"Peas, edible-podded, boiled, drained, without salt",,42.0,3.27,7.05,0.23,2.8,,
-USDA,170012,"Peas, edible-podded, frozen, unprepared",,42.0,2.8,7.2,0.3,3.1,,
-USDA,170013,"Peas, green (includes baby and lesuer types), canned, drained solids, unprepared",,68.0,4.47,11.36,0.8,4.9,,
 USDA,170014,"Peas, green, canned, seasoned, solids and liquids",,50.0,3.09,9.25,0.27,2.0,,
 USDA,170015,"Peas, green, canned, drained solids, rinsed in tap water",,71.0,4.33,11.82,0.95,0.0,,
-USDA,170016,"Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",,77.0,5.22,13.62,0.4,4.5,,
 USDA,170017,"Peas, green, frozen, cooked, boiled, drained, without salt",,78.0,5.15,14.26,0.27,4.5,,
 USDA,170018,"Peas and carrots, frozen, cooked, boiled, drained, without salt",,48.0,3.09,10.12,0.42,3.1,,
 USDA,170019,"Peas and onions, canned, solids and liquids",,51.0,3.28,8.57,0.38,2.3,,
-USDA,170020,"Peas and onions, frozen, unprepared",,70.0,3.98,13.51,0.32,3.5,,
 USDA,170021,"Peas and onions, frozen, cooked, boiled, drained, without salt",,45.0,2.54,8.63,0.2,2.2,,
-USDA,170022,"Peppers, sweet, green, frozen, chopped, unprepared",,20.0,1.08,4.45,0.21,1.6,,
 USDA,170023,"Peppers, sweet, green, frozen, chopped, boiled, drained, without salt",,18.0,0.95,3.9,0.18,0.9,,
 USDA,170024,"Peppers, sweet, green, sauteed",,116.0,0.78,4.22,11.85,1.8,,
 USDA,170025,"Pigeonpeas, immature seeds, raw",,136.0,7.2,23.88,1.64,5.1,,
@@ -4074,7 +3734,6 @@ USDA,170027,"Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Fo
 USDA,170028,"Potatoes, white, flesh and skin, raw",,69.0,1.68,15.71,0.1,2.4,,
 USDA,170029,"Potatoes, red, flesh and skin, raw",,70.0,1.89,15.9,0.14,1.7,,
 USDA,170030,"Potatoes, Russet, flesh and skin, baked",,95.0,2.63,21.44,0.13,2.3,,
-USDA,170031,"Potatoes, roasted, salt added in processing, frozen, unprepared",,127.0,2.22,26.15,1.81,2.6,,
 USDA,170032,"Potatoes, raw, skin",,58.0,2.57,12.44,0.1,2.5,,
 USDA,170033,"Potatoes, baked, flesh, without salt",,93.0,1.96,21.55,0.1,1.5,,
 USDA,170034,"Potatoes, baked, skin, without salt",,198.0,4.29,46.06,0.1,7.9,,
@@ -4086,11 +3745,8 @@ USDA,170039,"Potatoes, mashed, dehydrated, granules without milk, dry form",,372
 USDA,170040,"Potatoes, mashed, dehydrated, prepared from granules without milk, whole milk and butter added",,108.0,2.05,14.36,4.96,2.2,,
 USDA,170041,"Potatoes, mashed, dehydrated, granules with milk, dry form",,357.0,10.9,77.7,1.1,6.6,,
 USDA,170042,"Potatoes, mashed, dehydrated, prepared from granules with milk, water and margarine added",,116.0,2.13,16.13,4.8,1.3,,
-USDA,170043,"Potatoes, hash brown, frozen, plain, unprepared",,82.0,2.06,17.72,0.62,1.4,,
 USDA,170044,"Potatoes, hash brown, frozen, plain, prepared, pan fried in canola oil",,219.0,2.65,28.51,11.59,3.2,,
-USDA,170045,"Potatoes, hash brown, frozen, with butter sauce, unprepared",,135.0,1.87,18.28,6.66,2.9,,
 USDA,170046,"Potatoes, hash brown, frozen, with butter sauce, prepared",,178.0,2.46,24.13,8.79,3.8,,
-USDA,170047,"Potato puffs, frozen, unprepared",,178.0,1.93,24.8,8.71,2.3,,
 USDA,170048,"Potato puffs, frozen, oven-heated",,192.0,2.13,27.29,9.05,2.0,,
 USDA,170049,"Potatoes, frozen, whole, cooked, boiled, drained, without salt",,65.0,1.98,14.52,0.13,1.4,,
 USDA,170050,"Tomatoes, red, ripe, cooked",,18.0,0.95,4.01,0.11,0.7,,
@@ -4102,7 +3758,6 @@ USDA,170055,"Tomato products, canned, sauce, with mushrooms",,35.0,1.45,8.43,0.1
 USDA,170056,"Tomato products, canned, sauce, with onions",,42.0,1.56,9.94,0.19,1.8,,
 USDA,170057,"Tomato products, canned, sauce, with herbs and cheese",,59.0,2.13,10.24,1.93,2.2,,
 USDA,170058,"Turnips, cooked, boiled, drained, without salt",,22.0,0.71,5.06,0.08,2.0,,
-USDA,170059,"Turnips, frozen, unprepared",,16.0,1.04,2.94,0.16,1.8,,
 USDA,170060,"Turnips, frozen, cooked, boiled, drained, without salt",,23.0,1.53,4.35,0.24,2.0,,
 USDA,170061,"Turnip greens, raw",,32.0,1.5,7.13,0.3,3.2,,
 USDA,170062,"Turnip greens and turnips, frozen, cooked, boiled, drained, without salt",,35.0,2.99,4.85,0.38,3.1,,
@@ -4284,9 +3939,6 @@ USDA,170237,"Beef, loin, tenderloin steak, boneless, separable lean and fat, tri
 USDA,170238,"Beef, loin, tenderloin steak, boneless, separable lean and fat, trimmed to 0"" fat, choice, cooked, grilled",,217.0,30.21,0.0,9.71,0.0,,
 USDA,170239,"Beef, loin, top loin steak, boneless, lip off, separable lean and fat, trimmed to 0"" fat, all grades, cooked, grilled",,223.0,28.57,0.0,11.15,0.0,,
 USDA,170240,"Beef, loin, top loin steak, boneless, lip off, separable lean and fat, trimmed to 0"" fat, choice, cooked, grilled",,233.0,28.19,0.0,12.51,0.0,,
-USDA,170241,"Puddings, banana, dry mix, regular, with added oil",,387.0,0.0,88.4,5.0,0.3,,
-USDA,170242,"Puddings, lemon, dry mix, regular, with added oil, potassium, sodium",,366.0,0.1,90.3,1.5,0.1,,
-USDA,170243,"Puddings, tapioca, dry mix, with no added salt",,369.0,0.1,94.3,0.1,0.2,,
 USDA,170244,"Snacks, corn-based, extruded, puffs or twists, cheese-flavor, unenriched",,558.0,5.76,54.1,35.76,2.2,,
 USDA,170245,"Snacks, corn-based, extruded, chips, barbecue-flavor, made with enriched masa flour",,523.0,7.0,56.2,32.7,0.0,,
 USDA,170246,"Snacks, popcorn, air-popped (Unsalted)",,382.0,12.0,77.9,4.2,15.1,,
@@ -4327,7 +3979,6 @@ USDA,170280,"Jams, preserves, marmalades, sweetened with fruit juice",,212.0,0.0
 USDA,170281,"Candies, Tamarind",,331.0,0.0,91.96,0.0,2.5,,
 USDA,170282,"Candies, coconut bar, not chocolate covered",,481.0,2.13,55.87,27.65,6.4,,
 USDA,170283,"Barley, hulled",,354.0,12.48,73.48,2.3,17.3,,
-USDA,170284,"Barley, pearled, raw",,352.0,9.91,77.72,1.16,15.6,,
 USDA,170285,"Barley, pearled, cooked",,123.0,2.26,28.22,0.44,3.8,,
 USDA,170286,Buckwheat,,343.0,13.25,71.5,3.4,10.0,,
 USDA,170287,"Bulgur, cooked",,83.0,3.08,18.58,0.24,4.5,,
@@ -4441,7 +4092,6 @@ USDA,170394,"Carrots, cooked, boiled, drained, without salt",,35.0,0.76,8.22,0.1
 USDA,170395,"Carrots, canned, regular pack, solids and liquids",,23.0,0.58,5.37,0.14,1.8,,
 USDA,170396,"Carrots, canned, regular pack, drained solids",,25.0,0.64,5.54,0.19,1.5,,
 USDA,170397,"Cauliflower, cooked, boiled, drained, without salt",,23.0,1.84,4.11,0.45,2.3,,
-USDA,170398,"Cauliflower, frozen, unprepared",,24.0,2.01,4.68,0.27,2.3,,
 USDA,170399,"Cauliflower, frozen, cooked, boiled, drained, without salt",,19.0,1.61,3.75,0.22,2.7,,
 USDA,170400,"Celeriac, raw",,42.0,1.5,9.2,0.3,1.8,,
 USDA,170401,"Chard, swiss, cooked, boiled, drained, without salt",,20.0,1.88,4.13,0.08,2.1,,
@@ -4451,13 +4101,9 @@ USDA,170404,"Chicory, witloof, raw",,17.0,0.9,4.0,0.1,3.1,,
 USDA,170405,"Chrysanthemum, garland, cooked, boiled, drained, without salt",,20.0,1.64,4.31,0.09,2.3,,
 USDA,170406,"Collards, raw",,32.0,3.02,5.42,0.61,4.0,,
 USDA,170407,"Collards, cooked, boiled, drained, without salt",,33.0,2.71,5.65,0.72,4.0,,
-USDA,170408,"Collards, frozen, chopped, unprepared",,33.0,2.69,6.46,0.37,3.6,,
 USDA,170409,"Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",,61.0,1.95,13.86,0.77,1.7,,
-USDA,170410,"Onions, frozen, chopped, unprepared",,29.0,0.79,6.82,0.1,1.8,,
 USDA,170411,"Onions, frozen, chopped, cooked, boiled, drained, without salt",,28.0,0.77,6.59,0.1,1.8,,
-USDA,170412,"Onions, frozen, whole, unprepared",,35.0,0.89,8.45,0.06,1.7,,
 USDA,170413,"Onions, frozen, whole, cooked, boiled, drained, without salt",,28.0,0.71,6.7,0.05,1.4,,
-USDA,170414,"Onion rings, breaded, par fried, frozen, unprepared",,258.0,3.15,30.53,14.1,1.8,,
 USDA,170415,"Onion rings, breaded, par fried, frozen, prepared, heated in oven",,276.0,4.14,33.79,14.3,2.2,,
 USDA,170416,"Parsley, fresh",,36.0,2.97,6.33,0.79,3.3,,
 USDA,170417,"Parsnips, raw",,75.0,1.2,17.99,0.3,4.9,,
@@ -4468,7 +4114,6 @@ USDA,170421,"Peas, green, canned, regular pack, solids and liquids",,58.0,3.01,1
 USDA,170422,"Peas, mature seeds, sprouted, raw",,124.0,8.8,27.11,0.68,0.0,,
 USDA,170423,"Peas, mature seeds, sprouted, cooked, boiled, drained, without salt",,98.0,7.05,17.08,0.51,0.0,,
 USDA,170424,"Peas and carrots, canned, regular pack, solids and liquids",,38.0,2.17,8.48,0.27,2.0,,
-USDA,170425,"Peas and carrots, frozen, unprepared",,53.0,3.4,11.15,0.47,3.4,,
 USDA,170426,"Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids",,21.0,0.9,5.1,0.1,1.3,,
 USDA,170427,"Peppers, sweet, green, raw",,20.0,0.86,4.64,0.17,1.7,,
 USDA,170428,"Peppers, sweet, green, cooked, boiled, drained, without salt",,28.0,0.92,6.7,0.2,1.2,,
@@ -4490,13 +4135,10 @@ USDA,170443,"Potatoes, canned, solids and liquids",,44.0,1.2,9.89,0.11,1.4,,
 USDA,170444,"Potatoes, canned, drained solids",,60.0,1.41,13.61,0.21,2.3,,
 USDA,170445,"Potatoes, mashed, dehydrated, flakes without milk, dry form",,354.0,8.34,81.17,0.41,6.6,,
 USDA,170446,"Potatoes, mashed, dehydrated, prepared from flakes without milk, whole milk and butter added",,97.0,1.77,10.87,5.13,0.8,,
-USDA,170447,"Potatoes, au gratin, dry mix, unprepared",,314.0,8.9,74.31,3.7,4.1,,
 USDA,170448,"Potatoes, au gratin, dry mix, prepared with water, whole milk and butter",,93.0,2.3,12.84,4.12,0.9,,
-USDA,170449,"Potatoes, scalloped, dry mix, unprepared",,358.0,7.77,73.93,4.59,8.6,,
 USDA,170450,"Potatoes, scalloped, dry mix, prepared with water, whole milk and butter",,93.0,2.12,12.77,4.3,1.1,,
 USDA,170451,"Potatoes, french fried, shoestring, salt added in processing, frozen, as purchased",,163.0,2.16,25.59,6.24,2.3,,
 USDA,170452,"Potatoes, french fried, shoestring, salt added in processing, frozen, oven-heated",,194.0,2.9,31.66,6.76,2.8,,
-USDA,170453,"Potatoes, o'brien, frozen, unprepared",,76.0,1.83,17.47,0.14,1.9,,
 USDA,170454,"Potatoes, o'brien, frozen, prepared",,204.0,2.22,21.86,13.21,1.7,,
 USDA,170455,"Taro, tahitian, cooked, without salt",,44.0,4.16,6.85,0.68,0.0,,
 USDA,170456,"Tomatoes, green, raw",,23.0,1.2,5.1,0.2,1.1,,
@@ -4511,10 +4153,7 @@ USDA,170464,"Tree fern, cooked, without salt",,40.0,0.29,10.98,0.07,3.7,,
 USDA,170465,"Turnips, raw",,28.0,0.9,6.43,0.1,1.8,,
 USDA,170466,"Turnip greens, cooked, boiled, drained, without salt",,20.0,1.14,4.36,0.23,3.5,,
 USDA,170467,"Turnip greens, canned, solids and liquids",,14.0,1.36,2.42,0.3,1.7,,
-USDA,170468,"Turnip greens, frozen, unprepared",,22.0,2.47,3.67,0.31,2.5,,
 USDA,170469,"Turnip greens, frozen, cooked, boiled, drained, without salt",,29.0,3.35,4.98,0.42,3.4,,
-USDA,170470,"Turnip greens and turnips, frozen, unprepared",,21.0,2.46,3.39,0.19,2.4,,
-USDA,170471,"Vegetables, mixed, frozen, unprepared",,72.0,3.33,13.47,0.52,4.0,,
 USDA,170472,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",,65.0,2.86,13.09,0.15,4.4,,
 USDA,170473,"Vegetable juice cocktail, low sodium, canned",,19.0,0.91,3.83,0.32,0.5,,
 USDA,170474,"Vinespinach, (basella), raw",,19.0,1.8,3.4,0.3,0.0,,
@@ -4687,7 +4326,6 @@ USDA,170640,"Beef, loin, tenderloin steak, boneless, separable lean and fat, tri
 USDA,170641,"Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0"" fat, all grades, cooked, grilled",,198.0,30.7,0.0,8.32,0.0,,
 USDA,170642,"Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0"" fat, choice, cooked, grilled",,211.0,30.45,0.0,9.03,0.0,,
 USDA,170643,"Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0"" fat, select, cooked, grilled",,198.0,31.09,0.0,7.25,0.0,,
-USDA,170644,"Puddings, vanilla, dry mix, regular, with added oil",,369.0,0.3,92.4,1.1,0.0,,
 USDA,170645,"Jams and preserves, apricot",,242.0,0.7,64.4,0.2,0.3,,
 USDA,170646,"Syrups, table blends, pancake, with 2% maple, with added potassium",,265.0,0.0,69.6,0.1,0.0,,
 USDA,170647,"Snacks, corn cakes, very low sodium",,387.0,8.1,83.4,2.4,0.0,,
@@ -4725,13 +4363,10 @@ USDA,170678,"Candies, M&M MARS Pretzel Chocolate Candies",,447.0,5.0,72.94,15.0,
 USDA,170679,"Sweetener, herbal extract powder from Stevia leaf",,0.0,0.0,100.0,0.0,0.0,,
 USDA,170680,"Candies, HERSHEYS, PAYDAY Bar",,490.0,13.44,52.88,25.0,3.8,,
 USDA,170681,"Syrup, NESTLE, chocolate",,269.0,0.0,67.21,0.0,0.0,,
-USDA,170682,"Amaranth grain, uncooked",,371.0,13.56,65.25,7.02,6.7,,
 USDA,170683,"Amaranth grain, cooked",,102.0,3.8,18.69,1.58,2.1,,
 USDA,170684,Arrowroot flour,,357.0,0.3,88.15,0.1,3.4,,
-USDA,170685,"Buckwheat groats, roasted, dry",,346.0,11.73,74.95,2.71,10.3,,
 USDA,170686,"Buckwheat groats, roasted, cooked",,92.0,3.38,19.94,0.62,2.7,,
 USDA,170687,"Buckwheat flour, whole-groat",,335.0,12.62,70.59,3.1,10.0,,
-USDA,170688,"Bulgur, dry",,342.0,12.29,75.87,1.33,12.5,,
 USDA,170689,"Fast foods, taco with beef, cheese and lettuce, hard shell",,226.0,8.86,19.85,12.7,3.9,,
 USDA,170690,"Fast foods, cheeseburger; single, regular patty; plain",,308.0,16.51,28.03,14.72,2.0,,
 USDA,170691,"Fast foods, cheeseburger; single, regular patty, with condiments",,270.0,13.49,25.46,12.9,1.9,,
@@ -5327,7 +4962,7 @@ USDA,171280,"Milk, indian buffalo, fluid",,97.0,3.75,5.18,6.89,0.0,,
 USDA,171281,"Whey, acid, dried",,339.0,11.73,73.45,0.54,0.0,,
 USDA,171282,"Whey, sweet, fluid",,27.0,0.85,5.14,0.36,0.0,,
 USDA,171283,"Whey, sweet, dried",,353.0,12.93,74.46,1.07,0.0,,
-USDA,171284,"Yogurt, plain, whole milk",,61.0,3.47,4.66,3.25,0.0,,
+USDA,171284,"Yogurt, plain, whole milk",curd; dahi; plain curd; yogurt; yoghurt,61.0,3.47,4.66,3.25,0.0,,
 USDA,171285,"Yogurt, fruit, low fat, 10 grams protein per 8 ounce",,102.0,4.37,19.05,1.08,0.0,,
 USDA,171286,"Yogurt, fruit, low fat, 11g protein/8 oz",,105.0,4.86,18.6,1.41,0.0,,
 USDA,171287,"Egg, whole, raw, fresh",,143.0,12.56,0.72,9.51,0.0,,
@@ -5520,7 +5155,7 @@ USDA,171473,"Chicken, broilers or fryers, back, meat only, cooked, stewed",,209.
 USDA,171474,"Chicken, broilers or fryers, breast, meat and skin, raw",,172.0,20.85,0.0,9.25,0.0,,
 USDA,171475,"Chicken, broilers or fryers, breast, meat and skin, cooked, fried, batter",,260.0,24.84,8.99,13.2,0.3,,
 USDA,171476,"Chicken, broilers or fryers, breast, meat and skin, cooked, fried, flour",,222.0,31.84,1.64,8.87,0.1,,
-USDA,171477,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",,165.0,31.02,0.0,3.57,0.0,,
+USDA,171477,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",chicken breast; grilled chicken breast; roasted chicken breast; boneless chicken breast,165.0,31.02,0.0,3.57,0.0,,
 USDA,171478,"Chicken, broilers or fryers, breast, meat only, cooked, stewed",,151.0,28.98,0.0,3.03,0.0,,
 USDA,171479,"Turkey, whole, meat and skin, cooked, roasted",,189.0,28.55,0.06,7.39,0.0,,
 USDA,171480,"Turkey, whole, meat only, raw",,115.0,22.64,0.14,1.93,0.0,,
@@ -5555,10 +5190,8 @@ USDA,171508,"Chicken, wing, frozen, glazed, barbecue flavored, heated (microwave
 USDA,171509,"Chicken, broilers or fryers, breast, skinless, boneless, meat only, with added solution, raw",,108.0,20.32,0.0,3.0,0.0,,
 USDA,171510,"Duck, young duckling, domesticated, White Pekin, breast, meat and skin, boneless, cooked, roasted",,202.0,24.5,0.0,10.85,0.0,,
 USDA,171511,"Duck, young duckling, domesticated, White Pekin, breast, meat only, boneless, cooked without skin, broiled",,140.0,27.6,0.0,2.5,0.0,,
-USDA,171512,"Chicken patty, frozen, uncooked",,292.0,14.33,13.61,20.04,1.2,,
 USDA,171513,"Chicken patty, frozen, cooked",,287.0,14.85,12.84,19.58,0.3,,
 USDA,171514,"Chicken breast tenders, breaded, cooked, microwaved",,252.0,16.35,17.56,12.89,0.0,,
-USDA,171515,"Chicken breast tenders, breaded, uncooked",,263.0,14.73,15.01,15.75,1.1,,
 USDA,171516,"Chicken, broiler, rotisserie, BBQ, wing, meat only",,186.0,28.34,0.54,7.79,0.0,,
 USDA,171517,"Chicken, broilers or fryers, rotisserie, original seasoning, back, meat only, cooked",,205.0,25.34,0.0,11.54,0.0,,
 USDA,171518,"Chicken, broilers or fryers, rotisserie, original seasoning, breast, meat only, cooked",,137.0,28.0,0.0,2.79,0.0,,
@@ -5651,7 +5284,6 @@ USDA,171604,"Sauce, peppers, hot, chili, mature red, canned",,21.0,0.9,3.9,0.6,0
 USDA,171605,"Sauce, chili, peppers, hot, immature green, canned",,20.0,0.7,5.0,0.1,1.9,,
 USDA,171606,Fish broth,,16.0,2.0,0.4,0.6,0.0,,
 USDA,171607,"Soup, cream of mushroom, low sodium, ready-to-serve, canned",,53.0,1.0,4.53,3.7,0.2,,
-USDA,171608,"Potato soup, instant, dry mix",,343.0,9.2,76.14,3.1,7.6,,
 USDA,171609,"Soup, chicken broth, low sodium, canned",,16.0,2.0,1.2,0.6,0.0,,
 USDA,171610,"Sauce, worcestershire",,77.0,0.0,19.17,0.0,0.0,,
 USDA,171611,"Soup, beef and mushroom, low sodium, chunk style",,69.0,4.3,9.58,2.3,0.2,,
@@ -5678,7 +5310,6 @@ USDA,171631,"Sausage, Italian, pork, mild, raw",,290.0,13.9,2.97,24.26,0.0,,
 USDA,171632,"Sausage, pork and turkey, pre-cooked",,342.0,12.05,3.63,30.64,0.0,,
 USDA,171633,"Frankfurter, meat and poultry, cooked, boiled",,298.0,10.31,4.96,26.28,0.0,,
 USDA,171634,"Frankfurter, meat and poultry, cooked, grilled",,302.0,10.67,5.24,26.43,0.0,,
-USDA,171635,"Pork sausage, link/patty, reduced fat, unprepared",,217.0,16.75,0.2,16.55,0.0,,
 USDA,171636,"Pork sausage, link/patty, reduced fat, cooked, pan-fried",,267.0,20.94,0.15,20.32,0.0,,
 USDA,171637,"Bologna, meat and poultry",,281.0,10.34,6.31,23.77,0.0,,
 USDA,171638,"Meatballs, frozen, Italian style",,286.0,14.4,8.06,22.21,2.3,,
@@ -5734,7 +5365,6 @@ USDA,171687,"Acerola juice, raw",,23.0,0.4,4.8,0.3,0.3,,
 USDA,171688,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",,52.0,0.26,13.81,0.17,2.4,,
 USDA,171689,"Apples, raw, without skin",,48.0,0.27,12.76,0.13,1.3,,
 USDA,171690,"Apples, dehydrated (low moisture), sulfured, stewed",,74.0,0.28,19.91,0.12,2.6,,
-USDA,171691,"Apples, dried, sulfured, uncooked",,243.0,0.93,65.89,0.32,8.7,,
 USDA,171692,"Apples, dried, sulfured, stewed, without added sugar",,57.0,0.22,15.32,0.07,2.0,,
 USDA,171693,"Apples, dried, sulfured, stewed, with added sugar",,83.0,0.2,20.73,0.07,1.9,,
 USDA,171694,"Apples, frozen, unsweetened, unheated (Includes foods for USDA's Food Distribution Program)",,48.0,0.28,12.31,0.32,1.3,,
@@ -5745,7 +5375,6 @@ USDA,171698,"Apricots, canned, water pack, with skin, solids and liquids",,27.0,
 USDA,171699,"Apricots, canned, heavy syrup pack, with skin, solids and liquids",,83.0,0.53,21.47,0.08,1.6,,
 USDA,171700,"Apricots, canned, heavy syrup pack, without skin, solids and liquids",,83.0,0.51,21.45,0.09,1.6,,
 USDA,171701,"Apricots, canned, extra heavy syrup pack, without skin, solids and liquids",,96.0,0.55,24.85,0.04,1.6,,
-USDA,171702,"Apricots, dehydrated (low-moisture), sulfured, uncooked",,320.0,4.9,82.89,0.62,0.0,,
 USDA,171703,"Apricots, frozen, sweetened",,98.0,0.7,25.1,0.1,2.2,,
 USDA,171704,"Apricot nectar, canned, with added ascorbic acid",,56.0,0.17,13.63,0.45,0.1,,
 USDA,171705,"Avocados, raw, all commercial varieties",,160.0,2.0,8.53,14.66,6.7,,
@@ -5896,7 +5525,6 @@ USDA,171849,"Bread, cinnamon",,253.0,7.05,44.38,5.29,3.5,,
 USDA,171850,"Bread, wheat, sprouted",,188.0,13.16,33.88,0.0,5.3,,
 USDA,171851,"Bread, wheat, sprouted, toasted",,205.0,14.3,36.82,0.0,5.7,,
 USDA,171852,"Bagels, multigrain",,241.0,9.9,47.47,1.24,6.2,,
-USDA,171853,"Pancakes, whole wheat, dry mix, incomplete",,350.0,10.53,74.11,1.32,7.9,,
 USDA,171854,"Crackers, toast thins, low sodium",,442.0,6.45,67.66,16.13,9.7,,
 USDA,171855,"Crackers, whole grain, sandwich-type, with peanut butter filling",,465.0,14.12,54.59,21.18,9.4,,
 USDA,171856,"Crackers, water biscuits",,384.0,7.14,72.81,7.14,7.1,,
@@ -5933,7 +5561,7 @@ USDA,171886,"Beverages, Cocoa mix, no sugar added, powder",,377.0,15.49,71.93,3.
 USDA,171887,"Cocoa mix, NESTLE, Rich Chocolate Hot Cocoa Mix",,400.0,3.0,75.0,15.0,4.0,,
 USDA,171888,"Beverages, tea, black, ready-to-drink, lemon, sweetened",,45.0,0.0,10.8,0.22,0.0,,
 USDA,171889,"Beverages, coffee, brewed, prepared with tap water, decaffeinated",,0.0,0.1,0.0,0.0,0.0,,
-USDA,171890,"Beverages, coffee, brewed, prepared with tap water",,1.0,0.12,0.0,0.02,0.0,,
+USDA,171890,"Beverages, coffee, brewed, prepared with tap water",black coffee,1.0,0.12,0.0,0.02,0.0,,
 USDA,171891,"Beverages, coffee, brewed, espresso, restaurant-prepared",,9.0,0.12,1.67,0.18,0.0,,
 USDA,171892,"Beverages, tea, black, ready-to-drink, lemon, diet",,1.0,0.0,0.22,0.0,0.0,,
 USDA,171893,"Beverages, coffee, instant, regular, powder",,353.0,12.2,75.4,0.5,0.0,,
@@ -6068,7 +5696,6 @@ USDA,172021,"Wheat flour, white (industrial), 15% protein, bleached, enriched",,
 USDA,172022,"Wheat flour, white (industrial), 15% protein, bleached, unenriched",,362.0,15.33,69.88,1.41,2.4,,
 USDA,172023,Millet flour,,382.0,10.75,75.12,4.25,3.5,,
 USDA,172024,"Pasta, whole grain, 51% whole wheat, remaining enriched semolina, cooked (Includes foods for USDA's Food Distribution Program)",,156.0,5.67,30.87,1.48,4.5,,
-USDA,172025,"Pasta, whole grain, 51% whole wheat, remaining enriched semolina, dry (Includes foods for USDA's Food Distribution Program)",,361.0,13.2,73.3,2.55,11.3,,
 USDA,172026,"Pasta, gluten-free, brown rice flour, cooked, TINKYADA",,138.0,3.46,32.2,1.67,1.7,,
 USDA,172027,"Pasta, gluten-free, corn flour and quinoa flour, cooked, ANCIENT HARVEST",,152.0,3.23,31.11,2.07,3.3,,
 USDA,172028,"Fast Foods, biscuit, with egg and sausage",,312.0,11.13,21.05,20.77,0.2,,
@@ -6228,7 +5855,7 @@ USDA,172181,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",,72.0
 USDA,172182,"Cheese, cottage, lowfat, 2% milkfat",,81.0,10.45,4.76,2.27,0.0,,
 USDA,172183,"Egg, white, raw, fresh",,52.0,10.9,0.73,0.17,0.0,,
 USDA,172184,"Egg, yolk, raw, fresh",,322.0,15.86,3.59,26.54,0.0,,
-USDA,172185,"Egg, whole, cooked, omelet",,154.0,10.57,0.64,11.66,0.0,,
+USDA,172185,"Egg, whole, cooked, omelet",omelette; omelet; plain omelette; masala omelette; egg omelette,154.0,10.57,0.64,11.66,0.0,,
 USDA,172186,"Egg, whole, cooked, poached",,143.0,12.51,0.71,9.47,0.0,,
 USDA,172187,"Egg, whole, cooked, scrambled",,149.0,9.99,1.61,10.98,0.0,,
 USDA,172188,"Egg, whole, dried",,592.0,48.05,1.13,43.9,0.0,,
@@ -6463,15 +6090,11 @@ USDA,172416,"Guinea hen, meat and skin, raw",,158.0,23.4,0.0,6.45,0.0,,
 USDA,172417,"Pheasant, leg, meat only, raw",,134.0,22.2,0.0,4.3,0.0,,
 USDA,172418,"Quail, meat and skin, raw",,192.0,19.63,0.0,12.05,0.0,,
 USDA,172419,"Quail, meat only, raw",,134.0,21.76,0.0,4.53,0.0,,
-USDA,172420,"Lentils, raw",,352.0,24.63,63.35,1.06,10.7,,
 USDA,172421,"Lentils, mature seeds, cooked, boiled, without salt",,116.0,9.02,20.13,0.38,7.9,,
 USDA,172422,"Lima beans, thin seeded (baby), mature seeds, cooked, boiled, without salt",,126.0,8.04,23.31,0.38,7.7,,
-USDA,172423,"Lupins, mature seeds, raw",,371.0,36.17,40.37,9.74,18.9,,
 USDA,172424,"Lupins, mature seeds, cooked, boiled, without salt",,119.0,15.57,9.88,2.92,2.8,,
-USDA,172425,"Mothbeans, mature seeds, raw",,343.0,22.94,61.52,1.61,0.0,,
 USDA,172426,"Mothbeans, mature seeds, cooked, boiled, without salt",,117.0,7.81,20.96,0.55,0.0,,
 USDA,172427,"Mungo beans, mature seeds, cooked, boiled, without salt",,105.0,7.54,18.34,0.55,6.4,,
-USDA,172428,"Peas, green, split, mature seeds, raw",,364.0,23.12,61.63,3.89,22.2,,
 USDA,172429,"Peas, split, mature seeds, cooked, boiled, without salt",,118.0,8.34,21.1,0.39,8.3,,
 USDA,172430,"Peanuts, all types, raw",,567.0,25.8,16.13,49.24,8.5,,
 USDA,172431,"Peanuts, spanish, oil-roasted, with salt",,579.0,28.01,17.45,49.04,8.9,,
@@ -6479,16 +6102,13 @@ USDA,172432,"Peanuts, valencia, raw",,570.0,25.09,20.91,47.58,8.7,,
 USDA,172433,"Peanuts, valencia, oil-roasted, with salt",,589.0,27.04,16.3,51.24,8.9,,
 USDA,172434,"Peanuts, virginia, raw",,563.0,25.19,16.54,48.75,8.5,,
 USDA,172435,"Peanut flour, low fat",,428.0,33.8,31.27,21.9,15.8,,
-USDA,172436,"Pigeon peas (red gram), mature seeds, raw",,343.0,21.7,62.78,1.49,15.0,,
 USDA,172437,"Pigeon peas (red gram), mature seeds, cooked, boiled, without salt",,121.0,6.76,23.25,0.38,6.7,,
 USDA,172438,"Refried beans, canned, traditional style",,90.0,4.98,13.55,2.01,3.7,,
 USDA,172439,"Bacon, meatless",,309.0,11.69,5.31,29.52,2.6,,
 USDA,172440,"Soybeans, mature seeds, roasted, salted",,469.0,38.55,30.22,25.4,17.7,,
-USDA,172441,"Soybeans, mature seeds, dry roasted",,449.0,43.32,28.98,21.62,8.1,,
 USDA,172442,Miso,,198.0,12.79,25.37,6.01,5.4,,
 USDA,172443,Natto,,211.0,19.4,12.68,11.0,5.4,,
 USDA,172444,"Soy flour, low-fat",,372.0,49.81,30.63,8.9,16.0,,
-USDA,172445,"Soy meal, defatted, raw",,337.0,49.2,35.89,2.39,0.0,,
 USDA,172446,"Soymilk, original and vanilla, unfortified",,54.0,3.27,6.28,1.75,0.6,,
 USDA,172447,"Soy protein concentrate, produced by alcohol extraction",,328.0,63.63,25.41,0.46,5.5,,
 USDA,172448,"Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",,78.0,9.04,2.85,4.17,0.9,,
@@ -6731,11 +6351,10 @@ USDA,172684,"Bread, rye",,259.0,8.5,48.3,3.3,5.8,,
 USDA,172685,"Bread, rye, toasted",,284.0,9.4,53.1,3.6,6.4,,
 USDA,172686,"Bread, wheat",,274.0,10.67,47.54,4.53,4.0,,
 USDA,172687,"Bread, wheat, toasted",,313.0,12.96,55.77,4.27,4.7,,
-USDA,172688,"Bread, whole-wheat, commercially prepared",,252.0,12.45,42.71,3.5,6.0,,
+USDA,172688,"Bread, whole-wheat, commercially prepared",brown bread; whole wheat bread; atta bread,252.0,12.45,42.71,3.5,6.0,,
 USDA,172689,"Bread, whole-wheat, commercially prepared, toasted",,306.0,16.27,51.16,4.07,7.5,,
 USDA,172690,"Bread, whole-wheat, prepared from recipe",,278.0,8.4,51.4,5.4,6.0,,
 USDA,172691,"Bread, whole-wheat, prepared from recipe, toasted",,305.0,9.2,56.4,5.9,6.7,,
-USDA,172692,"Bread, stuffing, cornbread, dry mix",,389.0,10.0,76.7,4.2,14.3,,
 USDA,172693,"Bread, stuffing, cornbread, dry mix, prepared",,179.0,2.9,21.9,8.8,2.9,,
 USDA,172694,"Cake, angelfood, commercially prepared",,258.0,5.9,57.8,0.8,1.5,,
 USDA,172695,"Cake, angelfood, dry mix, prepared",,257.0,6.1,58.7,0.3,0.2,,
@@ -6744,14 +6363,11 @@ USDA,172697,"Cake, chocolate, prepared from recipe without frosting",,371.0,5.3,
 USDA,172698,"Cake, white, prepared from recipe with coconut frosting",,356.0,4.4,63.2,10.3,1.0,,
 USDA,172699,"Cake, coffeecake, cheese",,339.0,7.0,44.3,15.2,1.0,,
 USDA,172700,"Cake, coffeecake, cinnamon with crumb topping, commercially prepared, enriched",,418.0,6.8,46.7,23.3,2.0,,
-USDA,172701,"Cake, gingerbread, dry mix",,437.0,4.4,74.6,13.8,1.7,,
 USDA,172702,"Cake, gingerbread, prepared from recipe",,356.0,3.9,49.2,16.4,0.0,,
 USDA,172703,"Cake, pineapple upside-down, prepared from recipe",,319.0,3.5,50.5,12.1,0.8,,
 USDA,172704,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",,353.0,5.0,53.64,13.96,0.6,,
-USDA,172705,"Cake, white, dry mix, special dietary (includes lemon-flavored)",,397.0,3.0,79.6,8.4,0.0,,
 USDA,172706,"Cake, sponge, commercially prepared",,290.0,5.4,61.0,2.7,0.5,,
 USDA,172707,"Cake, sponge, prepared from recipe",,297.0,7.3,57.7,4.3,0.0,,
-USDA,172708,"Cake, pudding-type, white, enriched, dry mix",,423.0,3.9,80.9,9.5,0.7,,
 USDA,172709,"Cake, white, prepared from recipe without frosting",,357.0,5.4,57.2,12.4,0.8,,
 USDA,172710,"Cake, yellow, prepared from recipe without frosting",,361.0,5.3,53.0,14.6,0.7,,
 USDA,172711,"Cake, cheesecake, commercially prepared",,321.0,5.5,25.5,22.5,0.4,,
@@ -6774,7 +6390,6 @@ USDA,172727,"Cookies, peanut butter, commercially prepared, regular",,473.0,8.92
 USDA,172728,"Cookies, peanut butter, commercially prepared, soft-type",,457.0,5.3,57.7,24.4,1.7,,
 USDA,172729,"Cookies, peanut butter, refrigerated dough",,458.0,8.2,52.1,25.0,1.1,,
 USDA,172730,"Cookies, peanut butter, refrigerated dough, baked",,503.0,9.1,57.3,27.5,1.2,,
-USDA,172731,"Cookies, brownies, dry mix, sugar free",,426.0,2.9,80.4,12.5,4.2,,
 USDA,172732,"Cookies, chocolate chip, commercially prepared, special dietary",,450.0,3.9,73.4,16.8,1.6,,
 USDA,172733,"Cookies, chocolate sandwich, with creme filling, special dietary",,461.0,4.5,68.0,22.1,4.1,,
 USDA,172734,"Cookies, oatmeal, commercially prepared, special dietary",,449.0,4.8,69.9,18.0,2.9,,
@@ -6809,17 +6424,11 @@ USDA,172762,"Muffins, English, whole-wheat",,203.0,8.8,40.4,2.1,6.7,,
 USDA,172763,"French toast, frozen, ready-to-heat",,213.0,7.4,32.1,6.1,1.1,,
 USDA,172764,"Muffins, plain, prepared from recipe, made with low fat (2%) milk",,296.0,6.9,41.4,11.4,2.7,,
 USDA,172765,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",,375.0,4.49,53.0,16.07,1.1,,
-USDA,172766,"Muffins, blueberry, dry mix",,293.0,3.48,61.0,3.25,1.4,,
 USDA,172767,"Muffins, blueberry, toaster-type",,313.0,4.6,53.3,9.5,1.8,,
 USDA,172768,"Muffins, blueberry, prepared from recipe, made with low fat (2%) milk",,285.0,6.5,40.7,10.8,0.0,,
 USDA,172769,"Muffins, oat bran",,270.0,7.0,48.3,7.4,4.6,,
-USDA,172770,"Muffins, wheat bran, dry mix",,396.0,7.1,73.0,12.0,0.0,,
 USDA,172771,"Pancakes plain, frozen, ready-to-heat (includes buttermilk)",,233.0,5.23,37.75,6.83,1.0,,
-USDA,172772,"Pancakes, plain, dry mix, complete (includes buttermilk)",,368.0,9.77,73.65,3.1,2.9,,
 USDA,172773,"Pancakes, blueberry, prepared from recipe",,222.0,6.1,29.0,9.2,0.0,,
-USDA,172774,"Pancakes, buckwheat, dry mix, incomplete",,340.0,10.9,71.3,2.7,8.5,,
-USDA,172775,"Pancakes, special dietary, dry mix",,349.0,8.9,73.9,1.4,0.0,,
-USDA,172776,"Pancakes, whole-wheat, dry mix, incomplete",,344.0,12.8,71.0,1.5,0.0,,
 USDA,172777,"Pie, banana cream, prepared from recipe",,269.0,4.4,32.9,13.6,0.7,,
 USDA,172778,"Pie, blueberry, commercially prepared",,232.0,1.8,34.9,10.0,1.0,,
 USDA,172779,"Pie, blueberry, prepared from recipe",,245.0,2.7,33.5,11.9,0.0,,
@@ -6835,7 +6444,6 @@ USDA,172788,"Pie, pumpkin, prepared from recipe",,204.0,4.5,26.4,9.3,0.0,,
 USDA,172789,"Pie, vanilla cream, prepared from recipe",,278.0,4.8,32.6,14.4,0.6,,
 USDA,172790,"Puff pastry, frozen, ready-to-bake",,551.0,7.3,45.1,38.1,1.5,,
 USDA,172791,Phyllo dough,,299.0,7.1,52.6,6.0,1.9,,
-USDA,172792,"Popovers, dry mix, enriched",,371.0,10.4,71.0,4.3,0.0,,
 USDA,172793,"Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",,310.0,10.86,52.04,6.47,2.0,,
 USDA,172794,"Rolls, dinner, whole-wheat",,266.0,8.7,51.1,4.7,7.5,,
 USDA,172795,"Rolls, french",,277.0,8.6,50.2,4.3,3.2,,
@@ -6858,7 +6466,6 @@ USDA,172811,"Pie crust, cookie-type, prepared from recipe, graham cracker, chill
 USDA,172812,"Crackers, matzo, egg and onion",,391.0,10.0,77.1,3.9,5.0,,
 USDA,172813,"Pie crust, cookie-type, prepared from recipe, vanilla wafer, chilled",,531.0,3.7,50.2,36.2,0.1,,
 USDA,172814,"Pie crust, standard-type, prepared from recipe, unbaked",,469.0,5.7,42.3,30.8,3.4,,
-USDA,172815,"Bread, cornbread, dry mix, unenriched (includes corn muffin mix)",,418.0,7.0,69.5,12.2,6.5,,
 USDA,172816,"Bread, pita, white, unenriched",,275.0,9.1,55.7,1.2,2.2,,
 USDA,172817,"Bread, raisin, unenriched",,274.0,7.9,52.3,4.4,4.3,,
 USDA,172818,"Bread, white, commercially prepared, low sodium, no salt",,267.0,8.2,49.6,3.6,2.3,,
@@ -6977,7 +6584,6 @@ USDA,172930,"Pate, liver, not specified, canned",,319.0,14.2,1.5,28.0,0.0,,
 USDA,172931,"Luxury loaf, pork",,141.0,18.4,4.9,4.8,0.0,,
 USDA,172932,"Mother's loaf, pork",,282.0,12.07,7.53,22.3,0.0,,
 USDA,172933,"Picnic loaf, pork, beef",,232.0,14.92,4.76,16.64,0.0,,
-USDA,172934,"Pork sausage, link/patty, unprepared",,288.0,15.39,0.93,24.8,0.0,,
 USDA,172935,"Salami, cooked, beef",,261.0,12.6,1.9,22.2,0.0,,
 USDA,172936,"Salami, cooked, beef and pork",,336.0,21.85,2.4,25.9,0.0,,
 USDA,172937,"Salami, cooked, turkey",,172.0,19.2,1.55,9.21,0.1,,
@@ -7139,7 +6745,6 @@ USDA,173092,"Beef, New Zealand, imported, sweetbread, cooked, boiled",,318.0,12.
 USDA,173093,"Beef, New Zealand, imported, sweetbread, raw",,303.0,11.51,0.0,28.6,0.0,,
 USDA,173094,"Beef, New Zealand, imported, tenderloin, separable lean only, cooked, fast fried",,200.0,29.37,0.27,9.01,0.0,,
 USDA,173095,"Beef, New Zealand, imported, variety meats and by-products, tripe cooked, boiled",,103.0,19.0,0.0,2.98,0.0,,
-USDA,173096,"Beef, New Zealand, imported, variety meats and by-products, tripe uncooked, raw",,77.0,14.86,0.0,1.98,0.0,,
 USDA,173097,"Beef, New Zealand, imported, bolar blade, separable lean and fat, cooked, fast roasted",,228.0,31.3,0.0,11.37,0.0,,
 USDA,173098,"Beef, New Zealand, imported, bolar blade, separable lean and fat, raw",,159.0,21.29,0.0,8.22,0.0,,
 USDA,173099,"Beef, New Zealand, imported, chuck eye roll, separable lean and fat, cooked, braised",,252.0,29.92,0.0,14.74,0.0,,
@@ -7287,7 +6892,6 @@ USDA,173240,"Pie, fried pies, cherry",,316.0,3.0,42.6,16.1,2.6,,
 USDA,173241,"Tortillas, ready-to-bake or -fry, corn, without added salt",,222.0,5.7,46.6,2.5,5.2,,
 USDA,173242,"Tortillas, ready-to-bake or -fry, flour, without added calcium",,325.0,8.7,55.6,7.1,3.3,,
 USDA,173243,"Cake, pound, commercially prepared, fat-free",,283.0,5.4,61.0,1.2,1.1,,
-USDA,173244,"Cake, yellow, light, dry mix",,404.0,4.7,84.1,5.5,1.3,,
 USDA,173245,"Archway Home Style Cookies, Coconut Macaroon",,460.0,3.02,61.23,22.55,5.1,,
 USDA,173246,"Archway Home Style Cookies, Date Filled Oatmeal",,400.0,4.67,68.16,12.05,2.1,,
 USDA,173247,"Archway Home Style Cookies, Dutch Cocoa",,431.0,4.5,69.44,14.99,2.6,,
@@ -7383,14 +6987,12 @@ USDA,173336,"Burrito, bean and cheese, frozen",,221.0,7.07,34.01,6.3,3.4,,
 USDA,173337,"Macaroni and Cheese, canned, microwavable",,134.0,5.98,13.96,5.99,0.4,,
 USDA,173338,"Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables, frozen, microwaved",,128.0,6.97,16.32,3.89,1.3,,
 USDA,173339,"Rice bowl with chicken, frozen entree, prepared (includes fried, teriyaki, and sweet and sour varieties)",,126.0,5.65,22.46,1.56,0.7,,
-USDA,173340,"Macaroni and cheese dinner with dry sauce mix, boxed, uncooked",,379.0,13.86,70.12,4.82,3.2,,
 USDA,173341,"Macaroni and cheese, dry mix, prepared with 2% milk and 80% stick margarine from dry mix",,190.0,4.89,23.93,8.28,1.2,,
 USDA,173342,"Macaroni and cheese, frozen entree",,149.0,5.6,17.28,6.41,1.1,,
 USDA,173343,Potato salad with egg,,157.0,1.96,16.18,9.4,1.3,,
 USDA,173344,Pulled pork in barbecue sauce,,168.0,13.19,18.74,4.42,1.2,,
 USDA,173345,"Corn dogs, frozen, prepared",,250.0,8.57,26.96,12.02,1.0,,
 USDA,173346,"Chicken tenders, breaded, frozen, prepared",,240.0,14.62,14.86,13.58,1.7,,
-USDA,173347,"RICE-A-RONI, chicken flavor, unprepared",,356.0,10.64,76.08,1.04,1.2,,
 USDA,173348,"Rice and vermicelli mix, chicken flavor, prepared with 80% margarine",,136.0,2.65,23.54,3.45,0.7,,
 USDA,173349,"Beef, shoulder pot roast or steak, boneless, separable lean and fat, trimmed to 0"" fat, all grades, raw",,130.0,21.39,0.0,4.97,0.0,,
 USDA,173350,"Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8"" fat, all grades, raw",,214.0,20.49,0.0,14.06,0.0,,
@@ -7770,38 +7372,27 @@ USDA,173723,"Salmon, sockeye, canned, drained solids, without skin and bones",,1
 USDA,173724,"Fish, Salmon, pink, canned, drained solids, without skin and bones",,136.0,24.62,0.0,4.21,0.0,,
 USDA,173725,"Fish, pollock, Alaska, raw",,76.0,17.17,0.0,0.82,0.0,,
 USDA,173726,"Fish, pollock, Alaska, cooked",,86.62,19.42,0.0,0.99,0.0,,
-USDA,173727,"Beans, adzuki, mature seeds, raw",,329.0,19.87,62.9,0.53,12.7,,
 USDA,173728,"Beans, adzuki, mature seeds, cooked, boiled, without salt",,128.0,7.52,24.77,0.1,7.3,,
 USDA,173729,"Beans, adzuki, mature seeds, canned, sweetened",,237.0,3.8,55.01,0.03,0.0,,
 USDA,173730,"Yokan, prepared from adzuki beans and sugar",,260.0,3.29,60.72,0.12,0.0,,
 USDA,173731,"Beans, baked, home prepared",,155.0,5.54,21.63,5.15,5.5,,
 USDA,173732,"Beans, baked, canned, with pork and sweet sauce",,105.0,4.52,21.57,0.89,4.4,,
 USDA,173733,"Beans, baked, canned, with pork and tomato sauce",,94.0,5.15,18.69,0.93,4.0,,
-USDA,173734,"Beans, black, mature seeds, raw",,341.0,21.6,62.36,1.42,15.5,,
 USDA,173735,"Beans, black, mature seeds, cooked, boiled, without salt",,132.0,8.86,23.71,0.54,8.7,,
 USDA,173736,"Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",,136.0,9.34,24.46,0.46,8.6,,
 USDA,173737,"Beans, cranberry (roman), mature seeds, canned",,83.0,5.54,15.12,0.28,6.3,,
-USDA,173738,"Beans, french, mature seeds, raw",,343.0,18.81,64.11,2.02,25.2,,
 USDA,173739,"Beans, french, mature seeds, cooked, boiled, without salt",,129.0,7.05,24.02,0.76,9.4,,
 USDA,173740,"Beans, kidney, all types, mature seeds, cooked, boiled, without salt",,127.0,8.67,22.8,0.5,6.4,,
 USDA,173741,"Beans, kidney, all types, mature seeds, canned",,84.0,5.22,14.5,0.6,4.3,,
-USDA,173742,"Beans, kidney, california red, mature seeds, raw",,330.0,24.37,59.8,0.25,24.9,,
 USDA,173743,"Beans, kidney, california red, mature seeds, cooked, boiled, without salt",,124.0,9.13,22.41,0.09,9.3,,
-USDA,173744,"Beans, kidney, red, mature seeds, raw",,337.0,22.53,61.29,1.06,15.2,,
-USDA,173745,"Beans, navy, mature seeds, raw",,337.0,22.33,60.75,1.5,15.3,,
 USDA,173746,"Beans, navy, mature seeds, cooked, boiled, without salt",,140.0,8.23,26.05,0.62,10.5,,
 USDA,173747,"Beans, navy, mature seeds, canned",,113.0,7.53,20.45,0.43,5.1,,
-USDA,173748,"Beans, pink, mature seeds, raw",,343.0,20.96,64.19,1.13,12.7,,
-USDA,173749,"Beans, small white, mature seeds, raw",,336.0,21.11,62.25,1.18,24.9,,
 USDA,173750,"Beans, small white, mature seeds, cooked, boiled, without salt",,142.0,8.97,25.81,0.64,10.4,,
-USDA,173751,"Beans, yellow, mature seeds, raw",,345.0,22.0,60.7,2.6,25.1,,
 USDA,173752,"Beans, yellow, mature seeds, cooked, boiled, without salt",,144.0,9.16,25.28,1.08,10.4,,
 USDA,173753,"Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",,110.0,7.6,19.65,0.4,5.4,,
 USDA,173754,"Broadbeans (fava beans), mature seeds, canned",,71.0,5.47,12.41,0.22,3.7,,
 USDA,173755,Carob flour,,222.0,4.62,88.88,0.65,39.8,,
-USDA,173756,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",,378.0,20.47,62.95,6.04,12.2,,
 USDA,173757,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",,164.0,8.86,27.42,2.59,7.6,,
-USDA,173758,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",,336.0,23.52,60.03,1.26,10.6,,
 USDA,173759,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",,116.0,7.73,20.76,0.53,6.5,,
 USDA,173760,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned, plain",,77.0,4.74,13.63,0.55,3.3,,
 USDA,173761,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned with pork",,83.0,2.74,16.53,1.6,3.3,,
@@ -7974,7 +7565,6 @@ USDA,173927,"Cereals ready-to-eat, MOM'S BEST, Sweetened WHEAT-FULS",,373.0,8.18
 USDA,173928,"Apples, raw, without skin, cooked, boiled",,53.0,0.26,13.64,0.36,2.4,,
 USDA,173929,"Apples, raw, without skin, cooked, microwave",,56.0,0.28,14.41,0.42,2.8,,
 USDA,173930,"Apples, canned, sweetened, sliced, drained, heated",,67.0,0.18,16.84,0.43,2.0,,
-USDA,173931,"Apples, dehydrated (low moisture), sulfured, uncooked",,346.0,1.32,93.53,0.58,12.4,,
 USDA,173932,"Apples, frozen, unsweetened, heated (Includes foods for USDA's Food Distribution Program)",,47.0,0.29,12.0,0.33,1.3,,
 USDA,173933,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",,46.0,0.1,11.3,0.13,0.2,,
 USDA,173934,"Apple juice, frozen concentrate, unsweetened, undiluted, without added ascorbic acid",,166.0,0.51,41.0,0.37,0.4,,
@@ -7984,7 +7574,6 @@ USDA,173937,"Apricots, canned, juice pack, with skin, solids and liquids",,48.0,
 USDA,173938,"Apricots, canned, extra light syrup pack, with skin, solids and liquids (Includes foods for USDA's Food Distribution Program)",,49.0,0.6,12.5,0.1,1.6,,
 USDA,173939,"Apricots, canned, light syrup pack, with skin, solids and liquids",,63.0,0.53,16.49,0.05,1.6,,
 USDA,173940,"Apricots, dehydrated (low-moisture), sulfured, stewed",,126.0,1.93,32.62,0.24,0.0,,
-USDA,173941,"Apricots, dried, sulfured, uncooked",,241.0,3.39,62.64,0.51,7.3,,
 USDA,173942,"Apricots, dried, sulfured, stewed, without added sugar",,85.0,1.2,22.15,0.18,2.6,,
 USDA,173943,"Apricots, dried, sulfured, stewed, with added sugar",,113.0,1.17,29.26,0.15,4.1,,
 USDA,173944,"Bananas, raw",,89.0,1.09,22.84,0.33,2.6,,
@@ -8295,14 +7884,10 @@ USDA,174248,"Fish, yellowtail, mixed species, cooked, dry heat",,187.0,29.67,0.0
 USDA,174249,"Mollusks, octopus, common, cooked, moist heat",,164.0,29.82,4.4,2.08,0.0,,
 USDA,174250,"Mollusks, oyster, Pacific, cooked, moist heat",,163.0,18.9,9.9,4.6,0.0,,
 USDA,174251,"Fish, roughy, orange, cooked, dry heat",,105.0,22.64,0.0,0.9,0.0,,
-USDA,174252,"Lima beans, large, mature seeds, raw",,338.0,21.46,63.38,0.69,19.0,,
 USDA,174253,"Lima beans, large, mature seeds, cooked, boiled, without salt",,115.0,7.8,20.88,0.38,7.0,,
 USDA,174254,"Lima beans, large, mature seeds, canned",,79.0,4.93,14.91,0.17,4.8,,
-USDA,174255,"Lima beans, thin seeded (baby), mature seeds, raw",,335.0,20.62,62.83,0.93,20.6,,
-USDA,174256,"Mung beans, mature seeds, raw",,347.0,23.86,62.62,1.15,16.3,,
 USDA,174257,"Mung beans, mature seeds, cooked, boiled, without salt",,105.0,7.02,19.15,0.38,7.6,,
 USDA,174258,"Noodles, chinese, cellophane or long rice (mung beans), dehydrated",,351.0,0.16,86.09,0.06,0.5,,
-USDA,174259,"Mungo beans, mature seeds, raw",,341.0,25.21,58.99,1.64,18.3,,
 USDA,174260,"Peanuts, all types, cooked, boiled, with salt",,318.0,13.5,21.26,22.01,8.8,,
 USDA,174261,"Peanuts, all types, oil-roasted, with salt",,599.0,28.03,15.26,52.5,9.4,,
 USDA,174262,"Peanuts, all types, dry-roasted, with salt",,587.0,24.35,21.26,49.66,8.4,,
@@ -8313,10 +7898,8 @@ USDA,174266,"Peanut butter, smooth style, with salt (Includes foods for USDA's F
 USDA,174267,"Peanut flour, defatted",,327.0,52.2,34.7,0.55,15.8,,
 USDA,174268,Meat extender,,311.0,41.71,34.71,2.97,17.5,,
 USDA,174269,"Sausage, meatless",,255.0,20.28,8.09,18.16,2.8,,
-USDA,174270,"Soybeans, mature seeds, raw",,446.0,36.49,30.16,19.94,9.3,,
 USDA,174271,"Soybeans, mature cooked, boiled, without salt",,172.0,18.21,8.36,8.97,6.0,,
 USDA,174272,Tempeh,,192.0,20.29,7.64,10.8,0.0,,
-USDA,174273,"Soy flour, full-fat, raw",,434.0,37.81,31.92,20.65,9.6,,
 USDA,174274,"Soy flour, full-fat, roasted",,439.0,38.09,30.38,21.86,9.7,,
 USDA,174275,"Soy flour, defatted",,327.0,51.46,33.92,1.22,17.5,,
 USDA,174276,Soy protein isolate,,335.0,88.32,0.0,3.39,0.0,,
@@ -8324,13 +7907,9 @@ USDA,174277,Soy sauce made from soy and wheat (shoyu),,53.0,8.14,4.93,0.57,0.8,,
 USDA,174278,Soy sauce made from soy (tamari),,60.0,10.51,5.57,0.1,0.8,,
 USDA,174279,Soy sauce made from hydrolyzed vegetable protein,,60.0,7.0,7.84,0.51,0.5,,
 USDA,174280,"Tofu, salted and fermented (fuyu)",,116.0,8.92,4.38,8.0,0.0,,
-USDA,174281,"Yardlong beans, mature seeds, raw",,347.0,24.33,61.91,1.31,11.0,,
 USDA,174282,"Yardlong beans, mature seeds, cooked, boiled, without salt",,118.0,8.29,21.09,0.45,3.8,,
-USDA,174283,"Winged beans, mature seeds, raw",,409.0,29.65,41.71,16.32,25.9,,
-USDA,174284,"Lentils, pink or red, raw",,358.0,23.91,63.1,2.17,10.8,,
 USDA,174285,"Beans, kidney, red, mature seeds, canned, drained solids",,124.0,7.98,21.49,1.05,5.5,,
 USDA,174286,"Beans, pinto, canned, drained solids",,114.0,6.99,20.22,0.9,5.5,,
-USDA,174287,"Veggie burgers or soyburgers, unprepared",,177.0,15.7,14.27,6.3,4.9,,
 USDA,174288,Chickpea flour (besan),,387.0,22.39,57.82,6.69,10.8,,
 USDA,174289,"Hummus, commercial",,237.0,7.78,15.0,17.82,5.5,,
 USDA,174290,"Tofu, extra firm, prepared with nigari",,83.0,9.98,1.18,5.26,1.0,,
@@ -8635,7 +8214,6 @@ USDA,174588,"Sausage, New england brand, pork, beef",,161.0,17.27,4.83,7.58,0.0,
 USDA,174589,"Oscar Mayer, Bologna (beef)",,316.0,11.05,2.45,29.1,0.0,,
 USDA,174590,"Oscar Mayer, Smokies Sausage Little Cheese (pork, turkey)",,315.0,13.5,1.7,28.2,0.0,,
 USDA,174591,"Oscar Mayer, Wieners (beef franks)",,329.0,11.35,2.78,30.26,0.0,,
-USDA,174592,"Bacon, turkey, unprepared",,226.0,15.94,1.89,16.93,0.0,,
 USDA,174593,Hormel Pillow Pak Sliced Turkey Pepperoni,,243.0,30.99,3.78,11.52,0.0,,
 USDA,174594,"Luncheon meat, pork and chicken, minced, canned, includes Spam Lite",,196.0,15.23,1.35,13.9,0.0,,
 USDA,174595,"Bratwurst, veal, cooked",,341.0,13.99,0.0,31.7,0.0,,
@@ -8659,7 +8237,6 @@ USDA,174612,"Turkey, breast, smoked, lemon pepper flavor, 97% fat-free",,95.0,20
 USDA,174613,"Turkey, white, rotisserie, deli cut",,112.0,13.5,7.7,3.0,0.4,,
 USDA,174614,"Frankfurter, beef, heated",,322.0,11.69,2.66,29.36,0.0,,
 USDA,174615,"Frankfurter, meat, heated",,278.0,9.77,4.9,24.31,0.0,,
-USDA,174616,"Sausage, breakfast sausage, beef, pre-cooked, unprepared",,327.0,12.9,4.61,28.22,0.0,,
 USDA,174617,"Sausage, turkey, fresh, raw",,155.0,18.79,0.47,8.08,0.0,,
 USDA,174618,"Sausage, beef, fresh, cooked",,332.0,18.21,0.35,27.98,0.0,,
 USDA,174619,"Cereals ready-to-eat, MALT-O-MEAL, COCO-ROOS",,389.0,3.41,86.75,4.61,3.3,,
@@ -8699,7 +8276,6 @@ USDA,174652,"Cereals ready-to-eat, QUAKER, Christmas Crunch",,397.0,4.44,85.92,4
 USDA,174653,"Cereals ready-to-eat, POST SELECTS Maple Pecan Crunch",,413.0,8.5,77.4,8.7,7.4,,
 USDA,174654,"Cereals ready-to-eat, NATURE'S PATH, Organic FLAX PLUS, Pumpkin Granola",,467.0,11.23,66.1,18.33,8.4,,
 USDA,174655,"Cereals, CREAM OF WHEAT, 2 1/2 minute cook time, dry",,355.0,11.61,71.79,1.41,4.4,,
-USDA,174656,"Incaparina, dry mix (corn and soy flours), unprepared",,379.0,21.75,60.53,5.58,9.9,,
 USDA,174657,"Cereals ready-to-eat, QUAKER, CAP'N CRUNCH'S Halloween Crunch",,402.0,4.41,85.14,5.66,2.5,,
 USDA,174658,"Cereals ready-to-eat, QUAKER, Natural Granola Apple Cranberry Almond",,418.0,9.21,74.73,11.06,9.9,,
 USDA,174659,"Cereals ready-to-eat, QUAKER, Maple Brown Sugar LIFE Cereal",,373.0,9.17,78.86,4.06,6.3,,
@@ -8708,7 +8284,6 @@ USDA,174661,"Cereals, QUAKER, Instant Oatmeal, fruit and cream, variety of flavo
 USDA,174662,"Cereals, QUAKER, Instant Oatmeal, Apple and Cinnamon, reduced sugar",,358.0,10.29,72.17,5.64,9.7,,
 USDA,174663,"Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches",,399.0,7.0,82.0,5.4,5.2,,
 USDA,174664,"Cereals ready-to-eat, MALT-O-MEAL, CHOCOLATE MARSHMALLOW MATEYS",,392.0,3.5,88.18,3.67,2.5,,
-USDA,174665,"Figs, dried, uncooked",,249.0,3.3,63.87,0.93,9.8,,
 USDA,174666,"Figs, dried, stewed",,107.0,1.42,27.57,0.4,4.2,,
 USDA,174667,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, water pack, solids and liquids",,32.0,0.42,8.51,0.05,1.0,,
 USDA,174668,"Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, juice pack, solids and liquids",,46.0,0.46,11.86,0.01,1.0,,
@@ -8945,13 +8520,11 @@ USDA,174898,"Lamb, Australian, imported, fresh, rib chop, frenched, denuded, bon
 USDA,174899,"Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)",,264.0,10.56,52.38,1.32,1.6,,
 USDA,174900,"Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame), toasted",,287.0,11.14,57.39,1.43,1.8,,
 USDA,174901,"Bagels, egg",,278.0,10.6,53.0,2.1,2.3,,
-USDA,174902,"Biscuits, plain or buttermilk, dry mix",,428.0,8.0,63.4,15.4,2.1,,
 USDA,174903,"Biscuits, plain or buttermilk, dry mix, prepared",,335.0,7.3,48.4,12.1,1.8,,
 USDA,174904,"Biscuits, plain or buttermilk, refrigerated dough, lower fat",,270.0,6.7,43.7,7.83,2.0,,
 USDA,174905,"Biscuits, plain or buttermilk, refrigerated dough, lower fat, baked",,319.0,7.8,51.6,9.1,2.3,,
 USDA,174906,"Bread, banana, prepared from recipe, made with margarine",,326.0,4.3,54.6,10.5,1.1,,
 USDA,174907,"Bread, boston brown, canned",,195.0,5.2,43.3,1.5,4.7,,
-USDA,174908,"Bread, cornbread, dry mix, enriched (includes corn muffin mix)",,418.0,7.0,69.5,12.2,6.5,,
 USDA,174909,"Bread, cornbread, dry mix, prepared with 2% milk, 80% margarine, and eggs",,330.0,6.59,54.46,9.58,2.3,,
 USDA,174910,"Bread, cornbread, prepared from recipe, made with low fat (2%) milk",,266.0,6.7,43.5,7.1,0.0,,
 USDA,174911,"Bread, french or vienna, toasted (includes sourdough)",,319.0,13.0,61.93,2.14,3.1,,
@@ -8967,18 +8540,15 @@ USDA,174920,"Bread, reduced-calorie, rye",,203.0,9.1,40.5,2.9,12.0,,
 USDA,174921,"Bread, reduced-calorie, wheat",,217.0,13.32,42.47,2.92,11.1,,
 USDA,174922,"Bread, reduced-calorie, white",,207.0,8.7,44.3,2.5,9.7,,
 USDA,174923,"Bread, rice bran",,243.0,8.9,43.5,4.6,4.9,,
-USDA,174924,"Bread, white, commercially prepared (includes soft bread crumbs)",,266.0,8.85,49.42,3.33,2.7,,
+USDA,174924,"Bread, white, commercially prepared (includes soft bread crumbs)",bread; white bread; bread slice,266.0,8.85,49.42,3.33,2.7,,
 USDA,174925,"Bread, white, commercially prepared, toasted",,290.0,9.0,54.5,4.0,2.9,,
 USDA,174926,"Bread, white, prepared from recipe, made with nonfat dry milk",,274.0,7.7,53.6,2.6,2.0,,
 USDA,174927,"Bread, white, prepared from recipe, made with low fat (2%) milk",,285.0,7.9,49.6,5.7,2.0,,
 USDA,174928,"Bread, crumbs, dry, grated, plain",,395.0,13.35,71.98,5.3,4.5,,
 USDA,174929,"Bread, sticks, plain",,412.0,12.0,68.4,9.5,3.0,,
-USDA,174930,"Bread, stuffing, dry mix",,386.0,11.0,76.2,3.4,3.2,,
 USDA,174931,"Bread, stuffing, dry mix, prepared",,195.0,2.73,18.84,12.05,0.8,,
-USDA,174932,"Cake, pudding-type, carrot, dry mix",,415.0,5.1,79.2,9.8,0.0,,
 USDA,174933,"Cake, cherry fudge with chocolate frosting",,264.0,2.4,38.0,12.5,0.5,,
 USDA,174934,"Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery",,389.0,3.48,52.84,20.05,2.2,,
-USDA,174935,"Cake, pudding-type, chocolate, dry mix",,391.0,4.6,80.16,8.14,2.3,,
 USDA,174936,"Cake, coffeecake, creme-filled with chocolate frosting",,331.0,5.0,53.8,10.8,2.0,,
 USDA,174937,"Cake, coffeecake, fruit",,311.0,5.2,51.5,10.2,2.5,,
 USDA,174938,"Cake, coffeecake, cinnamon with crumb topping, dry mix, prepared",,318.0,5.5,52.8,9.6,1.2,,
@@ -8989,13 +8559,9 @@ USDA,174942,"Cake, snack cakes, creme-filled, chocolate with frosting",,399.0,3.
 USDA,174943,"Cake, snack cakes, creme-filled, sponge",,374.0,3.47,64.03,11.54,1.0,,
 USDA,174944,"Cake, yellow, commercially prepared, with chocolate frosting, in-store bakery",,379.0,3.16,55.36,17.75,1.5,,
 USDA,174945,"Cake, yellow, commercially prepared, with vanilla frosting",,391.0,2.99,56.2,17.91,0.3,,
-USDA,174946,"Cake, pudding-type, yellow, dry mix",,423.0,4.0,80.0,9.8,0.7,,
-USDA,174947,"Cake, yellow, enriched, dry mix",,374.0,3.7,81.92,3.5,1.2,,
-USDA,174948,"Cookies, brownies, dry mix, regular",,434.0,4.0,76.6,14.9,0.0,,
 USDA,174949,"Cookies, brownies, prepared from recipe",,466.0,6.2,50.2,29.1,0.0,,
 USDA,174950,"Cookies, butter, commercially prepared, enriched",,467.0,6.1,68.9,18.8,0.8,,
 USDA,174951,"Cookies, fudge, cake-type (includes trolley cakes)",,349.0,5.0,78.3,3.7,2.8,,
-USDA,174952,"Cookies, chocolate chip, dry mix",,497.0,4.6,66.1,25.2,0.0,,
 USDA,174953,"Cookies, chocolate chip, refrigerated dough",,451.0,3.98,61.02,21.33,1.5,,
 USDA,174954,"Cookies, chocolate chip, refrigerated dough, baked",,492.0,4.9,68.2,22.6,1.7,,
 USDA,174955,"Cookies, chocolate chip, prepared from recipe, made with margarine",,488.0,5.7,58.4,28.3,2.8,,
@@ -9003,7 +8569,6 @@ USDA,174956,"Cookies, gingersnaps",,416.0,5.6,76.9,9.8,2.2,,
 USDA,174957,"Cookies, graham crackers, plain or honey (includes cinnamon)",,430.0,6.69,77.66,10.6,3.4,,
 USDA,174958,"Cookies, graham crackers, chocolate-coated",,500.0,4.0,66.78,25.8,2.2,,
 USDA,174959,"Cookies, ladyfingers, with lemon juice and rind",,365.0,10.6,59.7,9.1,1.0,,
-USDA,174960,"Cookies, oatmeal, dry mix",,462.0,6.5,67.3,19.2,0.0,,
 USDA,174961,"Cookies, oatmeal, refrigerated dough",,424.0,5.4,59.1,18.9,2.5,,
 USDA,174962,"Cookies, oatmeal, refrigerated dough, baked",,471.0,6.0,65.7,21.0,2.8,,
 USDA,174963,"Cookies, oatmeal, with raisins",,441.0,5.86,68.95,15.76,3.3,,
@@ -9050,7 +8615,6 @@ USDA,175003,"Muffins, corn, dry mix, prepared",,321.0,7.4,49.1,10.2,2.4,,
 USDA,175004,"Muffins, corn, toaster-type",,346.0,5.3,57.9,11.3,1.6,,
 USDA,175005,"Muffins, corn, prepared from recipe, made with low fat (2%) milk",,316.0,7.1,44.2,12.3,0.0,,
 USDA,175006,"Pancakes, plain, dry mix, complete, prepared",,194.0,5.2,36.7,2.5,1.3,,
-USDA,175007,"Pancakes, plain, dry mix, incomplete (includes buttermilk)",,355.0,10.0,73.6,1.7,5.4,,
 USDA,175008,"Pancakes, plain, dry mix, incomplete, prepared",,218.0,7.8,28.9,7.7,1.9,,
 USDA,175009,"Pancakes, plain, prepared from recipe",,227.0,6.4,28.3,9.7,0.0,,
 USDA,175010,"Pancakes, whole-wheat, dry mix, incomplete, prepared",,208.0,8.5,29.4,6.5,2.8,,
@@ -9065,7 +8629,6 @@ USDA,175018,"Pie, lemon meringue, prepared from recipe",,285.0,3.8,39.1,12.9,0.0
 USDA,175019,"Pie, mince, prepared from recipe",,289.0,2.6,48.0,10.8,2.6,,
 USDA,175020,"Pie, peach",,224.0,1.9,32.9,10.0,0.8,,
 USDA,175021,"Pie, pecan, commercially prepared",,407.0,4.5,59.61,16.69,2.1,,
-USDA,175022,"Pie crust, standard-type, dry mix",,518.0,6.9,52.1,31.4,0.0,,
 USDA,175023,"Pie crust, standard-type, dry mix, prepared, baked",,501.0,6.7,50.4,30.4,1.8,,
 USDA,175024,"Pie crust, standard-type, frozen, ready-to-bake, enriched",,457.0,6.16,48.62,26.07,2.5,,
 USDA,175025,"Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",,508.0,6.5,56.24,28.59,3.3,,
@@ -9097,8 +8660,6 @@ USDA,175050,"Bagels, plain, unenriched, with calcium propionate (includes onion,
 USDA,175051,"Bagels, plain, unenriched, without calcium propionate(includes onion, poppy, sesame)",,275.0,10.5,53.4,1.6,2.3,,
 USDA,175052,"Cake, coffeecake, cinnamon with crumb topping, commercially prepared, unenriched",,418.0,6.8,46.7,23.3,2.0,,
 USDA,175053,"Cake, pound, commercially prepared, other than all butter, unenriched",,389.0,5.2,52.5,17.9,1.0,,
-USDA,175054,"Cake, pudding-type, white, unenriched, dry mix",,423.0,3.9,81.0,9.5,0.7,,
-USDA,175055,"Cake, yellow, unenriched, dry mix",,432.0,4.4,78.1,11.6,1.1,,
 USDA,175056,"Crackers, saltines, low salt (includes oyster, soda, soup)",,421.0,9.5,74.34,8.85,2.9,,
 USDA,175057,"Crackers, saltines, unsalted tops (includes oyster, soda, soup)",,434.0,9.2,71.5,11.8,3.0,,
 USDA,175058,"Crackers, standard snack-type, regular, low salt",,502.0,7.4,61.0,25.3,1.6,,
@@ -9109,7 +8670,6 @@ USDA,175062,"Doughnuts, yeast-leavened, glazed, unenriched (includes honey buns)
 USDA,175063,"English muffins, plain, enriched, without calcium propionate(includes sourdough)",,235.0,7.7,46.0,1.8,2.7,,
 USDA,175064,"Pie, fried pies, lemon",,316.0,3.0,42.6,16.1,2.6,,
 USDA,175065,"Pie crust, standard-type, frozen, ready-to-bake, unenriched",,457.0,3.9,44.1,29.2,0.9,,
-USDA,175066,"Popovers, dry mix, unenriched",,371.0,10.4,71.0,4.3,0.0,,
 USDA,175067,"Taco shells, baked, without added salt",,468.0,7.2,62.4,22.6,7.5,,
 USDA,175068,"Crackers, saltines, fat-free, low-sodium",,393.0,10.5,82.3,1.6,2.7,,
 USDA,175069,"Tart, breakfast, low fat",,372.0,3.99,76.8,5.99,1.5,,
@@ -9229,31 +8789,21 @@ USDA,175182,"Beans, baked, canned, plain or vegetarian",,94.0,4.75,21.14,0.37,4.
 USDA,175183,"Beans, baked, canned, with beef",,121.0,6.38,16.91,3.45,0.0,,
 USDA,175184,"Beans, baked, canned, with franks",,142.0,6.75,15.39,6.57,6.9,,
 USDA,175185,"Beans, baked, canned, with pork",,106.0,5.19,19.99,1.55,5.5,,
-USDA,175186,"Beans, black turtle, mature seeds, raw",,339.0,21.25,63.25,0.9,15.5,,
 USDA,175187,"Beans, black turtle, mature seeds, cooked, boiled, without salt",,130.0,8.18,24.35,0.35,8.3,,
 USDA,175188,"Beans, black turtle, mature seeds, canned",,91.0,6.03,16.55,0.29,6.9,,
-USDA,175189,"Beans, cranberry (roman), mature seeds, raw",,335.0,23.03,60.05,1.23,24.7,,
-USDA,175190,"Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program)",,339.0,21.86,62.37,1.14,20.2,,
 USDA,175191,"Beans, great northern, mature seeds, cooked, boiled, without salt",,118.0,8.33,21.09,0.45,7.0,,
 USDA,175192,"Beans, great northern, mature seeds, canned",,114.0,7.37,21.02,0.39,4.9,,
-USDA,175193,"Beans, kidney, all types, mature seeds, raw",,333.0,23.58,60.01,0.83,24.9,,
 USDA,175194,"Beans, kidney, red, mature seeds, cooked, boiled, without salt",,127.0,8.67,22.8,0.5,7.4,,
 USDA,175195,"Beans, kidney, red, mature seeds, canned, solids and liquids",,81.0,5.22,14.83,0.36,4.3,,
-USDA,175196,"Beans, kidney, royal red, mature seeds, raw",,329.0,25.33,58.33,0.45,24.9,,
 USDA,175197,"Beans, kidney, royal red, mature seeds, cooked, boiled, without salt",,123.0,9.49,21.85,0.17,9.3,,
 USDA,175198,"Beans, pink, mature seeds, cooked, boiled, without salt",,149.0,9.06,27.91,0.49,5.3,,
-USDA,175199,"Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)",,347.0,21.42,62.55,1.23,15.5,,
 USDA,175200,"Beans, pinto, mature seeds, cooked, boiled, without salt",,143.0,9.01,26.22,0.65,9.0,,
 USDA,175201,"Beans, pinto, mature seeds, canned, solids and liquids",,82.0,4.6,15.18,0.56,4.6,,
-USDA,175202,"Beans, white, mature seeds, raw",,333.0,23.36,60.27,0.85,15.2,,
 USDA,175203,"Beans, white, mature seeds, cooked, boiled, without salt",,139.0,9.73,25.09,0.35,6.3,,
 USDA,175204,"Beans, white, mature seeds, canned",,114.0,7.26,21.2,0.29,4.8,,
-USDA,175205,"Broadbeans (fava beans), mature seeds, raw",,341.0,26.12,58.29,1.53,25.0,,
 USDA,175206,"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids",,88.0,4.92,13.49,1.95,4.4,,
 USDA,175207,"Chili with beans, canned",,103.0,6.12,13.24,3.76,3.3,,
-USDA,175208,"Cowpeas, catjang, mature seeds, raw",,343.0,23.85,59.64,2.07,10.7,,
 USDA,175209,"Cowpeas, catjang, mature seeds, cooked, boiled, without salt",,117.0,8.13,20.32,0.71,3.6,,
-USDA,175210,"Hyacinth beans, mature seeds, raw",,344.0,23.9,60.74,1.69,25.6,,
 USDA,175211,"Hyacinth beans, mature seeds, cooked, boiled, without salt",,117.0,8.14,20.69,0.58,0.0,,
 USDA,175212,"Vitasoy USA, Vitasoy Organic Creamy Original Soymilk",,44.0,2.9,4.5,1.6,0.4,,
 USDA,175213,"Vitasoy USA, Vitasoy Organic Classic Original Soymilk",,47.0,3.2,4.5,1.8,0.4,,
