@@ -36,6 +36,10 @@ class SearchTests(unittest.TestCase):
         names = [f["name"] for f in fl.find_candidates({"food": "white rice", "other_names": ["boiled rice"]})]
         self.assertIn("Boiled rice (Uble chawal)", names)
 
+    def test_generic_usda_entry_wins_short_name_ties(self):
+        self.assertTrue(fl.search_local("apple", 1, ("USDA",))[0][1]["name"].startswith("Apples, raw"))
+        self.assertTrue(fl.search_local("yogurt", 2, ("USDA",))[0][1]["name"].startswith("Yogurt, plain"))
+
     def test_candidates_include_both_indian_and_usda(self):
         sources = [f["source"] for f in fl.find_candidates({"food": "rice", "other_names": []})]
         self.assertEqual(sources.count("USDA"), fl.USDA_CANDIDATES)

@@ -36,7 +36,8 @@ def _name_variants(food):
     variants = [base, base.split(",")[0], *food["aliases"].split(";")]
     for v in list(variants):
         variants += v.split("/")
-    return {_normalize(v) for v in variants if _normalize(v)}
+    variants = [_normalize(v) for v in variants]
+    return list(dict.fromkeys(v for v in variants if v))  # full name stays first
 
 
 def _load_index():
@@ -46,8 +47,8 @@ def _load_index():
         food["per100"] = {"calories": float(food["kcal"]), "protein": float(food["protein"]),
                           "carbs": float(food["carbs"]), "fat": float(food["fat"]),
                           "fiber": float(food["fiber"])}
-    variants = [(i, _trigrams(v)) for i, food in enumerate(foods) for v in _name_variants(food)]
-    df = Counter(g for _, grams in variants for g in grams)
+    variants = [(i, j == 0, _trigrams(v)) for i, food in enumerate(foods) for j, v in enumerate(_name_variants(food))]
+    df = Counter(g for _, _, grams in variants for g in grams)
     idf = {g: math.log(len(variants) / n) + 1 for g, n in df.items()}
 
     def weigh(grams):
@@ -56,13 +57,14 @@ def _load_index():
         return {g: w / norm for g, w in vec.items()}
 
     postings = defaultdict(list)  # trigram -> [(variant, food index, weight)], so a search only touches overlapping names
-    for v, (i, grams) in enumerate(variants):
+    for v, (i, _, grams) in enumerate(variants):
         for g, w in weigh(grams).items():
             postings[g].append((v, i, w))
-    return foods, postings, weigh
+    full_names = {v for v, (_, is_full, _) in enumerate(variants) if is_full}
+    return foods, postings, full_names, weigh
 
 
-FOODS, POSTINGS, _weigh = _load_index()
+FOODS, POSTINGS, FULL_NAMES, _weigh = _load_index()
 
 
 def search_local(query, k=INDIAN_CANDIDATES, sources=("INDB", "IFCT", "USDA")):
@@ -74,13 +76,17 @@ def search_local(query, k=INDIAN_CANDIDATES, sources=("INDB", "IFCT", "USDA")):
         for v, i, vw in POSTINGS.get(g, ()):
             scores[v] += w * vw
             owner[v] = i
-    best = {}
+    best, full = {}, {}
     for v, score in scores.items():
         i = owner[v]
-        if FOODS[i]["source"] in sources and score > best.get(i, 0.0):
-            best[i] = score
-    top = sorted(best.items(), key=lambda kv: kv[1], reverse=True)[:k]
-    return [(round(score, 3), FOODS[i]) for i, score in top]
+        if FOODS[i]["source"] not in sources:
+            continue
+        best[i] = max(best.get(i, 0.0), score)
+        if v in FULL_NAMES:
+            full[i] = score
+    # Many entries tie on a short name ("Milk, ..." all match "milk"); the full-name score breaks the tie.
+    top = sorted(best, key=lambda i: best[i] + 0.1 * full.get(i, 0.0), reverse=True)[:k]
+    return [(round(best[i], 3), FOODS[i]) for i in top]
 
 
 # ── LLM helpers ──
