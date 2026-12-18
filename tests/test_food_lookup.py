@@ -1,12 +1,14 @@
 """Run with: python -m unittest discover tests"""
-import io
 import json
 import os
 import sys
+import tempfile
 import unittest
-from unittest import mock
+import zipfile
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "api"))
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path[:0] = [os.path.join(ROOT, "api"), os.path.join(ROOT, "scripts")]
+import build_food_db  # noqa: E402
 import food_lookup as fl  # noqa: E402
 
 
@@ -31,9 +33,13 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(fl.search_local("milk")[0][1]["name"].split(",")[0], "Milk")
 
     def test_other_names_widen_candidates(self):
-        with mock.patch.object(fl, "search_usda", return_value=[]):
-            names = [f["name"] for f in fl.find_candidates({"food": "white rice", "other_names": ["boiled rice"]}, "K")]
+        names = [f["name"] for f in fl.find_candidates({"food": "white rice", "other_names": ["boiled rice"]})]
         self.assertIn("Boiled rice (Uble chawal)", names)
+
+    def test_candidates_include_both_indian_and_usda(self):
+        sources = [f["source"] for f in fl.find_candidates({"food": "rice", "other_names": []})]
+        self.assertEqual(sources.count("USDA"), fl.USDA_CANDIDATES)
+        self.assertEqual(len(sources) - sources.count("USDA"), fl.INDIAN_CANDIDATES)
 
 
 class AnalyzeTests(unittest.TestCase):
@@ -42,8 +48,7 @@ class AnalyzeTests(unittest.TestCase):
             parse=[{"food": "roti", "quantity": 2, "unit": "piece", "grams": 80, "other_names": []},
                    {"food": "idli", "quantity": 2, "unit": "idli", "grams": 80, "other_names": []}],
             pick={"1": "a", "2": "a"})
-        with mock.patch.object(fl, "search_usda", return_value=[]):
-            r = fl.analyze("2 roti, 2 idli", gen)
+        r = fl.analyze("2 roti, 2 idli", gen)
         roti = next(f for f in fl.FOODS if f["name"] == "Chapati/Roti")
         idli = next(f for f in fl.FOODS if f["name"] == "Idli")
         # idli unit matches INDB's own serving unit, so its serving weight wins over the LLM's 80 g
@@ -60,8 +65,7 @@ class AnalyzeTests(unittest.TestCase):
             parse=[{"food": "mystery stew", "quantity": 1, "unit": "bowl", "grams": 200}],
             pick={"1": "none"},
             estimate=[{"food": "mystery stew", "calories": 100, "protein": 5, "carbs": 10, "fat": 4, "fiber": 2}])
-        with mock.patch.object(fl, "search_usda", return_value=[]):
-            r = fl.analyze("a bowl of mystery stew", gen)
+        r = fl.analyze("a bowl of mystery stew", gen)
         self.assertEqual(r["calories"], 200)
         self.assertEqual(r["protein"], 10.0)
         self.assertTrue(r["items"][0]["estimated"])
@@ -71,23 +75,25 @@ class AnalyzeTests(unittest.TestCase):
             fl.analyze("hello", fake_llm(parse=[], pick={}))
 
 
-class UsdaTests(unittest.TestCase):
-    def test_parses_search_response(self):
-        body = {"foods": [{"fdcId": 1, "description": "Peanut butter, smooth", "foodNutrients": [
-            {"nutrientNumber": "208", "unitName": "KCAL", "value": 588},
-            {"nutrientNumber": "203", "unitName": "G", "value": 25},
-            {"nutrientNumber": "204", "unitName": "G", "value": 50},
-            {"nutrientNumber": "205", "unitName": "G", "value": 20},
-            {"nutrientNumber": "291", "unitName": "G", "value": 6}]}]}
-        fl._usda_search_cached.cache_clear()
-        with mock.patch("urllib.request.urlopen", return_value=io.BytesIO(json.dumps(body).encode())):
-            foods = fl.search_usda("peanut butter", "K")
-        self.assertEqual(foods[0]["per100"], {"calories": 588, "protein": 25, "carbs": 20, "fat": 50, "fiber": 6})
-
-    def test_network_error_returns_empty(self):
-        fl._usda_search_cached.cache_clear()
-        with mock.patch("urllib.request.urlopen", side_effect=OSError("down")):
-            self.assertEqual(fl.search_usda("anything", "K"), [])
+class UsdaBuildTests(unittest.TestCase):
+    def test_reads_fdc_csv_zip(self):
+        food = ('"fdc_id","data_type","description","food_category_id","publication_date"\n'
+                '"1","sr_legacy_food","Yogurt, plain, whole milk","1","2019-04-01"\n'
+                '"2","foundation_food","Lentils, dry","16","2020-10-30"\n'
+                '"3","sub_sample_food","Lentils, dry, sample 1","16","2020-10-30"\n')
+        nutrient = ('"id","fdc_id","nutrient_id","amount"\n'
+                    '"10","1","1008","61"\n"11","1","1003","3.47"\n"12","1","1004","3.25"\n"13","1","1005","4.66"\n'
+                    '"20","2","1003","24.6"\n"21","2","1004","1.06"\n"22","2","1005","63.4"\n"23","2","2047","352"\n'
+                    '"30","3","1003","25"\n')
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "fdc.zip")
+            with zipfile.ZipFile(path, "w") as zf:
+                zf.writestr("FoodData_Central_x/food.csv", food)
+                zf.writestr("FoodData_Central_x/food_nutrient.csv", nutrient)
+            rows = {r["code"]: r for r in build_food_db.usda_rows(path)}
+        self.assertEqual(set(rows), {"1", "2"})  # lab sub-samples skipped
+        self.assertEqual((rows["1"]["kcal"], rows["1"]["protein"], rows["1"]["fiber"]), (61.0, 3.47, 0.0))
+        self.assertEqual(rows["2"]["kcal"], 352.0)  # Atwater energy used when 1008 is missing
 
 
 if __name__ == "__main__":

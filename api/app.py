@@ -88,8 +88,6 @@ IBM_API_KEY    = os.getenv("IBM_API_KEY")
 IBM_PROJECT_ID = os.getenv("IBM_PROJECT_ID")
 IBM_URL        = os.getenv("IBM_URL", "https://us-south.ml.cloud.ibm.com")
 MODEL_ID       = os.getenv("MODEL_ID", "ibm/granite-3-3-8b-instruct")
-# USDA FoodData Central key (free: https://fdc.nal.usda.gov/api-key-signup). DEMO_KEY is heavily rate limited.
-USDA_API_KEY   = os.getenv("USDA_API_KEY", "DEMO_KEY")
 
 def get_watsonx_client():
     """Initialize and return IBM Watsonx.ai client."""
@@ -391,7 +389,7 @@ def analyze_meal():
         return model.generate_text(prompt=prompt).strip()
 
     try:
-        return jsonify(food_lookup.analyze(meal_description, generate, USDA_API_KEY))
+        return jsonify(food_lookup.analyze(meal_description, generate))
     except Exception as e:
         print(f"Meal analysis failed: {e}")
         return jsonify({"error": str(e)}), 500

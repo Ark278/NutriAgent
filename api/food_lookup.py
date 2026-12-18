@@ -1,29 +1,22 @@
 """Retrieval-based meal nutrition.
 
 The LLM only splits the meal into foods and picks the matching database entry.
-Nutrient values come from real food data (INDB / IFCT 2017 bundled in data/foods.csv,
-USDA FoodData Central as fallback) and the totals are computed here in Python.
+Nutrient values come from real food data bundled in data/foods.csv (INDB and IFCT 2017
+for Indian foods, USDA FoodData Central Foundation + SR Legacy for the rest), and the
+totals are computed here in Python. No network calls besides the LLM.
 """
 import csv
 import json
 import math
 import os
 import re
-import urllib.parse
-import urllib.request
-from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
-from functools import lru_cache
+from collections import Counter, defaultdict
 
 DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "foods.csv")
 NUTRIENTS = ("calories", "protein", "carbs", "fat", "fiber")
-LOCAL_CANDIDATES = 6
+INDIAN_CANDIDATES = 6
 USDA_CANDIDATES = 4
-USDA_THRESHOLD = 0.85  # below this local match score (not a near-exact name match), also ask USDA
 SOURCE_LABELS = {"INDB": "INDB, cooked dish", "IFCT": "IFCT, raw ingredient", "USDA": "USDA"}
-FDC_SEARCH_URL = "https://api.nal.usda.gov/fdc/v1/foods/search"
-# FoodData Central nutrient numbers -> our keys (values are per 100 g for Foundation / SR Legacy foods)
-FDC_NUTRIENTS = {"208": "calories", "203": "protein", "205": "carbs", "204": "fat", "291": "fiber"}
 
 
 # ── Local food index (character trigram TF-IDF, tolerant of spelling variants) ──
@@ -62,52 +55,32 @@ def _load_index():
         norm = math.sqrt(sum(w * w for w in vec.values())) or 1.0
         return {g: w / norm for g, w in vec.items()}
 
-    return foods, [(i, weigh(grams)) for i, grams in variants], weigh
+    postings = defaultdict(list)  # trigram -> [(variant, food index, weight)], so a search only touches overlapping names
+    for v, (i, grams) in enumerate(variants):
+        for g, w in weigh(grams).items():
+            postings[g].append((v, i, w))
+    return foods, postings, weigh
 
 
-FOODS, VARIANT_VECTORS, _weigh = _load_index()
+FOODS, POSTINGS, _weigh = _load_index()
 
 
-def search_local(query, k=LOCAL_CANDIDATES):
-    """Return up to k (score, food) pairs, best first. Score is cosine similarity in [0, 1]."""
-    q = _weigh(_trigrams(query))
+def search_local(query, k=INDIAN_CANDIDATES, sources=("INDB", "IFCT", "USDA")):
+    """Return up to k (score, food) pairs from the given sources, best first.
+    Score is cosine similarity in [0, 1] against the food's best-matching name."""
+    scores = defaultdict(float)  # name variant -> cosine
+    owner = {}
+    for g, w in _weigh(_trigrams(query)).items():
+        for v, i, vw in POSTINGS.get(g, ()):
+            scores[v] += w * vw
+            owner[v] = i
     best = {}
-    for i, vec in VARIANT_VECTORS:
-        score = sum(w * vec.get(g, 0.0) for g, w in q.items())
-        if score > best.get(i, 0.0):
+    for v, score in scores.items():
+        i = owner[v]
+        if FOODS[i]["source"] in sources and score > best.get(i, 0.0):
             best[i] = score
     top = sorted(best.items(), key=lambda kv: kv[1], reverse=True)[:k]
     return [(round(score, 3), FOODS[i]) for i, score in top]
-
-
-# ── USDA FoodData Central ──
-@lru_cache(maxsize=512)
-def _usda_search_cached(query, api_key):
-    params = urllib.parse.urlencode({"query": query, "dataType": "Foundation,SR Legacy",
-                                     "pageSize": USDA_CANDIDATES, "api_key": api_key})
-    with urllib.request.urlopen(f"{FDC_SEARCH_URL}?{params}", timeout=6) as resp:
-        data = json.load(resp)
-    results = []
-    for item in data.get("foods", []):
-        per100 = dict.fromkeys(NUTRIENTS, 0.0)
-        for n in item.get("foodNutrients", []):
-            key = FDC_NUTRIENTS.get(str(n.get("nutrientNumber")))
-            if key and n.get("unitName", "").upper() in ("G", "KCAL"):
-                per100[key] = float(n.get("value") or 0)
-        if not per100["calories"]:  # some Foundation foods only report Atwater energy; derive it
-            per100["calories"] = per100["protein"] * 4 + per100["carbs"] * 4 + per100["fat"] * 9
-        results.append({"source": "USDA", "code": str(item.get("fdcId")),
-                        "name": item.get("description", ""), "per100": per100,
-                        "serving_unit": "", "serving_g": ""})
-    return tuple(results)
-
-
-def search_usda(query, api_key):
-    try:
-        return list(_usda_search_cached(query.lower().strip(), api_key))
-    except Exception as e:  # network / quota errors must not break meal analysis
-        print(f"USDA lookup failed for {query!r}: {e}")
-        return []
 
 
 # ── LLM helpers ──
@@ -175,22 +148,18 @@ def parse_meal(meal, generate):
     return parsed
 
 
-def find_candidates(item, usda_key):
-    best = {}  # food code -> (score, food), best score across the food name and its other names
-    for query in [item["food"], *item["other_names"]]:
-        for score, food in search_local(query):
-            if score > best.get(food["code"], (0.0,))[0]:
-                best[food["code"]] = (score, food)
-    local = sorted(best.values(), key=lambda sf: sf[0], reverse=True)[:LOCAL_CANDIDATES]
-    candidates = [food for _, food in local]
-    if not local or local[0][0] < USDA_THRESHOLD:
-        seen = set()
-        for query in [item["food"], *item["other_names"][:1]]:  # e.g. "curd" and "yogurt"
-            for food in search_usda(query, usda_key):
-                if food["code"] not in seen:
-                    seen.add(food["code"])
-                    candidates.append(food)
-    return candidates[:10]
+def find_candidates(item):
+    """Best Indian entries plus best USDA entries across the food's name and its other names."""
+    candidates = []
+    for sources, k in ((("INDB", "IFCT"), INDIAN_CANDIDATES), (("USDA",), USDA_CANDIDATES)):
+        best = {}  # (source, code) -> (score, food)
+        for query in [item["food"], *item["other_names"]]:
+            for score, food in search_local(query, k, sources):
+                key = (food["source"], food["code"])
+                if score > best.get(key, (0.0,))[0]:
+                    best[key] = (score, food)
+        candidates += [food for _, food in sorted(best.values(), key=lambda sf: sf[0], reverse=True)[:k]]
+    return candidates
 
 
 def pick_matches(items, candidates, generate):
@@ -238,14 +207,13 @@ def portion_grams(item, food):
     return item["grams"]
 
 
-def analyze(meal, generate, usda_key="DEMO_KEY"):
+def analyze(meal, generate):
     """Return totals, a per-item breakdown with sources, and a one-line analysis.
 
     generate(prompt) -> str is the LLM call.
     """
     items = parse_meal(meal, generate)
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        candidates = list(pool.map(lambda it: find_candidates(it, usda_key), items))
+    candidates = [find_candidates(it) for it in items]
     matches = pick_matches(items, candidates, generate)
 
     unmatched = [i for i, m in enumerate(matches) if m is None]
